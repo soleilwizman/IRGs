@@ -2,7 +2,7 @@
 # IRG Experiment 1 pilot: fast pass + panel variants on the pilot genes, evo2_7b bf16
 # (bcr-evo2 env, used read-only). score_pilot.py stops itself (exit 4) if the projected
 # GPU-hours exceed BUDGET. Checkpoint on node-local /tmp, deleted at exit. Does not touch ~/evo3.
-# Parameters via --export: TAG BUDGET (GPU-h) [BATCH]
+# Parameters via --export: TAG BUDGET (GPU-h) [BATCH] [WIN windows dir] [PANEL panel dir]
 #SBATCH --job-name=irg-pilot
 #SBATCH --partition=gpu,goodarzilab_gpu_priority
 #SBATCH --nodes=1
@@ -28,7 +28,7 @@ export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 conda activate /scratch/goodarzilab/soleilwizman-arc/envs/bcr-evo2
 echo "== $(date) job $SLURM_JOB_ID on $(hostname): pilot $TAG budget $BUDGET GPU-h"
 nvidia-smi --query-gpu=index,name,memory.total --format=csv,noheader
-python -I "$W/scripts/score_pilot.py" --windows "$W/data/windows" --variants "$W/data/panel/variants.jsonl" \
+python -I "$W/scripts/score_pilot.py" --windows "$W/data/${WIN:-windows}" --variants "$W/data/${PANEL:-panel}/variants.jsonl" \
   --out "$W/results/pilot/$TAG" --model evo2_7b --batch "${BATCH:-8}" --budget-gpu-h "$BUDGET"
 rc=$?
 echo "PILOT_EXIT $rc $(date)"

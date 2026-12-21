@@ -1,0 +1,6 @@
+data/raw/
+data/brca1/*.jsonl
+external/
+logs/
+results/**/*.npz
+__pycache__/

@@ -1,0 +1,110 @@
+{
+"GCF_000430425.1": {
+"M": [
+"ATG"
+],
+"V": [
+"GTT",
+"GTG",
+"GTA",
+"GTC"
+],
+"Q": [
+"CAA",
+"CAG"
+],
+"D": [
+"GAT",
+"GAC"
+],
+"G": [
+"GGT",
+"GGC",
+"GGA",
+"GGG"
+],
+"I": [
+"ATT",
+"ATC",
+"ATA"
+],
+"K": [
+"AAA",
+"AAG"
+],
+"L": [
+"TTG",
+"CTG",
+"TTA",
+"CTT",
+"CTA",
+"CTC"
+],
+"P": [
+"CCA",
+"CCT",
+"CCG",
+"CCC"
+],
+"T": [
+"ACC",
+"ACG",
+"ACT",
+"ACA"
+],
+"N": [
+"AAC",
+"AAT"
+],
+"S": [
+"TCT",
+"AGC",
+"TCA",
+"AGT",
+"TCG",
+"TCC"
+],
+"Y": [
+"TAC",
+"TAT"
+],
+"E": [
+"GAA",
+"GAG"
+],
+"W": [
+"TGG"
+],
+"R": [
+"CGT",
+"CGC",
+"CGA",
+"AGA",
+"AGG",
+"CGG"
+],
+"A": [
+"GCG",
+"GCA",
+"GCT",
+"GCC"
+],
+"F": [
+"TTT",
+"TTC"
+],
+"H": [
+"CAC",
+"CAT"
+],
+"C": [
+"TGT",
+"TGC"
+],
+"*": [
+"TAA",
+"TAG",
+"TGA"
+]
+}
+}

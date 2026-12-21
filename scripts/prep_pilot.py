@@ -73,7 +73,7 @@ def main():
         acc, pid = g['assembly'], g['protein_id']
         if acc not in cache:
             d = asm_dir(acc)
-            fna = next(p for p in d.glob('*_genomic.fna'))
+            fna = next(p for p in d.glob('GC[AF]_*_genomic.fna'))
             cache[acc] = ({r.id: r.seq for r in SeqIO.parse(fna, 'fasta')},
                           parse_gff(d / 'genomic.gff'),
                           {r.id: str(r.seq) for r in SeqIO.parse(d / 'protein.faa', 'fasta')})

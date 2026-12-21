@@ -1,0 +1,542 @@
+{
+"GCF_900142735.1": {
+"N": [
+"AAT",
+"AAC"
+],
+"A": [
+"GCT",
+"GCA",
+"GCC",
+"GCG"
+],
+"G": [
+"GGA",
+"GGT",
+"GGC",
+"GGG"
+],
+"T": [
+"ACA",
+"ACT",
+"ACC",
+"ACG"
+],
+"Y": [
+"TAT",
+"TAC"
+],
+"W": [
+"TGG"
+],
+"V": [
+"GTT",
+"GTA",
+"GTG",
+"GTC"
+],
+"D": [
+"GAT",
+"GAC"
+],
+"C": [
+"TGT",
+"TGC"
+],
+"S": [
+"TCT",
+"TCA",
+"AGT",
+"AGC",
+"TCG",
+"TCC"
+],
+"F": [
+"TTT",
+"TTC"
+],
+"Q": [
+"CAA",
+"CAG"
+],
+"I": [
+"ATT",
+"ATC",
+"ATA"
+],
+"E": [
+"GAA",
+"GAG"
+],
+"P": [
+"CCA",
+"CCT",
+"CCG",
+"CCC"
+],
+"L": [
+"TTA",
+"TTG",
+"CTT",
+"CTG",
+"CTA",
+"CTC"
+],
+"K": [
+"AAA",
+"AAG"
+],
+"M": [
+"ATG"
+],
+"R": [
+"AGA",
+"CGT",
+"CGA",
+"CGC",
+"AGG",
+"CGG"
+],
+"H": [
+"CAT",
+"CAC"
+],
+"*": [
+"TAA",
+"TAG",
+"TGA"
+]
+},
+"GCF_000744835.1": {
+"M": [
+"ATG"
+],
+"I": [
+"ATT",
+"ATA",
+"ATC"
+],
+"K": [
+"AAA",
+"AAG"
+],
+"T": [
+"ACT",
+"ACA",
+"ACC",
+"ACG"
+],
+"L": [
+"TTA",
+"TTG",
+"CTT",
+"CTA",
+"CTG",
+"CTC"
+],
+"P": [
+"CCA",
+"CCT",
+"CCG",
+"CCC"
+],
+"D": [
+"GAT",
+"GAC"
+],
+"G": [
+"GGA",
+"GGT",
+"GGC",
+"GGG"
+],
+"S": [
+"TCT",
+"TCA",
+"AGT",
+"AGC",
+"TCG",
+"TCC"
+],
+"V": [
+"GTT",
+"GTA",
+"GTG",
+"GTC"
+],
+"E": [
+"GAA",
+"GAG"
+],
+"F": [
+"TTT",
+"TTC"
+],
+"A": [
+"GCT",
+"GCA",
+"GCC",
+"GCG"
+],
+"R": [
+"AGA",
+"CGT",
+"CGA",
+"CGC",
+"AGG",
+"CGG"
+],
+"N": [
+"AAT",
+"AAC"
+],
+"Y": [
+"TAT",
+"TAC"
+],
+"W": [
+"TGG"
+],
+"H": [
+"CAT",
+"CAC"
+],
+"Q": [
+"CAA",
+"CAG"
+],
+"C": [
+"TGT",
+"TGC"
+],
+"*": [
+"TAA",
+"TAG",
+"TGA"
+]
+},
+"GCF_003569765.1": {
+"G": [
+"GGC",
+"GGG",
+"GGT",
+"GGA"
+],
+"L": [
+"CTG",
+"CTC",
+"TTG",
+"CTT",
+"CTA",
+"TTA"
+],
+"E": [
+"GAG",
+"GAA"
+],
+"R": [
+"CGC",
+"CGG",
+"CGT",
+"AGG",
+"CGA",
+"AGA"
+],
+"A": [
+"GCG",
+"GCC",
+"GCA",
+"GCT"
+],
+"P": [
+"CCG",
+"CCC",
+"CCT",
+"CCA"
+],
+"F": [
+"TTC",
+"TTT"
+],
+"N": [
+"AAC",
+"AAT"
+],
+"V": [
+"GTG",
+"GTC",
+"GTT",
+"GTA"
+],
+"Q": [
+"CAG",
+"CAA"
+],
+"T": [
+"ACC",
+"ACG",
+"ACT",
+"ACA"
+],
+"Y": [
+"TAC",
+"TAT"
+],
+"S": [
+"AGC",
+"TCG",
+"TCC",
+"AGT",
+"TCT",
+"TCA"
+],
+"I": [
+"ATC",
+"ATT",
+"ATA"
+],
+"W": [
+"TGG"
+],
+"D": [
+"GAC",
+"GAT"
+],
+"*": [
+"TGA",
+"TAG",
+"TAA"
+],
+"M": [
+"ATG"
+],
+"C": [
+"TGC",
+"TGT"
+],
+"K": [
+"AAG",
+"AAA"
+],
+"H": [
+"CAC",
+"CAT"
+]
+},
+"GCF_937926365.1": {
+"M": [
+"ATG"
+],
+"K": [
+"AAG",
+"AAA"
+],
+"A": [
+"GCC",
+"GCG",
+"GCA",
+"GCT"
+],
+"T": [
+"ACC",
+"ACG",
+"ACT",
+"ACA"
+],
+"L": [
+"CTG",
+"CTC",
+"TTG",
+"CTT",
+"CTA",
+"TTA"
+],
+"R": [
+"CGC",
+"CGG",
+"CGT",
+"AGG",
+"CGA",
+"AGA"
+],
+"S": [
+"AGC",
+"TCG",
+"TCC",
+"AGT",
+"TCA",
+"TCT"
+],
+"F": [
+"TTC",
+"TTT"
+],
+"W": [
+"TGG"
+],
+"N": [
+"AAC",
+"AAT"
+],
+"P": [
+"CCG",
+"CCC",
+"CCT",
+"CCA"
+],
+"V": [
+"GTG",
+"GTC",
+"GTT",
+"GTA"
+],
+"D": [
+"GAC",
+"GAT"
+],
+"I": [
+"ATC",
+"ATT",
+"ATA"
+],
+"Q": [
+"CAG",
+"CAA"
+],
+"E": [
+"GAG",
+"GAA"
+],
+"Y": [
+"TAC",
+"TAT"
+],
+"G": [
+"GGC",
+"GGG",
+"GGT",
+"GGA"
+],
+"*": [
+"TGA",
+"TAA",
+"TAG"
+],
+"C": [
+"TGC",
+"TGT"
+],
+"H": [
+"CAC",
+"CAT"
+]
+},
+"GCF_007751035.1": {
+"V": [
+"GTC",
+"GTG",
+"GTT",
+"GTA"
+],
+"S": [
+"TCG",
+"AGC",
+"TCC",
+"AGT",
+"TCT",
+"TCA"
+],
+"I": [
+"ATC",
+"ATT",
+"ATA"
+],
+"P": [
+"CCG",
+"CCC",
+"CCT",
+"CCA"
+],
+"L": [
+"CTG",
+"CTC",
+"TTG",
+"CTT",
+"TTA",
+"CTA"
+],
+"R": [
+"CGC",
+"CGG",
+"CGT",
+"CGA",
+"AGG",
+"AGA"
+],
+"G": [
+"GGC",
+"GGG",
+"GGA",
+"GGT"
+],
+"A": [
+"GCC",
+"GCG",
+"GCT",
+"GCA"
+],
+"Q": [
+"CAG",
+"CAA"
+],
+"K": [
+"AAG",
+"AAA"
+],
+"F": [
+"TTC",
+"TTT"
+],
+"N": [
+"AAC",
+"AAT"
+],
+"T": [
+"ACC",
+"ACG",
+"ACT",
+"ACA"
+],
+"E": [
+"GAA",
+"GAG"
+],
+"D": [
+"GAC",
+"GAT"
+],
+"H": [
+"CAC",
+"CAT"
+],
+"Y": [
+"TAC",
+"TAT"
+],
+"W": [
+"TGG"
+],
+"C": [
+"TGC",
+"TGT"
+],
+"M": [
+"ATG"
+],
+"*": [
+"TAA",
+"TGA",
+"TAG"
+]
+}
+}

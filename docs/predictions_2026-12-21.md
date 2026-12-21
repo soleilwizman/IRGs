@@ -68,4 +68,41 @@ Speed (nt/s) is measured to size the full run.
 
 ## Amendments
 
-(none yet)
+All four approved by the user on 2026-12-21 ("ok"), after the week-1 pilot and before any
+full-run gene was scored. The pilot itself is unaffected.
+
+**A1. Gene list (full run).** GTDB r232 representative-genome proteins (Prodigal calls,
+`gtdb_proteins_aa_reps_r232.tar.gz`), bacteria only, searched with Pfam IIGP (PF05049),
+MMR_HSR1 (PF01926) and NCBIfam Era (TIGR00436), Der (TIGR03594), EngB (TIGR03598).
+A protein is a **bacterial IRG** if its IIGP full-sequence score is at least 60 bits, its
+length is 300–450 residues, and its IIGP match starts within its first 120 residues (GTPase
+domain first, room for the helical domain after it). The count is reported against the
+conjecture's 317 and checked against the six pilot proteins; a mismatch is reported, not tuned away.
+Coordinates come from the Prodigal headers, DNA from the NCBI assembly of the same accession.
+
+**A2. Related GTPases (controls), replacing the unreleased 298.** From the genera that carry
+an IRG: proteins with exactly one MMR_HSR1 domain (at least 20 bits) that starts within the
+first 120 residues, at least 150 residues after that domain's end, length 300–450, IIGP score
+below 60 or absent, and not Era, Der or EngB at the NCBIfam trusted cutoffs. Per genus, as many
+controls as IRGs are drawn (seed 20261221), same genomes first. "Helical" is not verified
+(no structure prediction): the 150-residue tail is a length proxy. Residue 106 of a control is
+the residue aligned with Irga6 106 in one MAFFT (`--auto`) alignment of all IRGs, controls and
+Irga6; a control with a gap there is dropped from P4.
+
+**A3. Slim design (cost cap 32 GPU-h, estimate ~29).**
+- Fast pass on every gene (IRGs, controls, housekeeping): P2, P3, P4 as defined above.
+- IRG panel: the 10 key codons plus 10 random codons (seed 20261221), all changes → P1, P5, P6.
+- Control panel: the codon aligned with Irga6 106, all changes (descriptive contrast for P5).
+- Housekeeping panel: the full 40-codon panel on 30 genes (at most one per genus, seed
+  20261221) → P1.
+- P1 is computed over the IRGs (20-codon panel) and those 30 housekeeping genes.
+
+**A4. P6 measure.** Codon certainty underrates Arg (two codon families), so P6 now uses
+variant scores. Per IRG: d159 = mean of the 19 missense scores at residue 159; ref = median,
+over the 10 random panel codons, of each codon's mean missense score. Per genus: median of
+(d159 − ref). P6 holds for a genus if that median is below 0 (159 costs more than a typical
+residue). Pass rule unchanged: true in at least 70% of genera.
+
+**A5. Held-out genomes (sanity check).** An IRG genome is "new" if its accession (without the
+RS_/GB_ prefix and version) is absent from the GTDB r220 bacterial taxonomy file. P4 is
+repeated on new genomes alone (rule: same direction, at least half the effect).

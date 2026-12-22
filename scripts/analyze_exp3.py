@@ -34,12 +34,16 @@ def verdict(med, p_adj, low, high, lab_low, lab_high):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--res', required=True); ap.add_argument('--windows', required=True)
+    ap.add_argument('--keep-names', default=''); ap.add_argument('--tag', default='exp3')
     a = ap.parse_args(); R = Path(a.res)
     genes = {g['name']: g for g in csv.DictReader(open(Path(a.windows) / 'genes.tsv'), delimiter='\t')}
     genus = {n: g['genus'] for n, g in genes.items()}
     rows = list(csv.DictReader(open(R / 'exp3_scores.tsv'), delimiter='\t'))
     D = defaultdict(lambda: defaultdict(dict))   # name -> site -> kind -> delta_total
+    kn = {l.strip() for l in open(a.keep_names) if l.strip()} if a.keep_names else None
     for r in rows:
+        if kn is not None and not r['name'].startswith('animal|') and r['name'] not in kn:
+            continue
         D[r['name']][r['site']][r['kind']] = float(r['delta_total'])
     out = {}
 
@@ -97,7 +101,7 @@ def main():
     out['E3d'] = dict(n_genes=len(dd), n_s91_below_all=k,
                       verdict='depend on the insertion' if k >= 7 else 'do not depend' if k <= 3 else 'in between', genes=dd)
     # reference: same E3a on the per-base-mean score (not planned)
-    json.dump(out, open(R / 'readout_exp3.json', 'w'), indent=1)
+    json.dump(out, open(R / f'readout_{a.tag}.json', 'w'), indent=1)
     print(json.dumps({k: v for k, v in out.items() if k not in ('exploratory',)}, indent=1, default=float)[:3000])
 
 

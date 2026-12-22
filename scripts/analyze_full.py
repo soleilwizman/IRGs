@@ -39,9 +39,13 @@ def main():
     ap.add_argument('--aln-all', required=True); ap.add_argument('--prot', required=True, help='prot.fa of windows')
     ap.add_argument('--ctrl-ids', default='', help='restrict controls to these protein ids (one per line)')
     ap.add_argument('--tag', default='full', help='output name suffix')
+    ap.add_argument('--keep-names', default='', help='A9b: restrict every role to these gene names (one per line)')
     a = ap.parse_args()
     R = Path(a.res)
     genes = {g['name']: g for g in csv.DictReader(open(Path(a.windows) / 'genes.tsv'), delimiter='\t')}
+    if a.keep_names:
+        kn = {l.strip() for l in open(a.keep_names) if l.strip()}
+        genes = {n: g for n, g in genes.items() if n in kn}
     prot = {}
     name = None
     for line in open(a.prot):
@@ -50,7 +54,7 @@ def main():
         else:
             prot[name] += line.strip()
     fp = np.load(R / 'fastpass.npz')
-    var = list(csv.DictReader(open(R / 'variant_scores.tsv'), delimiter='\t'))
+    var = [v for v in csv.DictReader(open(R / 'variant_scores.tsv'), delimiter='\t') if v['name'] in genes]
     ki, ka = irg_keys(a.aln_irg), irg_keys(a.aln_all)
     cert, pct = {}, {}
     for n, g in genes.items():
@@ -177,7 +181,7 @@ def main():
     out['mean_certainty_by_role'] = {r: float(np.mean([cert[n][1:].mean() for n in genes if role(n) == r]))
                                      for r in sorted({role(n) for n in genes})}
     json.dump(out, open(R / f'readout_{a.tag}.json', 'w'), indent=1, default=float)
-    np.savez(R / 'certainty.npz', **{k: v for k, v in cert.items()}, **{f'pct::{k}': v for k, v in pct.items()})
+    if not a.keep_names: np.savez(R / 'certainty.npz', **{k: v for k, v in cert.items()}, **{f'pct::{k}': v for k, v in pct.items()})
     print(json.dumps(out, indent=1, default=float))
 
 

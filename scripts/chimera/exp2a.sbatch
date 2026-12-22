@@ -18,7 +18,7 @@ python -I $W/scripts/prep_exp2a.py --genes $W/data/windows_full/genes.tsv --sets
 n=$(ls $O/win/*.faa | wc -l); echo "windows: $n"
 { echo "defense-finder $(defense-finder version 2>&1 | tail -1)"; pip list 2>/dev/null | grep -iE "^(mdmparis-defense-finder|macsyfinder|pyrodigal) "; ls $D/df_models; } > $O/versions.txt
 echo "== $(date) defense-finder"
-ls $O/win/*.faa | xargs -P 32 -I{} sh -c 'l=$(basename {} .faa); [ -s '"$O"'/df/$l/done ] || { defense-finder run --models-dir '"$D"'/df_models -w 1 -o '"$O"'/df/$l {} > '"$O"'/df/$l.log 2>&1 && mkdir -p '"$O"'/df/$l && echo ok > '"$O"'/df/$l/done; }'
+ls $O/win/*.faa | xargs -P 32 -I{} sh -c 'l=$(basename {} .faa); [ -s '"$O"'/df/$l/done ] || { defense-finder run --skip-model-version-check --models-dir '"$D"'/df_models -w 1 -o '"$O"'/df/$l {} > '"$O"'/df/$l.log 2>&1 && mkdir -p '"$O"'/df/$l && echo ok > '"$O"'/df/$l/done; }'
 echo "df done: $(ls $O/df/*/done 2>/dev/null | wc -l) / $n"
 conda deactivate; conda activate $S/envs/irg-padloc
 padloc --version >> $O/versions.txt 2>&1

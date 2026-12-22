@@ -5,3 +5,4 @@ logs/
 results/**/*.npz
 __pycache__/
 data/gtdb/*.gz
+data/raw/

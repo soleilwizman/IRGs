@@ -60,6 +60,8 @@ def main():
     ap.add_argument('--batch', type=int, default=8)
     ap.add_argument('--budget-gpu-h', type=float, required=True)
     ap.add_argument('--gate-after', type=int, default=40, help='batches before the cost projection')
+    ap.add_argument('--fastpass', choices=['all', 'needed'], default='all',
+                    help="all: every gene, saved with A/C/G/T log-probs; needed: reference scores only for genes in --variants")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     W = Path(a.windows)
@@ -79,15 +81,20 @@ def main():
         print('own scoring does not match score_sequences; stopping'); sys.exit(3)
 
     # fast pass: per-base log-probs of the true base and of A/C/G/T, both strands
+    variants_genes = {json.loads(l)['name'] for l in open(a.variants)}
     fp, ref_score = {}, {}
     for g in genes:
         n = g['name']; s = wins[n]
-        lpf, af = S.logprobs([s], want_acgt=True)
-        lpr, ar = S.logprobs([rc(s)], want_acgt=True)
-        fp[n] = dict(fwd=lpf[0], rc=lpr[0], fwd_acgt=af[0], rc_acgt=ar[0])
+        if a.fastpass == 'needed' and n not in variants_genes:
+            continue
+        lpf, af = S.logprobs([s], want_acgt=a.fastpass == 'all')
+        lpr, ar = S.logprobs([rc(s)], want_acgt=a.fastpass == 'all')
+        if a.fastpass == 'all':
+            fp[n] = dict(fwd=lpf[0], rc=lpr[0], fwd_acgt=af[0], rc_acgt=ar[0])
         ref_score[n] = (float(lpf[0].mean()), float(lpr[0].mean()))
-    np.savez_compressed(out / 'fastpass.npz', **{f'{k}::{n}': v for n, d in fp.items() for k, v in d.items()})
-    print(f'fast pass done: {len(genes)} genes, {time.time() - t_start:.0f}s', flush=True)
+    if a.fastpass == 'all':
+        np.savez_compressed(out / 'fastpass.npz', **{f'{k}::{n}': v for n, d in fp.items() for k, v in d.items()})
+    print(f'fast pass ({a.fastpass}) done: {len(ref_score)} genes, {time.time() - t_start:.0f}s', flush=True)
 
     # variants
     items = []

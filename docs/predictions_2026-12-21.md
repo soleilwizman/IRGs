@@ -114,3 +114,13 @@ unfamiliar genes. Controls are therefore drawn as in A2 but excluding proteins a
 NCBIfam YchF trusted cutoff (TIGR00092, 279.2 bits). Fallback, fixed now: if the YchF-excluded
 set has fewer than 100 controls or covers fewer than 30 genera, use the A2 set (YchF included)
 for P4. Both sets are scored and reported either way.
+
+**A7. Technical exclusion and set sizes (2026-12-21, after gene selection, before any full-run
+scoring).** Genes on contigs shorter than the 8,192-nt window are dropped (108 genes, mostly in
+fragmented metagenome assemblies), so every gene is scored with the same context length. Sets
+as scored: 226 IRGs in 105 genera (87 from genomes absent from r220; 255 before the drop;
+conjecture: 317), 191 YchF-excluded controls in 88 genera (A6 rule met: use this set for P4),
+225 A2 controls (scored and reported as the secondary set), 597 housekeeping genes, 30 of them
+with the full panel. The V. parahaemolyticus pilot IRG is absent because strain CDC_K4557 is not
+a GTDB representative; the other five pilot IRGs are in the set. Two controls with a gap at the
+Irga6-106 column are dropped from P4.

@@ -37,6 +37,8 @@ def main():
     ap.add_argument('--windows', required=True); ap.add_argument('--panel', required=True)
     ap.add_argument('--res', required=True); ap.add_argument('--aln-irg', required=True)
     ap.add_argument('--aln-all', required=True); ap.add_argument('--prot', required=True, help='prot.fa of windows')
+    ap.add_argument('--ctrl-ids', default='', help='restrict controls to these protein ids (one per line)')
+    ap.add_argument('--tag', default='full', help='output name suffix')
     a = ap.parse_args()
     R = Path(a.res)
     genes = {g['name']: g for g in csv.DictReader(open(Path(a.windows) / 'genes.tsv'), delimiter='\t')}
@@ -99,8 +101,9 @@ def main():
 
     # P4: IRG 106 percentile vs control aligned residue, genus level, one-sided rank-sum
     ctrl106 = {}
+    keep = {l.strip() for l in open(a.ctrl_ids)} if a.ctrl_ids else None
     for n in genes:
-        if role(n) == 'CTRL':
+        if role(n) == 'CTRL' and (keep is None or genes[n]['protein_id'] in keep):
             k = [i for i, (lab, _) in ka.get(genes[n]['protein_id'], {}).items() if lab == 'res106']
             if k:
                 ctrl106[n] = pct[n][k[0]]
@@ -173,7 +176,7 @@ def main():
     out['check_strand_rank_corr'] = float(spearmanr(fd, dd).statistic)
     out['mean_certainty_by_role'] = {r: float(np.mean([cert[n][1:].mean() for n in genes if role(n) == r]))
                                      for r in sorted({role(n) for n in genes})}
-    json.dump(out, open(R / 'full_readout.json', 'w'), indent=1, default=float)
+    json.dump(out, open(R / f'readout_{a.tag}.json', 'w'), indent=1, default=float)
     np.savez(R / 'certainty.npz', **{k: v for k, v in cert.items()}, **{f'pct::{k}': v for k, v in pct.items()})
     print(json.dumps(out, indent=1, default=float))
 

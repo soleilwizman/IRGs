@@ -1,0 +1,235 @@
+Entry	Organism	Gene Names	GeneID	RefSeq	EMBL	Length
+A0A140LIF8	Mus musculus (Mouse)	Irgm2 Iigp2	54396;	NP_001423100.1;NP_062313.3;	AJ007972;AK142291;AK152870;AK153309;AK165347;AK171724;FR734033;	395
+Q0GUM3	Mus musculus (Mouse)	Gm12250 Irgb10	631323;	NP_001128587.1;	DQ508486;DQ508487;AL928857;	417
+Q3T9E4	Mus musculus (Mouse)	Tgtp2 Ifggb6 Irgb6 Mg21 Tgtp	100039796;21822;	NP_001138636.1;NP_035709.3;	L38444;AK088858;AK172580;FR734026;AL645688;	415
+Q60766	Mus musculus (Mouse)	Irgm1 Ifi1 Iigp3 Irgm	15944;	NP_001342686.1 [Q60766-2];NP_032352.1 [Q60766-1];XP_011247066.1 [Q60766-2];XP_030101456.1 [Q60766-2];	U19119;AK002545;AK167558;AK171743;AL645849;BC145957;	409
+Q62293	Mus musculus (Mouse)	Tgtp1 Ifggb5 Irgb6 Mg21	21822;	NP_035709.3;	U15636;AK089836;AK163978;AK172473;AL627237;CH466575;BC085259;FR734025;	415
+Q6NXR0	Homo sapiens (Human)	IRGC IIGP5 IRGC1	56269;	NP_062558.1;XP_006723346.1;XP_011525420.1;XP_054177443.1;XP_054177444.1;	AC005622;BC033853;BC066939;	463
+Q8C262	Mus musculus (Mouse)	Irgc Gm1102 Iigp5 Irgc1			AK089224;	412
+Q9DCE9	Mus musculus (Mouse)	Igtp Irgm3	16145;	NP_061208.3;	AK002843;AK088315;AK149817;AK151779;AK151860;AK152483;AK169307;AL928857;BC132557;BC138607;FR734032;	423
+Q9QZ85	Mus musculus (Mouse)	Iigp1 Irga6	60440;	NP_001139747.1;NP_068564.4;XP_011245280.1;XP_011245281.1;XP_011245282.1;XP_030106417.1;XP_030106419.1;XP_036017120.1;	AJ007971;AF194871;AK153060;CT010300;BC004649;	413
+A0A286XJK4	Cavia porcellus (Guinea pig)	LOC101788489	101788489;	XP_005001335.2;XP_013002173.2;	AAKN02048295;	419
+A0A452EHD1	Capra hircus (Goat)	LOC102183958			LWLT01000008;	353
+A0A8C0JLR0	Canis lupus dingo (dingo)					396
+A0A8C6G4R2	Mus spicilegus (Mound-building mouse)					427
+A0A8C6RSP6	Nannospalax galili (Northern Israeli blind subterranean mole rat) (Spalax galili)					399
+A0A8I3MZ25	Canis lupus familiaris (Dog) (Canis familiaris)	LOC481472				396
+A0A9D3XJ88	Mauremys mutica (yellowpond turtle)	KIL84_006115			JAHDVG010000471;	676
+A0AA36JH02	Effrenium voratum	EVOR1521_LOCUS28112			CAUJNA010003615;	593
+A0ABN9UW60	Prorocentrum cordatum	PCOR1329_LOCUS52239			CAUYUJ010016354;	458
+G1U5V3	Oryctolagus cuniculus (Rabbit)				AAGW02027418;AAGW02027419;	506
+H0VUZ9	Cavia porcellus (Guinea pig)	LOC100728392	100728392;	XP_013002171.1;XP_063086603.1;	AAKN02048295;	398
+H0W1G9	Cavia porcellus (Guinea pig)	LOC100728946	100728946;	XP_063086612.1;	AAKN02048295;	427
+J7PCJ5	Rattus norvegicus (Rat)	Irgc Ifgge RGD1311107 rCG_53551	308428;	NP_001014038.1;XP_006228488.1;XP_006228489.1;XP_008757149.1;XP_038967272.1;XP_063117422.1;	FR734045;CH473979;	463
+A0A1Q9DWM6	Symbiodinium microadriaticum (Dinoflagellate) (Zooxanthella microadriatica)	IRGC AK812_SmicGene17869			LSRX01000357;	328
+A0A1Q9EKR9	Symbiodinium microadriaticum (Dinoflagellate) (Zooxanthella microadriatica)	IRGC AK812_SmicGene8469			LSRX01000125;	393
+A0A1S3NBL5	Salmo salar (Atlantic salmon)	zmp:0000000951	106578502;	XP_014012853.1;		559
+A0A1U7UPG5	Carlito syrichta (Philippine tarsier) (Tarsius syrichta)	IRGC	103271552;	XP_008067212.1;		447
+A0A2D0QNX7	Ictalurus punctatus (Channel catfish) (Silurus punctatus)	LOC108263288	108263288;	XP_017319436.1;		399
+A0A2K6CY09	Macaca nemestrina (Pig-tailed macaque)		105463842;	XP_011709536.1;XP_011709537.1;		463
+A0A2R8ZKF0	Pan paniscus (Pygmy chimpanzee) (Bonobo)		100979831;	XP_003817626.1;	AJFE02059610;	463
+A0A2U3V2D6	Tursiops truncatus (Atlantic bottle-nosed dolphin) (Delphinus truncatus)	LOC101325273	101325273;	XP_004316729.2;		419
+A0A384BHD2	Ursus maritimus (Polar bear) (Thalarctos maritimus)	LOC103656361	103656361;	XP_008681961.2;		430
+A0A3N0XPF2	Anabarilius grahami (Kanglang fish) (Barilius grahami)	DPX16_0459			RJVU01066912;	386
+A0A3N0YPA9	Anabarilius grahami (Kanglang fish) (Barilius grahami)	DPX16_18067			RJVU01035218;	386
+A0A3P8P489	Astatotilapia calliptera (Eastern river bream) (Chromis callipterus)	IRGC				389
+A0A3Q0T0J4	Amphilophus citrinellus (Midas cichlid) (Cichlasoma citrinellum)					383
+A0A401RUB4	Chiloscyllium punctatum (Brownbanded bambooshark) (Hemiscyllium punctatum)	chiPu_0020215			BEZZ01002431;	398
+A0A452GLG5	Gopherus agassizii (Agassiz's desert tortoise)					401
+A0A6I8NX90	Ornithorhynchus anatinus (Duckbill platypus)					535
+A0A6I9LNB0	Peromyscus maniculatus bairdii (Prairie deer mouse)		102919307;	XP_006987191.3;XP_076434353.1;		414
+A0A6J1W8B7	Notechis scutatus (mainland tiger snake)	LOC113430454	113430454;	XP_026548684.1;		462
+A0A6P3WC20	Clupea harengus (Atlantic herring)	LOC105910613	105910613;	XP_012694791.2;		423
+A0A6P5P8U6	Mus caroli (Ryukyu mouse) (Ricefield mouse)	LOC110288649		XP_021010606.2;		363
+A0A6P5QW84	Mus caroli (Ryukyu mouse) (Ricefield mouse)	LOC110305662	110305662;	XP_021033380.1;XP_021033382.1;XP_029338869.1;		417
+A0A6P7HEU7	Parambassis ranga (Indian glassy fish)	LOC114429404	114429404;	XP_028254070.1;		426
+A0A7J5XUJ0	Dissostichus mawsoni (Antarctic cod)	F7725_006315			JAAKFY010000020;	301
+A0A811ZHD4	Nyctereutes procyonoides (Raccoon dog) (Canis procyonoides)	NYPRO_LOCUS20888			CAJHUB010000764;	440
+A0A812JJ66	Symbiodinium natans	IRGC SNAT2548_LOCUS6628			CAJNDS010000446;	377
+A0A812NFP5	Symbiodinium natans	Iigp1 SNAT2548_LOCUS15551			CAJNDS010002002;	447
+A0A812R378	Symbiodinium natans	Iigp1 SNAT2548_LOCUS22786			CAJNDS010002299;	390
+A0A812UAL0	Symbiodinium pilosum (Dinoflagellate)	IRGC SPIL2461_LOCUS14918			CAJNIZ010035335;	532
+A0A813C6B0	Symbiodinium necroappetens	IRGC SNEC2469_LOCUS33742			CAJNJA010090252;	570
+A0A813FRY3	Polarella glacialis (Dinoflagellate)	PGLA1383_LOCUS31178			CAJNNV010025254;	474
+A0A813FWL2	Polarella glacialis (Dinoflagellate)	PGLA1383_LOCUS34292			CAJNNV010025923;	309
+A0A8B7Q1T2	Hipposideros armiger (Great Himalayan leaf-nosed bat)	IRGC		XP_019481822.1;		572
+A0A8B7V9F1	Castor canadensis (American beaver)	LOC109692234	109692234;	XP_020028333.2;		410
+A0A8B7VA96	Castor canadensis (American beaver)	LOC109692234	109692234;	XP_020028332.2;		426
+A0A8C0G394	Chelonoidis abingdonii (Abingdon island giant tortoise) (Testudo abingdonii)		142047544;	XP_074927289.1;		418
+A0A8C0Y881	Cyprinus carpio carpio					398
+A0A8C1DWW0	Cyprinus carpio carpio					387
+A0A8C1IW43	Cyprinus carpio (Common carp)					395
+A0A8C3SKM8	Chelydra serpentina (Snapping turtle) (Testudo serpentina)					396
+A0A8C4YP59	Gopherus evgoodei (Goodes thornscrub tortoise)					565
+A0A8C4YRF8	Gopherus evgoodei (Goodes thornscrub tortoise)					372
+A0A8C8CLZ6	Oncorhynchus tshawytscha (Chinook salmon) (Salmo tshawytscha)	irgq2	112246137;	XP_024270175.1;		382
+A0A8C9TSN1	Scleropages formosus (Asian bonytongue) (Osteoglossum formosum)	LOC108922184	108922184;	XP_018587675.2;		394
+A0A8M1K8E5	Clupea harengus (Atlantic herring)	LOC122129160	122129160;	XP_042560137.1;		507
+A0A9B0TH63	Chrysochloris asiatica (Cape golden mole)	LOC102833520	102833520;	XP_006864007.1;		465
+A0A9F2R6J0	Python bivittatus (Burmese python) (Python molurus bivittatus)	IRGC	103048644;	XP_007437842.1;		412
+A0A9J7GGC3	Cricetulus griseus (Chinese hamster) (Cricetulus barabensis griseus)	LOC100771979	100771979;	XP_027283472.1;XP_027283473.1;		414
+A0A9J7JUU7	Cricetulus griseus (Chinese hamster) (Cricetulus barabensis griseus)	LOC100759759	100759759;	XP_035296026.1;		413
+A0A9P1FY20	Cladocopium goreaui	C1SCF055_LOCUS17443			CAMXCT030001480;	442
+A0A9Y4NVR6	Stegastes partitus (bicolor damselfish)	LOC103375632	103375632;	XP_008304174.1;XP_008304175.1;		398
+A0AA36ITF6	Effrenium voratum	EVOR1521_LOCUS17631			CAUJNA010002358;	413
+A0AA36J8F9	Effrenium voratum	EVOR1521_LOCUS24673			CAUJNA010003419;	303
+A0AA40HF37	Cnephaeus nilssonii (Northern bat) (Eptesicus nilssonii)	QTO34_010300			JAULJE010000021;	461
+A0AA47PBW3	Merluccius polli (Benguela hake) (Merluccius cadenati)	IRGC_8 N1851_004114			JAOPHQ010000622;	388
+A0AA97KFC6	Eublepharis macularius (Leopard gecko) (Cyrtodactylus macularius)	IRGC	129343096;	XP_054855075.1;		411
+A0AAD9BG28	Dissostichus eleginoides (Patagonian toothfish) (Dissostichus amissus)	KUDE01_023915			JASDAP010000023;	387
+A0AAV6FTR9	Alosa alosa (allis shad)	AALO_G00228720			JADWDJ010000018;	398
+A0ABD1ITS5	Coilia grayii (Gray's grenadier anchovy)	ACEWY4_026056			JBHFQA010000023;	384
+A0ABI7XJS5	Felis catus (Cat) (Felis silvestris catus)	IRGC				415
+A0ABM4EKB5	Apteryx mantelli (North Island brown kiwi)	LOC136992159	136992159;	XP_067153148.1;		504
+A0ABN9QJZ4	Prorocentrum cordatum	PCOR1329_LOCUS11781			CAUYUJ010003403;	322
+A0ABP0IS86	Durusdinium trenchii	SCF082_LOCUS8088			CAXAMM010004603;	533
+A0ABP0IXT5	Durusdinium trenchii	CCMP2556_LOCUS8622			CAXAMN010003925;	475
+A0ABP0JU91	Durusdinium trenchii	CCMP2556_LOCUS13108			CAXAMN010006557;	429
+A0ABP0MTR9	Durusdinium trenchii	SCF082_LOCUS29672			CAXAMM010024113;	470
+A0ABP0PXV5	Durusdinium trenchii	CCMP2556_LOCUS39629			CAXAMN010023786;	322
+A0ABP0PZF5	Durusdinium trenchii	CCMP2556_LOCUS39629			CAXAMN010023786;	315
+A0ABP0QB17	Durusdinium trenchii	CCMP2556_LOCUS41483			CAXAMN010024306;	470
+A0ABP0R9B6	Durusdinium trenchii	CCMP2556_LOCUS45976			CAXAMN010025650;	470
+A0ABP0RE21	Durusdinium trenchii	SCF082_LOCUS46307			CAXAMM010041350;	588
+A0ABQ0F9Q4	Apodemus speciosus (Large Japanese field mouse)	APTSU1_001122300			BAAFST010000011;	414
+A0ABZ3NN51	Rattus norvegicus (Rat)	Igtpl1	102555634;	XP_006246477.3;		413
+A0ACB8FTC6	Sphaerodactylus townsendi	K3G42_028958			CM037619;	441
+A0ACE3AWC9	Lepidochelys olivacea (Olive Ridley Sea turtle) (Chelonia olivacea)	ACLRTO_LOCUS20066			OZ223135;	389
+G3IAC3	Cricetulus griseus (Chinese hamster) (Cricetulus barabensis griseus)	LOC100762960	100762960;	XP_035292473.1;XP_035296028.1;		413
+I3K0X9	Oreochromis niloticus (Nile tilapia) (Tilapia nilotica)	LOC109200453				633
+L8HK33	Acanthamoeba castellanii (strain ATCC 30010 / Neff)	ACA1_110470	14926074;	XP_004357188.1;	KB007806;	342
+V8PET3	Ophiophagus hannah (King cobra) (Naja hannah)	Irgc L345_01673			AZIM01000218;	412
+A0A6S7JYZ4	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A076434			CACRXK020022740;	546
+A0A8C4YDJ2	Gopherus evgoodei (Goodes thornscrub tortoise)					482
+A0AA89C8Q2	Pinctada imbricata (Atlantic pearl-oyster) (Pinctada martensii)	FSP39_024649			VSWD01000005;	607
+A0A2B4SGI9	Stylophora pistillata (Smooth cauliflower coral)	IRGC AWC38_SpisGene6811			LSMT01000082;	307
+A0A2R8Q1M9	Danio rerio (Zebrafish) (Brachydanio rerio)	si:ch73-171o20.1	563833;	XP_017207834.1;		400
+A0A2R8RQN4	Danio rerio (Zebrafish) (Brachydanio rerio)	LOC100333286	100333286;	XP_009290589.1;		533
+A0A6I8PNX0	Xenopus tropicalis (Western clawed frog) (Silurana tropicalis)	irgq	100490614;	XP_002939184.1;		590
+A0A6I8RUC7	Xenopus tropicalis (Western clawed frog) (Silurana tropicalis)	LOC100490440	100490440;	XP_002939183.3;		565
+A0A6J7ZZ41	Mytilus coruscus (Sea mussel)	MCOR_1795			CACVKT020000379;	406
+A0A6J8AIV7	Mytilus coruscus (Sea mussel)	MCOR_8322			CACVKT020001510;	364
+A0A6P4ZGU0	Branchiostoma belcheri (Amphioxus)	LOC109478704	109478704;	XP_019635968.1;		652
+A0A6P4ZJT3	Branchiostoma belcheri (Amphioxus)	LOC109479511	109479511;	XP_019637042.1;XP_019637043.1;XP_019637044.1;		445
+A0A6P4ZMA7	Branchiostoma belcheri (Amphioxus)	LOC109480202	109480202;	XP_019637913.1;		669
+A0A6P5A184	Branchiostoma belcheri (Amphioxus)	LOC109479453	109479453;	XP_019636977.1;		384
+A0A6P5A362	Branchiostoma belcheri (Amphioxus)	LOC109487994	109487994;	XP_019647695.1;		311
+A0A6P5AD90	Branchiostoma belcheri (Amphioxus)	LOC109487994	109487994;	XP_019647691.1;XP_019647693.1;XP_019647694.1;		436
+A0A6P5AN87	Branchiostoma belcheri (Amphioxus)	LOC109487938	109487938;	XP_019647599.1;		317
+A0A6P5AZJ3	Branchiostoma belcheri (Amphioxus)	LOC109487936	109487936;	XP_019647596.1;		441
+A0A6S7GW54	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A008602			CACRXK020003139;	362
+A0A6S7H469	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A008525			CACRXK020003102;	525
+A0A6S7HWC3	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A018925			CACRXK020003102;	300
+A0A6S7J242	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A067653			CACRXK020012979;	304
+A0A6S7JWH4	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A033534			CACRXK020020131;	332
+A0A6S7JXW0	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A023322			CACRXK020021550;	329
+A0A6S7KTD1	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A075959			CACRXK020016566;	427
+A0A7D9HUL3	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A079023			CACRXK020001815;	648
+A0A7D9HYV9	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A067683			CACRXK020002036;	369
+A0A7D9I421	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A025382			CACRXK020003683;	535
+A0A7D9I810	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A025382			CACRXK020003683;	399
+A0A7D9I9F2	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A063111			CACRXK020003683;	426
+A0A7D9IY65	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A073671			CACRXK020009016;	388
+A0A7D9JCC5	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A076020			CACRXK020014470;	537
+A0A7D9JVI6	Paramuricea clavata (Red gorgonian) (Violescent sea-whip)	PACLA_8A048723			CACRXK020022052;	391
+A0A8B6DNT8	Mytilus galloprovincialis (Mediterranean mussel)	MGAL_10B009589			UYJE01003755;	378
+A0A8B6F3N0	Mytilus galloprovincialis (Mediterranean mussel)	MGAL_10B007488			UYJE01006226;	443
+A0A8C6S659	Neogobius melanostomus (round goby)					319
+A0A8D0DII3	Salvator merianae (Argentine black and white tegu) (Tupinambis merianae)					414
+A0A8J9ZYC2	Branchiostoma lanceolatum (Common lancelet) (Amphioxus lanceolatum)	IRGC BLAG_LOCUS19665			OV696690;	475
+A0A8K0EEB8	Branchiostoma lanceolatum (Common lancelet) (Amphioxus lanceolatum)	IRGC BLAG_LOCUS9329			OV696701;	575
+A0A8K0ENA1	Branchiostoma lanceolatum (Common lancelet) (Amphioxus lanceolatum)	IRGC BLAG_LOCUS17491			OV696689;	432
+A0A8K0EQK6	Branchiostoma lanceolatum (Common lancelet) (Amphioxus lanceolatum)	IRGC BLAG_LOCUS17490			OV696689;	445
+A0A8M1NCC9	Danio rerio (Zebrafish) (Brachydanio rerio)	irge4 zgc:158767	100033386;	NP_001076501.1;		385
+A0A8M1P8B8	Danio rerio (Zebrafish) (Brachydanio rerio)	irgf1	100137101;	NP_001307352.1;		398
+A0A8M9NZP7	Danio rerio (Zebrafish) (Brachydanio rerio)	LOC100333286	100333286;	XP_021322592.1;		524
+A0A8M9PK25	Danio rerio (Zebrafish) (Brachydanio rerio)	LOC100333218	100333218;	XP_005173582.1;XP_068070232.1;		648
+A0A8N1TQ08	Danio rerio (Zebrafish) (Brachydanio rerio)	irgq2	556650;	NP_001038275.1;		379
+A0A8P4FV31	Dicentrarchus labrax (European seabass) (Morone labrax)					334
+A0A8S3S232	Mytilus edulis (Blue mussel)	MEDL_29722			CAJPWZ010001460;	441
+A0A913XPX2	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)		110245871;	XP_020907827.1;		333
+A0A913XPZ2	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)		110245871;	XP_020907824.1;		393
+A0A913XQW7	Exaiptasia diaphana (Tropical sea anemone) (Aiptasia pulchella)		110245869;	XP_020907823.1;		395
+A0A9D4CJC1	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_052240			JAIWYP010000012;	426
+A0A9D4CK37	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_052239			JAIWYP010000012;	367
+A0A9D4CKK3	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_052206			JAIWYP010000012;	644
+A0A9D4CKT4	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_053129			JAIWYP010000012;	374
+A0A9D4CLI9	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_053116			JAIWYP010000012;	481
+A0A9D4CRV4	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_055014			JAIWYP010000012;	383
+A0A9D4D3Z6	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_044870			JAIWYP010000011;	628
+A0A9J7L7W5	Branchiostoma floridae (Florida lancelet) (Amphioxus)	LOC118416182	118416182;	XP_035677155.1;		434
+A0A9J7LYT6	Branchiostoma floridae (Florida lancelet) (Amphioxus)	LOC118425285	118425285;	XP_035689980.1;		440
+A0A9J7MMY6	Branchiostoma floridae (Florida lancelet) (Amphioxus)	LOC118413665	118413665;	XP_035673085.1;		471
+A0A9W9Y6P4	Desmophyllum pertusum	OS493_039396			MU827963;	395
+A0A9W9Z723	Desmophyllum pertusum	OS493_036306			MU826409;	363
+A0AAD9PSS0	Acropora cervicornis (Staghorn coral)	P5673_031536			JARQWQ010000150;	339
+A0AAD9PSS9	Acropora cervicornis (Staghorn coral)	P5673_031554			JARQWQ010000150;	350
+A0AAD9PTA3	Acropora cervicornis (Staghorn coral)	P5673_031522			JARQWQ010000150;	445
+A0AAD9USH1	Acropora cervicornis (Staghorn coral)	P5673_031823			JARQWQ010000157;	401
+A0AAU9X0C1	Pocillopora meandrina	PMEA_00015194			CALNXJ010000027;	399
+A0AAU9X1T1	Pocillopora meandrina	PMEA_00015193			CALNXJ010000027;	399
+A0AAU9XKI0	Pocillopora meandrina	PMEA_00025169			CALNXJ010000049;	407
+A0AAU9XLE5	Pocillopora meandrina	PMEA_00025155			CALNXJ010000049;	391
+A0AAU9XLN1	Pocillopora meandrina	PMEA_00025154			CALNXJ010000049;	400
+A0AAW1AWZ8	Crotalus adamanteus (Eastern diamondback rattlesnake)	NXF25_014996			JAOTOJ010000011;	354
+A0AB32T7R9	Danio rerio (Zebrafish) (Brachydanio rerio)	irge4 zgc:158767	100033386;	XP_068069940.1;		386
+A0AB40E6S7	Danio rerio (Zebrafish) (Brachydanio rerio)	irgq1	565312;	XP_693683.6;		526
+A0ABN8PHL9	Porites evermanni	PEVE_00042877			CALNXI010000855;	405
+A0ABN8Q1T4	Porites evermanni	PEVE_00001709			CALNXI010001099;	397
+A0ABN8Q2M8	Porites lobata	PLOB_00001585			CALNXK010000103;	385
+A0ABN8Q2N6	Porites lobata	PLOB_00001586			CALNXK010000103;	403
+A0ABN8QZ95	Porites lobata	PLOB_00012891			CALNXK010000172;	412
+A0ABN8QZB2	Porites lobata	PLOB_00012911			CALNXK010000172;	403
+A0ABN8R0X0	Porites lobata	PLOB_00012915			CALNXK010000172;	400
+A0ABN8R1W1	Porites lobata	PLOB_00012889			CALNXK010000172;	390
+A0ABN8R3G5	Porites lobata	PLOB_00012916			CALNXK010000172;	339
+A0ABY7FKQ4	Mya arenaria (Soft-shell clam)	MAR_036464			CP111024;	339
+A0ABY7FNE2	Mya arenaria (Soft-shell clam)	MAR_036513			CP111024;	370
+A0ABY7G6V4	Mya arenaria (Soft-shell clam)	MAR_003708			CP111027;	323
+A0AC58HEV7	Danio rerio (Zebrafish) (Brachydanio rerio)	irge4 zgc:158767	100033386;	XP_073780521.1;		385
+A0AC58HHK1	Danio rerio (Zebrafish) (Brachydanio rerio)	irgq1	565312;	XP_073781519.1;		496
+A0AC58HHL1	Danio rerio (Zebrafish) (Brachydanio rerio)	irgq1	565312;	XP_073781517.1;		525
+A0AC58HHS0	Danio rerio (Zebrafish) (Brachydanio rerio)	irgq1	565312;	XP_073781518.1;		497
+A0AC58HHT5	Danio rerio (Zebrafish) (Brachydanio rerio)	LOC565002	565002;	XP_073781520.1;		525
+A0AC58I088	Danio rerio (Zebrafish) (Brachydanio rerio)	si:ch73-171o20.1	563833;	XP_073787645.1;		306
+A0AC58I093	Danio rerio (Zebrafish) (Brachydanio rerio)	irgf3	797731;	XP_001338197.4;XP_073787646.1;		398
+A0AC58I0A0	Danio rerio (Zebrafish) (Brachydanio rerio)	si:ch73-171o20.1	563833;	XP_073787644.1;		401
+A0AC58I120	Danio rerio (Zebrafish) (Brachydanio rerio)	LOC101885035	101885035;	XP_073787926.1;		301
+A2RV34	Danio rerio (Zebrafish) (Brachydanio rerio)	irge4	100033386;	NP_001076501.1;	BC133155;	385
+A9JRC3	Danio rerio (Zebrafish) (Brachydanio rerio)	irgf1	100137101;	NP_001307352.1;	BC155604;	398
+E7EYG3	Danio rerio (Zebrafish) (Brachydanio rerio)	zmp:0000000951	101885248;	XP_017207041.1;XP_073782820.1;		561
+Q1LY91	Danio rerio (Zebrafish) (Brachydanio rerio)	irgq2	556650;	NP_001038275.1;	BC162755;BC162756;	379
+A0A2K3DAP7	Chlamydomonas reinhardtii (Chlamydomonas smithii)	CHLRE_10g444100v5	66055037;	XP_042920239.1;	CM008971;	513
+A0A2K3DAQ2	Chlamydomonas reinhardtii (Chlamydomonas smithii)	CHLRE_10g443950v5	66055033;	XP_042920235.1;	CM008971;	507
+A0ACE1SFB8	Coccomyxa elongata	g9342 g18 g9155 CELON_LOCUS18 CELON_LOCUS9133 CELON_LOCUS9319			CAXVQD010000001;CAXVQD010000017;CAXVQD010000017;	376
+X6M885	Reticulomyxa filosa	RFI_28152			ASPP01024221;	364
+A0A6J8ALU0	Mytilus coruscus (Sea mussel)	MCOR_9049			CACVKT020001651;	653
+A0A6J8BKD1	Mytilus coruscus (Sea mussel)	MCOR_19551			CACVKT020003449;	393
+A0A6J8BUQ0	Mytilus coruscus (Sea mussel)	MCOR_23032			CACVKT020004027;	398
+A0A6J8CVU3	Mytilus coruscus (Sea mussel)	MCOR_34778			CACVKT020006264;	581
+A0A836C062	Edaphochlamys debaryana	HYH03_006421			JAEHOE010000024;	304
+A0A8B6BLW4	Mytilus galloprovincialis (Mediterranean mussel)	MGAL_10B033772			UYJE01000383;	362
+A0A8B6F7M8	Mytilus galloprovincialis (Mediterranean mussel)	MGAL_10B002048			UYJE01006289;	399
+A0A8B6FB54	Mytilus galloprovincialis (Mediterranean mussel)	MGAL_10B045286			UYJE01006446;	408
+A0A8B6GEC4	Mytilus galloprovincialis (Mediterranean mussel)	MGAL_10B053823			UYJE01008297;	505
+A0A8S3PSM0	Mytilus edulis (Blue mussel)	MEDL_2091			CAJPWZ010000139;	398
+A0A8T0IEA7	Ceratodon purpureus (Fire moss) (Dicranum purpureum)	KC19_3G032800			CM026423;	440
+A0A9D4D6G1	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_045383			JAIWYP010000011;	473
+A0A9D4HMU1	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_052204			JAIWYP010000012;	564
+A0A9D4HQ76	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_053400			JAIWYP010000012;	662
+A0A9D4N6X8	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_013044			JAIWYP010000001;	450
+A0A9D4R0A8	Dreissena polymorpha (Zebra mussel) (Mytilus polymorpha)	DPMN_092699			JAIWYP010000003;	327
+A0A9N8EML5	Seminavis robusta	SEMRO_1182_G249990.1			CAICTM010001180;	451
+A0AA88XUH1	Pinctada imbricata (Atlantic pearl-oyster) (Pinctada martensii)	FSP39_000529			VSWD01000009;	352
+A0AA89C713	Pinctada imbricata (Atlantic pearl-oyster) (Pinctada martensii)	FSP39_019924			VSWD01000001;	360
+A0ABY7DRR2	Mya arenaria (Soft-shell clam)	MAR_023161			CP111014;	384
+A0ABY7FLB9	Mya arenaria (Soft-shell clam)	MAR_036514			CP111024;	416
+A0ABY7FMK3	Mya arenaria (Soft-shell clam)	MAR_036471			CP111024;	419
+A0ABY7FP92	Mya arenaria (Soft-shell clam)	MAR_036511			CP111024;	427
+A0ABY7FPK6	Mya arenaria (Soft-shell clam)	MAR_036472 MAR_036515			CP111024;CP111024;	447
+A0ABY7G6T7	Mya arenaria (Soft-shell clam)	MAR_002817			CP111027;	588
+A0ACE1RRW7	Coccomyxa elongata	g1065 CELON_LOCUS1061			CAXVQD010000001;	398
+A0ACE1RSA7	Coccomyxa elongata	g1205 CELON_LOCUS1201			CAXVQD010000001;	398
+A0ACE1RT03	Coccomyxa elongata	g1060 CELON_LOCUS1056			CAXVQD010000001;	300
+A0ACF7J7D2	Mactra antiquata	ACF0H5_022966			JBLEAB010000017;	599
+A0ACF8QQS7	Solemya velum (Atlantic awningclam)	ScPMuIL_018481			JBHNWI010000649;	404

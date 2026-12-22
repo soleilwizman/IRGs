@@ -1,0 +1,17 @@
+# label	group	aa	source
+LKDED	consensus	LKDED	group-weighted consensus of 5-residue insertions, 7 animal groups (euk_insertions.tsv)
+Mm_Irga6	animal	IGNEE	Q9QZ85 mouse
+Mm_Irgb6	animal	VGHEE	Q3T9E4 mouse
+Mm_Irgm1	animal	IGHDE	Q60766 mouse
+Hs_IRGC	animal	LEAED	Q6NXR0 human
+Xt_IRG	animal	VPDEE	A0A6I8PNX0 Xenopus tropicalis
+Dr_IRG1	animal	LGDED	A9JRC3 zebrafish
+Dr_IRG2	animal	LSQED	Q1LY91 zebrafish
+Pb_IRG	animal	LGDEE	A0A9F2R6J0 Burmese python
+Bb_IRG	animal	LKPKA	A0A6P5AN87 amphioxus (B. belcheri)
+Ma_IRG	animal	LMADD	A0ABY7FNE2 soft-shell clam (Mya arenaria)
+Ac_IRG	animal	LCDDD	A0AAD9PSS0 staghorn coral (Acropora cervicornis)
+Rf_IRG	nonanimal	LKPGD	X6M885 Reticulomyxa filosa (Rhizaria)
+Sm_IRG	nonanimal	LKPRS	A0A1Q9EKR9 Symbiodinium microadriaticum (dinoflagellate)
+Pc_IRG	nonanimal	LNDDD	A0ABN9QJZ4 Prorocentrum cordatum (dinoflagellate)
+Cp_IRG	nonanimal	LRAKD	A0A8T0IEA7 Ceratodon purpureus (moss)

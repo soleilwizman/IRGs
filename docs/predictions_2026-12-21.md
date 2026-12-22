@@ -106,3 +106,11 @@ residue). Pass rule unchanged: true in at least 70% of genera.
 **A5. Held-out genomes (sanity check).** An IRG genome is "new" if its accession (without the
 RS_/GB_ prefix and version) is absent from the GTDB r220 bacterial taxonomy file. P4 is
 repeated on new genomes alone (rule: same direction, at least half the effect).
+
+**A6. Controls exclude YchF (approved by the user 2026-12-21, before the GTDB search ran).**
+A mock run on the six pilot genomes showed that the A2 definition selects the universal
+housekeeping GTPase YchF in 5 of 6 genomes, which would turn P4 into a test of familiar versus
+unfamiliar genes. Controls are therefore drawn as in A2 but excluding proteins at or above the
+NCBIfam YchF trusted cutoff (TIGR00092, 279.2 bits). Fallback, fixed now: if the YchF-excluded
+set has fewer than 100 controls or covers fewer than 30 genera, use the A2 set (YchF included)
+for P4. Both sets are scored and reported either way.

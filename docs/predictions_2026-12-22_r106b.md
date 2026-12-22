@@ -66,3 +66,56 @@ since they are related GTPases. But a third of the set is a single essential, ve
 - If the medians differ by less than 10 percentile points, the result is called "no clear difference".
 - Whatever happens, the recorded P4 verdict (FAIL, opposite direction) stays as it is. These are
   descriptive follow-ups.
+
+## A11b results (added 2026-12-22, after computing)
+
+**Q1. Where the 116 Asp come from.** These are residues in the MAFFT column of Irga6 106, counted per family:
+
+| Family | Controls | Residue | Evo 2 percentile (genus median) |
+|---|---|---|---|
+| F01 EF-Tu | 63 | Asp 63 | 86 |
+| F02 CysN/EF-1α | 23 | Asp 23 | 97 |
+| F05 YchF-like | 12 | Asp 9, Glu 3 | 95 |
+| F06 IRG relatives | 11 | Asp 11 | 79 |
+| F13 ACIAD1443-like | 3 | Glu 3 | 96 |
+| F03, F04, F10, F12 (MnmE/HydF, no hit, Era, FeoB) | 42 | Gly 42 | 95–97 |
+| F07–F09 (no hit) | 14 | Pro 14 | 93–95 |
+| F11 (no hit) | 4 | Ser/Val/Ala | 28 |
+| F14+ (small families) | 17 | Asp 10, Glu 1, other 6 | 74 |
+
+Translation GTPases (EF-Tu, CysN/EF-1α) supply 86 of the 116 Asp. Glu, the Irga6 residue itself,
+appears in only 7 of 189 controls.
+
+**Q2. P4 without F01, F02 and F05.** IRG median 66th percentile; controls 92nd (91 controls, 45 genera);
+one-sided p = 1.0. The direction is unchanged, so P4's opposite-direction result is not an artefact
+of EF-Tu dominance. The all-controls check reproduces P4: 66 vs 91.5.
+
+**Q3. P4 on F06 alone.** IRG 66th; IRG relatives 79th (11 controls, 5 genera); p = 0.97. The 13-point
+gap is in the same direction as P4. With only 5 genera, this is thin.
+
+**Added after Q1–Q3: is the MAFFT column itself trustworthy?** This was not planned, and it is descriptive only.
+- **Irga6's own anchor.** T102 is the switch I Thr: it sits 2.6–3.6 Å from the nucleotide in 1TPZ,
+  1TQ2, 1TQ6 and five chains of 5FPH. T108 is 7–10 Å away (4.4 Å in one chain).
+- **Spacing from the P-loop Lys.** In Irga6, the Lys (K82) is 24 residues before E106. In the
+  controls, the residue in the 106 column is a different distance from their own P-loop Lys:
+  - 19–21 residues in most families;
+  - 26 in EF-Tu, 29 in YchF-like, 41 in CysN/EF-1α.
+- **Gaps in the alignment.** Irga6 102–106 spans 31 alignment columns. 75 controls have about 20 residues
+  in that span, an insertion relative to Irga6.
+- **The other families' Thr is in the wrong column.** In most families other than the translation
+  GTPases (F03, F04, F06–F12), the family's conserved Thr sits in the Irga6 T108 column, not the T102 column.
+  Era confirms this with its own structure. In 7C1O the Mg-binding switch I Thr is Thr38, 22 residues
+  after its P-loop Lys. That is where the Era controls' Thr falls, in the T108 column. MAFFT has
+  therefore put Era's switch I Thr six columns away from Irga6's. Only 22 of 189 controls have a Thr
+  in the T102 column.
+- **The translation GTPases.** In EF-Tu and CysN/EF-1α the 106 column falls in a stretch upstream of
+  their switch I, which IRGs do not have (EF-Tu consensus there: …I-D-K-A…).
+
+**Reading.** The structural check (A11) is undetermined. On sequence evidence alone, the MAFFT
+alignment is not reliable at this position. It misplaces the one residue that should anchor switch I,
+and most of the Asp comes from a stretch IRGs lack. So the 116/189 figure should not be used as
+evidence against the conjecture. It is probably an alignment artifact, but that is not shown. The same
+column feeds P4's control side, so P4 compared IRG 106 with positions that are probably not
+equivalent. P4 is better read as uninformative than as a clean negative. The recorded verdict
+(FAIL, opposite direction) stays as written. A fair re-test would need a switch I alignment anchored
+on the switch I Thr. That should be written down before any residue is read.

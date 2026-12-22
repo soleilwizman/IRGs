@@ -1,0 +1,177 @@
+{
+ "q1_per_family": {
+  "F01": {
+   "name": "EF-Tu",
+   "n": 63,
+   "genera": 36,
+   "residues": {
+    "D": 63
+   },
+   "acidic": 63,
+   "pct_genus_median": 85.9
+  },
+  "F02": {
+   "name": "CysN/EF-1a",
+   "n": 23,
+   "genera": 11,
+   "residues": {
+    "D": 23
+   },
+   "acidic": 23,
+   "pct_genus_median": 96.8
+  },
+  "F03": {
+   "name": "MnmE/HydF-like",
+   "n": 22,
+   "genera": 9,
+   "residues": {
+    "G": 22
+   },
+   "acidic": 0,
+   "pct_genus_median": 96.8
+  },
+  "F04": {
+   "name": "no hit",
+   "n": 13,
+   "genera": 1,
+   "residues": {
+    "G": 13
+   },
+   "acidic": 0,
+   "pct_genus_median": 96.6
+  },
+  "F05": {
+   "name": "YchF-like",
+   "n": 12,
+   "genera": 8,
+   "residues": {
+    "D": 9,
+    "E": 3
+   },
+   "acidic": 12,
+   "pct_genus_median": 95.2
+  },
+  "F06": {
+   "name": "IRG relative",
+   "n": 11,
+   "genera": 5,
+   "residues": {
+    "D": 11
+   },
+   "acidic": 11,
+   "pct_genus_median": 79.1
+  },
+  "F07": {
+   "name": "no hit",
+   "n": 6,
+   "genera": 5,
+   "residues": {
+    "P": 6
+   },
+   "acidic": 0,
+   "pct_genus_median": 92.5
+  },
+  "F08": {
+   "name": "no hit",
+   "n": 4,
+   "genera": 4,
+   "residues": {
+    "P": 4
+   },
+   "acidic": 0,
+   "pct_genus_median": 95.1
+  },
+  "F09": {
+   "name": "no hit",
+   "n": 4,
+   "genera": 3,
+   "residues": {
+    "P": 4
+   },
+   "acidic": 0,
+   "pct_genus_median": 93.9
+  },
+  "F10": {
+   "name": "Era",
+   "n": 4,
+   "genera": 3,
+   "residues": {
+    "G": 4
+   },
+   "acidic": 0,
+   "pct_genus_median": 94.7
+  },
+  "F11": {
+   "name": "no hit",
+   "n": 4,
+   "genera": 3,
+   "residues": {
+    "S": 2,
+    "V": 1,
+    "A": 1
+   },
+   "acidic": 0,
+   "pct_genus_median": 28.4
+  },
+  "F12": {
+   "name": "FeoB",
+   "n": 3,
+   "genera": 3,
+   "residues": {
+    "G": 3
+   },
+   "acidic": 0,
+   "pct_genus_median": 97.1
+  },
+  "F13": {
+   "name": "ACIAD1443-like",
+   "n": 3,
+   "genera": 3,
+   "residues": {
+    "E": 3
+   },
+   "acidic": 3,
+   "pct_genus_median": 95.5
+  },
+  "F14+": {
+   "name": "small families",
+   "n": 17,
+   "genera": 16,
+   "residues": {
+    "D": 10,
+    "S": 2,
+    "E": 1,
+    "Q": 1,
+    "G": 1,
+    "A": 1,
+    "P": 1
+   },
+   "acidic": 11,
+   "pct_genus_median": 73.8
+  }
+ },
+ "p4_all_controls_check": {
+  "n_ctrl": 189,
+  "ctrl_genera": 87,
+  "irg_genera": 105,
+  "irg_median": 65.9,
+  "ctrl_median": 91.5,
+  "p_one_sided_irg_greater": 1.0
+ },
+ "q2_without_F01_F02_F05": {
+  "n_ctrl": 91,
+  "ctrl_genera": 45,
+  "irg_genera": 105,
+  "irg_median": 65.9,
+  "ctrl_median": 91.9,
+  "p_one_sided_irg_greater": 0.9999999999364259
+ },
+ "q3_F06_only": {
+  "n_ctrl": 11,
+  "ctrl_genera": 5,
+  "irg_genera": 105,
+  "irg_median": 65.9,
+  "ctrl_median": 79.1,
+  "p_one_sided_irg_greater": 0.9745067588894171
+ }
+}

@@ -1,0 +1,19 @@
+Irga6       82  98  99 100 101 102 103 104 105 106 107 108
+Irga6 aa     K   G   A   A   K   T   G   V   V   E   V   T
+F01 EF-Tu        K   -   -   A   A   I  T*  K*   I   D  K*   A (n=63)
+F02 CysN/EF-1a   K  Q*  L*  E*  A*  V*  E*  R*  T*   D   G   L (n=23)
+F03 MnmE/HydF    K  D*  L*  A*  I*   V   S  D*  K*   G   T   T (n=22)
+F04              K  E*  H*  F*  A*  T*   D  V*   H   G  C*   T (n=13)
+F05 YchF-like    K  Q*  T*  A*  M*  A*  P*  I*   -  D*  P*   R (n=12)
+F06 IRG rel.     K  K*  V*  A*  R*  T*  G*  Q*   T   D  T*   T (n=11)
+F07              K  E*  E*  A*   E   I   G  K*  Q*   P  C*   T (n=6)
+F08              K  D*  F*  A*  E*  T*  G*  V*  R*   P   V   T (n=4)
+F09              K   S  A*  D*   I  V*   G   Q  R*   P   H   T (n=4)
+F10 Era          K  E*  V*  A*  E*   V  G*  P*  P*   G  E*   T (n=4)
+F11              K  E*  R*  A*  E*  V*  S*  S*  K*  S*  G*   T (n=4)
+F12 FeoB         K  L*  N*  Q*  K*  V*  A*   N  P*   G  I*   T (n=3)
+F13 ACIAD1443    K  D*  I*   F  A*   V  A*   D   R   E   T   V (n=3)
+F14+              K  -*  L*  A*  A*  V*  E*  A*  V*  D*  G*  T* (n=17)
+
+Thr in the Irga6-T102 column: 22/189; controls whose stretch 102..106 is not exactly 5 residues: 177/189
+* = not unanimous in the family; - = gap

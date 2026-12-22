@@ -21,7 +21,7 @@ GTDB r232 metadata and NCBI Datasets genome reports (data/hosts).
 | 8 | Massilia (GTDB Telluria) pinisoli T33 | JCM 31316, KACC 18748 | Asp | Prometheus, RM type IIG, TagI, PDC-S37 | 18% (17 neighbours) |
 | 9 | Deinococcus rhizophilus MIMF12 | CGMCC 1.61579, KCTC 43572 | Asp | Druantia (partial) | 17% (12 neighbours); window called plasmid/virus |
 | 22 | Desulfonema limicola 5ac10 | DSM 2076, ATCC 33961 | Asp | PADLOC candidates only (PDC-S03, PDC-S32) | 10% |
-| 25 | Lottiidibacillus patelloidae SA5d-4 | type material; no number in NCBI Taxonomy | Asp | McrBC | 10% |
+| 25 | Lottiidibacillus patelloidae SA5d-4 | MCCC 1A11654, KCTC 33831 (species description) | Asp | McrBC | 10% |
 | 23 | Vibrio parahaemolyticus CDC_K4557 (plan's named candidate) | none found (CDC strain) | Glu | Type IV restriction, VP1839 | 10% |
 
 Collection numbers are from NCBI Taxonomy type-material names (looked up after the shortlist was fixed).

@@ -1,0 +1,181 @@
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  Executing geNomad annotate (v1.13.0). This will perform gene calling in     │
+│  the input sequences and annotate the predicted proteins with geNomad's      │
+│  markers.                                                                    │
+│  ──────────────────────────────────────────────────────────────────────────  │
+│  Outputs:                                                                    │
+│    /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows_an  │
+│    notate                                                                    │
+│    ├── windows_annotate.json (execution parameters)                          │
+│    ├── windows_genes.tsv (gene annotation data)                              │
+│    ├── windows_taxonomy.tsv (taxonomic assignment)                           │
+│    ├── windows_mmseqs2.tsv (MMseqs2 output file)                             │
+│    └── windows_proteins.faa (protein FASTA file)                             │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[06:18:42] Executing genomad annotate.                                          
+[06:18:42] Creating the                                                         
+           /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows
+           _annotate directory.                                                 
+[06:18:42] Proteins predicted with pyrodigal-gv were written to                 
+           windows_proteins.faa.                                                
+[06:21:33] Proteins annotated with MMseqs2 and geNomad database (v1.9) were     
+           written to windows_mmseqs2.tsv.                                      
+[06:21:33] Deleting windows_mmseqs2.                                            
+[06:21:34] Gene data was written to windows_genes.tsv.                          
+[06:21:34] Taxonomic assignment data was written to windows_taxonomy.tsv.       
+[06:21:34] geNomad annotate finished!                                           
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  Executing geNomad find-proviruses (v1.13.0). This will find putative        │
+│  proviral regions within the input sequences.                                │
+│  ──────────────────────────────────────────────────────────────────────────  │
+│  Outputs:                                                                    │
+│    /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows_fi  │
+│    nd_proviruses                                                             │
+│    ├── windows_find_proviruses.json (execution parameters)                   │
+│    ├── windows_provirus.tsv (provirus data)                                  │
+│    ├── windows_provirus.fna (provirus nucleotide sequences)                  │
+│    ├── windows_provirus_proteins.faa (provirus protein sequences)            │
+│    ├── windows_provirus_genes.tsv (provirus gene annotation data)            │
+│    ├── windows_provirus_taxonomy.tsv (provirus taxonomic assignment)         │
+│    ├── windows_provirus_mmseqs2.tsv (MMseqs2 output file)                    │
+│    └── windows_provirus_aragorn.tsv (Aragorn output file)                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[06:21:34] Executing genomad find-proviruses.                                   
+[06:21:34] Creating the                                                         
+           /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows
+           _find_proviruses directory.                                          
+[06:21:35] Integrases identified with MMseqs2 and geNomad database (v1.9) were  
+           written to windows_provirus_mmseqs2.tsv.                             
+[06:21:35] Deleting windows_provirus_mmseqs2.                                   
+[06:21:36] Deleting windows_provirus_mmseqs2_input.faa.                         
+[06:21:36] tRNAs identified with Aragorn were written to                        
+           windows_provirus_aragorn.tsv.                                        
+[06:21:36] Deleting windows_provirus_aragorn_input.fna.                         
+[06:21:36] Provirus regions identified.                                         
+[06:21:36] Provirus data was written to windows_provirus.tsv.                   
+[06:21:36] Provirus nucleotide sequences were written to windows_provirus.fna.  
+[06:21:36] Provirus protein sequences were written to                           
+           windows_provirus_proteins.faa.                                       
+[06:21:36] Provirus gene data was written to windows_provirus_genes.tsv.        
+[06:21:36] Taxonomic assignment data was written to                             
+           windows_provirus_taxonomy.tsv.                                       
+[06:21:36] geNomad find-proviruses finished!                                    
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  Executing geNomad marker-classification (v1.13.0). This will classify the   │
+│  input sequences into chromosome, plasmid, or virus based on the presence    │
+│  of geNomad markers and other gene-related features.                         │
+│  ──────────────────────────────────────────────────────────────────────────  │
+│  Outputs:                                                                    │
+│    /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows_ma  │
+│    rker_classification                                                       │
+│    ├── windows_marker_classification.json (execution parameters)             │
+│    ├── windows_features.tsv (sequence feature data: tabular format)          │
+│    ├── windows_features.npz (sequence feature data: binary format)           │
+│    ├── windows_marker_classification.tsv (sequence classification: tabular   │
+│    │   format)                                                               │
+│    └── windows_marker_classification.npz (sequence classification: binary    │
+│        format)                                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[06:21:36] Executing genomad marker-classification.                             
+[06:21:36] Creating the                                                         
+           /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows
+           _marker_classification directory.                                    
+[06:21:36] Sequence features computed.                                          
+[06:21:36] Sequence features in binary format written to windows_features.npz.  
+[06:21:36] Sequence features in tabular format written to windows_features.tsv. 
+[06:21:36] Sequences classified.                                                
+[06:21:36] Sequence classification in binary format written to                  
+           windows_marker_classification.npz.                                   
+[06:21:36] Sequence classification in tabular format written to                 
+           windows_marker_classification.tsv.                                   
+[06:21:36] geNomad marker-classification finished!                              
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797949297.142006 3303719 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  Executing geNomad nn-classification (v1.13.0). This will classify the       │
+│  input sequences into chromosome, plasmid, or virus based on the nucleotide  │
+│  sequence.                                                                   │
+│  ──────────────────────────────────────────────────────────────────────────  │
+│  Outputs:                                                                    │
+│    /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows_nn  │
+│    _classification                                                           │
+│    ├── windows_nn_classification.json (execution parameters)                 │
+│    ├── windows_encoded_sequences (directory containing encoded sequence      │
+│    │   data)                                                                 │
+│    ├── windows_nn_classification.tsv (contig classification: tabular         │
+│    │   format)                                                               │
+│    └── windows_nn_classification.npz (contig classification: binary format)  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[06:21:39] Executing genomad nn-classification.                                 
+[06:21:39] Creating the                                                         
+           /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows
+           _nn_classification directory.                                        
+[06:21:39] Creating the                                                         
+           /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows
+           _nn_classification/windows_encoded_sequences directory.              
+[06:21:39] Encoded sequence data written to windows_encoded_sequences.          
+
+[06:21:42] Sequences classified.                                                
+[06:21:42] Sequence classification in binary format written to                  
+           windows_nn_classification.npz.                                       
+[06:21:42] Deleting encoded sequence data.                                      
+[06:21:42] Sequence classification in tabular format written to                 
+           windows_nn_classification.tsv.                                       
+[06:21:42] geNomad nn-classification finished!                                  
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  Executing geNomad aggregated-classification (v1.13.0). This will aggregate  │
+│  the results of the marker-classification and nn-classification modules to   │
+│  classify the input sequences into chromosome, plasmid, or virus.            │
+│  ──────────────────────────────────────────────────────────────────────────  │
+│  Outputs:                                                                    │
+│    /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows_ag  │
+│    gregated_classification                                                   │
+│    ├── windows_aggregated_classification.json (execution parameters)         │
+│    ├── windows_aggregated_classification.tsv (sequence classification:       │
+│    │   tabular format)                                                       │
+│    └── windows_aggregated_classification.npz (sequence classification:       │
+│        binary format)                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[06:21:42] Executing genomad aggregated-classification.                         
+[06:21:42] Creating the                                                         
+           /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows
+           _aggregated_classification directory.                                
+[06:21:42] The total marker frequencies of the input sequences were computed.   
+[06:21:42] Sequences classified.                                                
+[06:21:42] Sequence classification in binary format written to                  
+           windows_aggregated_classification.npz.                               
+[06:21:42] Sequence classification in tabular format written to                 
+           windows_aggregated_classification.tsv.                               
+[06:21:42] geNomad aggregated-classification finished!                          
+╭──────────────────────────────────────────────────────────────────────────────╮
+│  Executing geNomad summary (v1.13.0). This will summarize the results        │
+│  across modules into a classification report.                                │
+│  ──────────────────────────────────────────────────────────────────────────  │
+│  Outputs:                                                                    │
+│    /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows_su  │
+│    mmary                                                                     │
+│    ├── windows_summary.json (execution parameters)                           │
+│    ├── windows_virus_summary.tsv (virus classification summary)              │
+│    ├── windows_plasmid_summary.tsv (plasmid classification summary)          │
+│    ├── windows_virus.fna (virus nucleotide FASTA file)                       │
+│    ├── windows_plasmid.fna (plasmid nucleotide FASTA file)                   │
+│    ├── windows_virus_proteins.faa (virus protein FASTA file)                 │
+│    ├── windows_plasmid_proteins.faa (plasmid protein FASTA file)             │
+│    ├── windows_virus_genes.tsv (virus gene annotation data)                  │
+│    └── windows_plasmid_genes.tsv (plasmid gene annotation data)              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[06:21:42] Executing genomad summary.                                           
+[06:21:42] Creating the                                                         
+           /scratch/goodarzilab/soleilwizman-arc/irg/exp2a_vpara/genomad/windows
+           _summary directory.                                                  
+[06:21:42] Using scores from aggregated-classification.                         
+[06:21:42] 0 plasmid(s) and 0 virus(es) were identified.                        
+[06:21:42] Nucleotide sequences were written to windows_plasmid.fna and         
+           windows_virus.fna.                                                   
+[06:21:42] Protein sequences were written to windows_plasmid_proteins.faa and   
+           windows_virus_proteins.faa.                                          
+[06:21:42] Gene annotation data was written to windows_plasmid_genes.tsv and    
+           windows_virus_genes.tsv.                                             
+[06:21:42] Summary files were written to windows_plasmid_summary.tsv and        
+           windows_virus_summary.tsv.                                           
+[06:21:42] geNomad summary finished!                                            

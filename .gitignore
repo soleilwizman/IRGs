@@ -10,3 +10,8 @@ data/exp3/raw/
 results/exp2a/df/
 results/exp2a/padloc/
 results/exp2a/genomad/
+results/exp2a_vpara/df/
+results/exp2a_vpara/padloc/
+results/exp2a_vpara/genomad/
+results/exp2a_vpara/win/
+results/exp2a_vpara/windows.fna

@@ -1,0 +1,228 @@
+rank	locus	assembly	genus	gtdb_species	ncbi_organism	strain	irg_type	gene_complete	protein_len	irg_coords	defense	n_systems	systems	mobile	n_neigh	contig_len	lab_status	collection_evidence	in_scored_set
+1	L00954	GCF_020567705.1	Acidocella	Acidocella sp020567705	Acidocella sp. KAb 2-4	KAb 2-4	Asp	True	346	NZ_JAJDJU010000040.1:9967-11007(+)	0.8333	3	PDC-S05;RM_Type_I;RM_type_I;SoFIC;SoFic	0.0	6	11306	isolated, not in a public collection		True
+2	L00991	GCF_023370075.1	Deinococcus	Deinococcus sp023370075	Deinococcus sp. QL22	QL22	Asp	True	347	NZ_CP097151.1:10508-11551(+)	0.4667	2	BREX;McrBC	1.0	15	561215	isolated, not in a public collection		True
+3	L00659	GCA_965223275.1	Nitrospira_E	Nitrospira_E sp965223275	Nitrospirales bacterium	1935713a-f4d8-487d-9b37-0ace22a13f9c	Glu	True	373	OZ244992.1:2520885-2522006(+)	0.3	3	Avs;HEC-05;RM_Type_I;RM_type_I	0.0	20	4105801	never grown		True
+4	L01103	GCF_048984525.1	Syntrophopropionicum	Syntrophopropionicum propionicicum_A	Pelotomaculum propionicicum	C1	Asp	True	343	NZ_JBMGJC010000016.1:37600-38631(+)	0.25	2	Azaca;RM_Type_III;RM_type_III	0.0	20	83347	isolated, not in a public collection		True
+5	L00819	GCF_003668575.1	Falsibacillus	Falsibacillus albus	Falsibacillus albus	GY 10110	Asp	True	362	NZ_RCVZ01000011.1:54741-55829(-)	0.25	1	Gabija;Menshen;gabija	0.0	20	178939	can be ordered	type material	True
+6	L00949	GCF_019355935.1	Comamonas	Comamonas sp019355935	Comamonas sp. Y33R10-2	Y33R10-2	Asp	True	347	NZ_CP079925.1:1252948-1253991(+)	0.2	2	HEC-06;RM_Type_I;RM_type_I	1.0	20	3839640	isolated, not in a public collection		True
+7	L00436	GCA_047600425.1	JABFXX01	JABFXX01 sp047600425	Kofleriaceae bacterium	5N094	Asp	True	444	JASGLC010000003.1:713554-714888(+)	0.2	2	Gabija;RM_Type_I;RM_type_I	0.0	20	6259750	never grown		True
+8	L00996	GCF_024753285.1	Telluria	Telluria pinisoli	Massilia pinisoli	JCM 31316	Asp	True	347	NZ_JANUGW010000003.1:249599-250642(-)	0.1765	3	PDC-S37;Prometheus;RM_Type_IIG;RM_type_IIG;TagI	0.0	17	477951	can be ordered	type material; JCM 31316	True
+9	L01019	GCF_030271215.1	Deinococcus	Deinococcus rhizophilus	Deinococcus rhizophilus	MIMF12	Asp	True	356	NZ_JASNGB010000066.1:6995-8065(-)	0.1667	1	druantia_other	1.0	12	14276	can be ordered	type material	True
+10	L00131	GCA_024635715.1	Gillisia	Gillisia sp024635715	Gillisia sp.	LH_M84	Glu	True	373	JAGXIK010000056.1:10426-11547(+)	0.1667	1	McrBC	0.0	12	16582	never grown		True
+11	L00569	GCA_963205275.1	Arctic95D-9	Arctic95D-9 sp963205275	Verrucomicrobiota bacterium	KLAP133	Glu	True	384	CAUJIH010000094.1:28345-29499(+)	0.15	2	PDC-S02;RM_Type_I	0.0	20	45090	never grown		True
+12	L00985	GCF_022802975.1	Flavobacterium	Flavobacterium pectinovorum_B	Flavobacterium pectinovorum	9	Glu	True	371	NZ_JAFEVZ010000008.1:37869-38984(-)	0.15	2	PDC-M12;SoFic	0.0	20	235781	isolated, not in a public collection		True
+13	L00770	GCF_002135295.1	Acinetobacter	Acinetobacter sp002135295	Acinetobacter sp. ANC 5054	ANC 5054	Glu	True	390	NZ_NEGG01000001.1:271562-272734(-)	0.15	1	RM_Type_I;RM_type_I	1.0	20	472573	isolated, not in a public collection		True
+14	L00000	GCA_002733805.1	Robiginitomaculum_B	Robiginitomaculum_B sp002733805	Robiginitomaculum sp.	NORP17	Asp	True	353	NVXG01000049.1:14783-15844(-)	0.15	1	RM_Type_I;RM_type_I	0.0	20	32818	never grown		True
+15	L01076	GCF_044803185.1	Mesobacillus_B	Mesobacillus_B maritimus_B	Mesobacillus maritimus	ADH-29	Asp	True	361	NZ_CP085225.1:1734180-1735265(-)	0.15	1	PDC-M33	0.0	20	5701365	isolated, not in a public collection		True
+16	L00229	GCA_036277895.1	DASUME01	DASUME01 sp036277895	Polyangiales bacterium	SMAG_U1563	Asp	True	375	DASUME010000366.1:7154-8281(+)	0.1429	1	PD-T4-6	0.0	7	9376	never grown		True
+17	L00500	GCA_903904835.1	Schlesneria	Schlesneria sp903904835	uncultured Schlesneria sp.	AM-lipid-02-D2_bin-1310	Glu	True	379	CAIVEI010000143.1:31652-32791(-)	0.1333	1	HEC-01	0.0	15	36420	never grown		True
+18	L00361	GCA_044356935.1	JADCJN01	JADCJN01 sp044356935	Silvanigrellaceae bacterium	ME2015-08-22_3300042470_group6_bin159	Glu	True	369	JBIKVI010000173.1:4469-5578(-)	0.125	1	PDC-S07	0.0	8	9409	never grown		True
+19	L00065	GCA_017457085.1	JAHHUH01	JAHHUH01 sp017457085	Phascolarctobacterium sp.	RGIG3840	Asp	True	357	JAFTID010000007.1:7842-8915(+)	0.1111	1	Septu;septu_type_I	0.0	18	62453	never grown		True
+20	L01195	GCF_937926365.1	Azohydromonas	Azohydromonas sp937926365	uncultured Azohydromonas sp.	SRR4028131_bin.25_CONCOCT_v1.1_MAG	Asp	True	347	NZ_CALAOH010000255.1:159051-160094(-)	0.1053	2	PDC-M16;Viperin;viperin_solo	1.0	19	170844	never grown		True
+21	L00096	GCA_019752375.1	JAIEMG01	JAIEMG01 sp019752375	Gemmataceae bacterium	co.spades.CONCOCT.2.5kb_030	Glu	True	400	JAIEMG010000044.1:17888-19090(+)	0.1053	1	RM_Type_II;RM_type_II	0.0	19	28026	never grown		True
+22	L00922	GCF_017377355.1	Desulfonema	Desulfonema limicola	Desulfonema limicola	5ac10	Asp	True	346	NZ_CP061799.1:3841485-3842525(+)	0.1	2	PDC-S03;PDC-S32	0.0	20	6908045	can be ordered	type material; DSM 2076	True
+23	VPARA	GCF_000430425.1	Vibrio	Vibrio parahaemolyticus	Vibrio parahaemolyticus O1:K33 str. CDC_K4557	CDC_K4557	Glu	True	367	NC_021848.1:935051-936154(+) WP_020838810.1	0.1	2	Other_Type_IV;VP1839	0.0	20	3331580	isolated, not in a public collection		False
+24	L00709	GCF_000466425.1	Capnocytophaga	Capnocytophaga sp000466425	Capnocytophaga sp. oral taxon 863 str. F0517	F0517	Glu	True	363	NZ_KE992117.1:198168-199259(-)	0.1	1	AbiE	0.0	20	218100	isolated, not in a public collection		True
+25	L00775	GCF_002262935.1	Lottiidibacillus	Lottiidibacillus patelloidae	Lottiidibacillus patelloidae	SA5d-4	Asp	True	361	NZ_NPIA01000004.1:51648-52733(-)	0.1	1	McrBC	0.0	20	293508	can be ordered	type material	True
+26	L00824	GCF_003851045.1	Paenibacillus_D	Paenibacillus_D sp003851045	Paenibacillus sp. 598K	598K	Asp	True	360	NZ_BFBX01000022.1:25328-26410(+)	0.1	1	AbiL	0.0	20	81551	isolated, not in a public collection		True
+27	L01092	GCF_047238105.1	Paenibacillus_D	Paenibacillus_D sp047238105	Paenibacillus jepli	1P07SE	Asp	True	359	NZ_JBDFMD010000001.1:4119005-4120084(-)	0.1	1	AbiL	0.0	20	7279940	can be ordered	type material	True
+28	L01002	GCF_029125915.1	Polaribacter	Polaribacter bernardetii	Tenacibaculum bernardetii	PVT-9a	Glu	True	368	NZ_JAQJCU010000023.1:940-2046(+)	0.1	1	Nemetona	0.0	10	11713	can be ordered	type material	True
+29	L01189	GCF_902804475.1	Flavobacterium	Flavobacterium bizetiae	Flavobacterium bizetiae	CIP 105534	Glu	True	371	NZ_CADCSU010000082.1:203-1318(+)	0.1	1	PDC-S05	0.0	10	17014	can be ordered	type material; CIP 105534	True
+30	L00169	GCA_028693975.1	JAQUUF01	JAQUUF01 sp028693975	Acidaminococcaceae bacterium	STD2_137	Asp	True	345	JAQUUF010000008.1:1176-2213(+)	0.0909	1	RM_Type_IIG;RM_type_IIG	0.0	11	15202	never grown		True
+31	L00170	GCA_028693975.1	JAQUUF01	JAQUUF01 sp028693975	Acidaminococcaceae bacterium	STD2_137	Asp	True	351	JAQUUF010000008.1:119-1174(+)	0.0909	1	RM_Type_IIG;RM_type_IIG	0.0	11	15202	never grown		True
+32	L00813	GCF_003569765.1	Caldimonas	Caldimonas tepidiphila	Caldimonas tepidiphila	YIM 730274	Asp	True	347	NZ_QXMG01000095.1:4260-5303(+)	0.0769	1	Viperin;viperin_solo	1.0	13	14778	can be ordered	type material; KCTC 52716	True
+33	L00048	GCA_016791105.1	JAEUNM01	JAEUNM01 sp016791105	Rhodocyclaceae bacterium	new MAG-173	Asp	True	347	JAEUNM010000003.1:12729-13772(+)	0.0714	1	HEC-06;RM_type_IV	0.0	14	18417	never grown		True
+34	L00470	GCA_900547415.1	Phascolarctobacterium_A	Phascolarctobacterium_A sp900547415	uncultured Phascolarctobacterium sp.	UMGS983	Asp	True	387	URGS01000005.1:4306-5469(+)	0.0625	1	PD-T4-6	0.0	16	96046	never grown		True
+35	L00265	GCA_037143135.1	JAABPW01	JAABPW01 sp037143135	bacterium	ELA110	Glu	True	375	JBAWZH010000087.1:4754-5881(-)	0.0556	1	PDC-S02	0.0	18	10028	never grown		True
+36	L00642	GCA_964511065.1	CALBRZ01	CALBRZ01 sp964511065	uncultured Pirellulales bacterium	SRP268622_co1_28	Glu	True	376	CAZEEG010000062.1:22577-23707(+)	0.0526	1	PD-T4-6	0.0	19	34094	never grown		True
+37	L00785	GCF_002902965.1	Paraburkholderia	Paraburkholderia hospita	Paraburkholderia hospita	DSM 17164	Asp	True	347	NZ_CP026108.1:438310-439353(+)	0.05	1	Dag	1.0	20	971216	can be ordered	type material; DSM 17164	True
+38	L01200	GCF_958453765.1	Phascolarctobacterium_A	Phascolarctobacterium_A succinatutens_B	Phascolarctobacterium succinatutens	SRR22541659_bin.19_MetaWRAP_v1.3_MAG	Asp	True	362	NZ_CAUDZA010000006.1:22595-23683(+)	0.05	1	AbiD	0.2	20	90231	never grown		True
+39	L00335	GCA_041181185.1	Cyanobium	Cyanobium sp041181185	Cyanobacteriota bacterium	pamunkeyriver_2019_sw_WHONDRS-S19S_0054_A_bin.56	Glu	True	373	JBEGQC010000012.1:12681-13802(+)	0.05	1	PD-T4-6	0.0	20	140194	never grown		True
+40	L00537	GCA_937927735.1	CALBRZ01	CALBRZ01 sp937927735	uncultured Planctomycetales bacterium	SRR5251193_bin.32_CONCOCT_v1.1_MAG	Glu	True	377	CALBRZ010000046.1:55781-56914(-)	0.05	1	PD-T4-6	0.0	20	73479	never grown		True
+41	L00927	GCF_017579965.1	Salegentibacter	Salegentibacter sp017579965	Salegentibacter sp. BDJ18	BDJ18	Asp	True	353	NZ_JAFLQX010000028.1:104787-105848(-)	0.05	1	HEC-06	0.0	20	176724	isolated, not in a public collection		True
+42	L01149	GCF_900108945.1	Paraburkholderia	Paraburkholderia diazotrophica	Paraburkholderia diazotrophica	LMG 26031	Asp	True	347	NZ_FNYE01000023.1:89001-90044(+)	0.05	1	Dag	0.0	20	128271	can be ordered	type material; LMG 26031	True
+43	L00112	GCA_022482815.1	Acidaminococcus	Acidaminococcus sp022482815	Acidaminococcus sp.	UW_MP_ACID1_1	Asp	True	363	JAKVOM010000001.1:752344-753435(+)	0.0	0		1.0	20	3057042	never grown		True
+44	L00906	GCF_014640075.1	Camelimonas	Camelimonas reniformis	Chelatococcus reniformis	CGMCC 1.12919	Asp	True	365	NZ_BMGG01000002.1:117459-118556(+)	0.0	0		1.0	20	807233	can be ordered	type material; CGMCC 1.12919	True
+45	L00011	GCA_004173455.1	Alkanindiges	Alkanindiges sp004173455	Moraxellaceae bacterium	PMG_235	Glu	True	394	SECL01000015.1:4250-5434(-)	0.0	0		1.0	16	72897	never grown		True
+46	L00208	GCA_031180405.1	Metabacillus	Metabacillus sp031180405	Bacillus sp. (in: firmicutes)	RH59_bin.048	Asp	True	348	JAPSLU010000007.1:10244-11290(+)	0.0	0		1.0	19	59370	never grown		True
+47	L00247	GCA_036786185.1	Acidovorax	Acidovorax sp036786185	Acidovorax sp.	CTOTU45678	Asp	True	345	DAIQRN010000079.1:4002-5039(+)	0.0	0		1.0	9	8864	never grown		True
+48	L00452	GCA_050259735.1	Magnetospirillum	Magnetospirillum sp050259735	Bacteroidota bacterium	MAG159	Asp	True	355	JBLNBE010000035.1:49048-50115(-)	0.0	0		1.0	19	59270	never grown		True
+49	L01030	GCF_032064305.1	Stutzerimonas	Stutzerimonas sp032064305	Pseudomonas sp.	CTOTU49091	Asp	True	347	NZ_DAMBNU010000014.1:1682-2725(-)	0.0	0		1.0	13	114108	never grown		True
+50	L00874	GCF_009720735.1	Heliobacterium	Heliobacterium mobile	Heliobacterium mobile	DSM 6151	Asp	True	358	NZ_WNKU01000036.1:15733-16809(-)	0.0	0		0.3077	13	21462	can be ordered	type material; DSM 6151	True
+51	L00006	GCA_004134985.1	Paenibacillus_D	Paenibacillus_D sp004134985	Paenibacillaceae bacterium	CAVE-418	Asp	True	346	REGQ01000008.1:82837-83877(+)	0.0	0		0.0	20	216045	isolated, not in a public collection		True
+52	L00027	GCA_009926615.1	RFOM01	RFOM01 sp009926615	Pseudomonadota bacterium	WB4_1_1462	Glu	True	376	RFOM01000005.1:25116-26246(-)	0.0	0		0.0	20	88976	never grown		True
+53	L00033	GCA_013298565.1	Elstera	Elstera sp013298565	Alphaproteobacteria bacterium	bin54.metabat.ball.029	Asp	True	347	JAAFIC010000018.1:31782-32825(-)	0.0	0		0.0	20	42767	never grown		True
+54	L00038	GCA_014191755.1	Cyanobium	Cyanobium sp014191755	Cyanobium sp.	LBMAG_Cyanobacteria_epi.bin3	Glu	True	374	BJHE01000026.1:11730-12854(-)	0.0	0		0.0	20	28783	never grown		True
+55	L00053	GCA_016868315.1	RFOM01	RFOM01 sp016868315	Betaproteobacteria bacterium	M_surface_10_m2_064	Glu	True	371	VGHE01000002.1:209540-210655(-)	0.0	0		0.0	20	470465	never grown		True
+56	L00089	GCA_019416065.1	Acidaminococcus	Acidaminococcus sp019416065	Acidaminococcus sp.	HRGM_Genome_3823	Asp	True	347	DXYB01000019.1:10399-11442(+)	0.0	0		0.0	20	36190	never grown		True
+57	L00146	GCA_024958715.1	Cyanobium	Cyanobium sp024958715	Cyanobium sp. FGCU52	FGCU52	Glu	True	370	JANWUS010000038.1:12717-13829(+)	0.0	0		0.0	20	99691	never grown		True
+58	L00157	GCA_026389265.1	Cyanobium	Cyanobium sp026389265	Cyanobacteriota bacterium	LacPavin_0920_WC57_MAG_66_18	Glu	True	374	JAPLIE010000045.1:21921-23045(+)	0.0	0		0.0	20	75743	never grown		True
+59	L00175	GCA_029004715.1	JAAYAE01	JAAYAE01 sp029004715	Acidaminococcaceae bacterium	STF2_16	Asp	True	345	JAQVYX010000011.1:15504-16541(+)	0.0	0		0.0	20	33112	never grown		True
+60	L00180	GCA_029213005.1	Arctic95D-9	Arctic95D-9 sp029213005	Verrucomicrobiales bacterium	bin_ma_oilr2.032	Glu	True	410	JARGPI010000004.1:54676-55908(+)	0.0	0		0.0	20	376374	never grown		True
+61	L00192	GCA_029945945.1	Algoriphagus	Algoriphagus sp029945945	Algoriphagus sp.	K-2018 MAG001	Glu	True	367	JAQSDM010000005.1:1051875-1052978(-)	0.0	0		0.0	20	1139897	never grown		True
+62	L00219	GCA_035345895.1	DAORDI01	DAORDI01 sp035345895	Leptospiraceae bacterium	AMR_MDS_0884	Asp	True	357	DAORDI010000004.1:34106-35179(+)	0.0	0		0.0	20	53705	never grown		True
+63	L00252	GCA_036788835.1	JALCSJ01	JALCSJ01 sp036788835	Acidaminococcaceae bacterium	CTOTU1907	Asp	True	350	DAIQMR010000001.1:127166-128218(-)	0.0	0		0.0	20	186721	never grown		True
+64	L00253	GCA_036788835.1	JALCSJ01	JALCSJ01 sp036788835	Acidaminococcaceae bacterium	CTOTU1907	Asp	True	345	DAIQMR010000001.1:126132-127169(-)	0.0	0		0.0	20	186721	never grown		True
+65	L00276	GCA_039595375.1	Epilithonimonas	Epilithonimonas sp039595375	Chryseobacterium sp.	SMAGNO53	Glu	True	372	JBCNLQ010000029.1:15329-16447(-)	0.0	0		0.0	20	42405	never grown		True
+66	L00282	GCA_039799905.1	RFOM01	RFOM01 sp039799905	Pseudomonadota bacterium	icacos_2019_sw_WHONDRS-S19S_0094_B_bin.37	Glu	True	378	JBDLRP010000048.1:49979-51115(+)	0.0	0		0.0	20	74023	never grown		True
+67	L00288	GCA_039935255.1	Gelidibacter	Gelidibacter sp039935255	Gelidibacter sp.	cluster2_bin.8	Glu	True	370	JBDTKP010000158.1:11628-12740(+)	0.0	0		0.0	20	27216	never grown		True
+68	L00303	GCA_040399125.1	Cyanobium	Cyanobium sp040399125	Cyanobium sp.	EUL_250	Glu	True	370	JBBASR010000008.1:40771-41883(+)	0.0	0		0.0	20	63365	never grown		True
+69	L00308	GCA_040399515.1	Cyanobium	Cyanobium sp040399515	Cyanobium sp.	EUL_233	Glu	True	381	JBBASA010000006.1:17019-18164(+)	0.0	0		0.0	20	103319	never grown		True
+70	L00324	GCA_040905585.1	Arctic95D-9	Arctic95D-9 sp040905585	Verrucomicrobiales bacterium	LejiaC_63_26	Glu	True	390	JBBDRG010000064.1:24597-25769(-)	0.0	0		0.0	20	102431	never grown		True
+71	L00346	GCA_041391085.1	JAHBVH01	JAHBVH01 sp041391085	Caldilineaceae bacterium	BC1.69	Asp	True	344	JAWKOU010000001.1:13975960-13976994(-)	0.0	0		0.0	20	14277107	never grown		True
+72	L00356	GCA_044345855.1	Cyanobium	Cyanobium sp044345855	Cyanobium sp.	ME2006-07-12D11_3300042448_group2_bin104	Glu	True	385	JBIJAG010000020.1:60486-61643(+)	0.0	0		0.0	20	69398	never grown		True
+73	L00376	GCA_044376695.1	RFOM01	RFOM01 sp039797135	Silvanigrellaceae bacterium	ME2017-07-11_3300034066_group7_bin212	Glu	True	368	JBILKM010000006.1:18516-19622(+)	0.0	0		0.0	20	89462	never grown		True
+74	L00382	GCA_044507075.1	DASUME01	DASUME01 sp044507075	Myxococcales bacterium	mag.101f	Asp	True	356	JBIQKA010000026.1:11235-12305(+)	0.0	0		0.0	20	63667	never grown		True
+75	L00392	GCA_046047935.1	Cyanobium	Cyanobium sp046047935	Cyanobacteriota bacterium	sharkriverslough_2019_sw_WHONDRS-S19S_0042_B_bin.21	Glu	True	373	JBJOHA010000053.1:39952-41073(+)	0.0	0		0.0	20	76077	never grown		True
+76	L00403	GCA_046080685.1	Cyanobium	Cyanobium sp046080685	Cyanobium sp.	samp_4445_semibin_359	Glu	True	370	JBJTUJ010000071.1:9028-10140(+)	0.0	0		0.0	20	31116	never grown		True
+77	L00408	GCA_046297495.1	JBKBIP01	JBKBIP01 sp046297495	Gemmataceae bacterium	21I_069.bin.2	Asp	True	347	JBKBIP010000001.1:253702-254745(-)	0.0	0		0.0	20	289283	never grown		True
+78	L00414	GCA_046302135.1	AM-1111	AM-1111 sp046302135	Bacteroidota bacterium	samp_501_concoct_899	Asp	True	349	JBKCIQ010000047.1:46103-47152(-)	0.0	0		0.0	20	103816	never grown		True
+79	L00431	GCA_046342815.1	Cyanobium	Cyanobium sp046342815	Cyanobacteriota bacterium	samp_2145_metabat2_127	Glu	True	370	JBKDOV010000035.1:72519-73631(+)	0.0	0		0.0	20	99934	never grown		True
+80	L00442	GCA_047601445.1	DASUME01	DASUME01 sp047601445	Myxococcales bacterium	5N416	Asp	True	349	JASGJH010000001.1:4733848-4734897(+)	0.0	0		0.0	20	9502601	never grown		True
+81	L00482	GCA_902778455.1	RUG12372	RUG12372 sp902778455	uncultured Selenomonadaceae bacterium	RUG12372	Asp	True	356	CACYXR010000024.1:28619-29689(-)	0.0	0		0.0	20	93104	never grown		True
+82	L00525	GCA_905215645.1	Acidaminococcus	Acidaminococcus sp905215645	uncultured bacterium	ERR1600592-bin.44	Asp	True	348	CAJMQS010000023.1:13521-14567(-)	0.0	0		0.0	20	35220	never grown		True
+83	L00526	GCA_905215645.1	Acidaminococcus	Acidaminococcus sp905215645	uncultured bacterium	ERR1600592-bin.44	Asp	True	352	CAJMQS010000023.1:14564-15622(-)	0.0	0		0.0	20	35220	never grown		True
+84	L00543	GCA_943372025.1	Cyanobium	Cyanobium sp943372025	Synechococcus sp. UW140	JJ-M1A6-103-1-mx-bin641	Glu	True	374	CALRXC020000019.1:7888-9012(-)	0.0	0		0.0	20	68815	never grown		True
+85	L00558	GCA_947466075.1	Prosthecobacter	Prosthecobacter sp947466075	Verrucomicrobiaceae bacterium	RE-9nov16-393	Glu	True	369	CANIBP010000004.1:121771-122880(-)	0.0	0		0.0	20	192074	never grown		True
+86	L00564	GCA_947504225.1	Brumimicrobium	Brumimicrobium ulvae	Brumimicrobium ulvae	4-911.fasta	Glu	True	365	CANNGT010000001.1:378263-379360(-)	0.0	0		0.0	20	528012	never grown		True
+87	L00575	GCA_963668555.2	CAXXIC01	CAXXIC01 sp963668555	Bacteroidales bacterium	e4d0c2ca-6ccd-4873-a0f1-298438c63974	Glu	True	368	CAXXIC010000001.1:285913-287019(+)	0.0	0		0.0	20	5245459	never grown		True
+88	L00581	GCA_963678395.1	JAAYAE01	JAAYAE01 sp963678395	Acidaminococcaceae bacterium	b59dac7f-2c94-4ec7-b5eb-32282db043e4	Asp	True	345	OY782827.1:51666-52703(-)	0.0	0		0.0	20	2156123	never grown		True
+89	L00588	GCA_963716065.1	Aequorivita	Aequorivita sp963716065	uncultured Flavobacteriaceae bacterium	MFD03250.bin.1.59	Glu	True	368	OY970287.1:105771-106877(-)	0.0	0		0.0	20	3648608	never grown		True
+90	L00594	GCA_963767535.1	JAJPHU01	JAJPHU01 sp963767535	uncultured Planctomycetota bacterium	MFD09603.bin.2.111	T	True	389	CAVYEC010000003.1:4348618-4349787(+)	0.0	0		0.0	20	4776822	never grown		True
+91	L00601	GCA_963793665.1	Paenibacillus_Z	Paenibacillus_Z sp963793665	uncultured Paenibacillaceae bacterium	MFD03899.bin.2.17	Asp	True	345	CAWCBD010000003.1:116053-117090(-)	0.0	0		0.0	20	241279	never grown		True
+92	L00606	GCA_963835245.1	JAJPHU01	JAJPHU01 sp963835245	uncultured Planctomycetota bacterium	MFD09603.bin.2.22	T	True	388	CAWIEZ010000007.1:469824-470990(-)	0.0	0		0.0	20	910992	never grown		True
+93	L00611	GCA_963849325.1	JAJPHU01	JAJPHU01 sp963849325	uncultured Planctomycetota bacterium	MFD09603.bin.2.73	T	True	399	CAWKHF010000008.1:51572-52771(+)	0.0	0		0.0	20	254608	never grown		True
+94	L00621	GCA_964445985.1	CAYUMU01	CAYUMU01 sp964445985	uncultured Pirellulales bacterium	SRP344714_co2_122	Asp	True	350	CAYUMU010000030.1:37878-38930(+)	0.0	0		0.0	20	63079	never grown		True
+95	L00648	GCA_964515685.1	DASUME01	DASUME01 sp964515685	uncultured Polyangiales bacterium	SRP344714_co2_314	Asp	True	364	CAZEWA010000009.1:25714-26808(+)	0.0	0		0.0	20	51134	never grown		True
+96	L00653	GCA_965200355.1	Bin18	Bin18 sp965200355	uncultured Binatia bacterium (SeqCode)	5f0d318e-1668-4b86-9731-a3c73843edec	Glu	True	383	OZ241351.1:583632-584783(-)	0.0	0		0.0	20	3829929	never grown		True
+97	L00664	GCA_965233625.1	G965233625	G965233625 sp965233625	Pirellulaceae bacterium	828c6eb6-e98b-456e-8040-4ab2280a49ec	Glu	True	380	OZ247499.1:4205367-4206509(-)	0.0	0		0.0	20	7813638	never grown		True
+98	L00687	GCF_000378485.1	Flavobacterium	Flavobacterium rivuli	Flavobacterium rivuli WB 3.3-2 = DSM 21788	DSM 21788	Glu	True	365	NZ_KB899974.1:93055-94152(-)	0.0	0		0.0	20	158353	can be ordered	type material; DSM 21788	True
+99	L00692	GCF_000423005.1	Gelidibacter	Gelidibacter mesophilus	Gelidibacter mesophilus DSM 14095	DSM 14095	Glu	True	369	NZ_AUHD01000001.1:696500-697609(+)	0.0	0		0.0	20	788082	can be ordered	type material; DSM 14095	True
+100	L00697	GCF_000425045.1	Acidaminococcus	Acidaminococcus intestini	Acidaminococcus intestini DSM 21505	DSM 21505	Glu	True	361	NZ_AULA01000009.1:54686-55771(+)	0.0	0		0.0	20	79761	can be ordered	type material; DSM 21505	True
+101	L00704	GCF_000428485.1	Epilithonimonas	Epilithonimonas tenax	Epilithonimonas tenax DSM 16811	DSM 16811	Glu	True	364	NZ_AUAA01000004.1:17072-18166(-)	0.0	0		0.0	20	143474	can be ordered	type material; DSM 16811	True
+102	L00715	GCF_000612625.1	Neobacillus	Neobacillus jeddahensis	Neobacillus jeddahensis	JCE	Asp	True	347	NZ_CCAS010000052.1:16923-17966(+)	0.0	0		0.0	20	29509	can be ordered	type material	True
+103	L00720	GCF_000744835.1	Flavobacterium	Flavobacterium sp000744835	Flavobacterium sp. 83	83	Glu	True	371	NZ_JQMS01000001.1:2822027-2823142(+)	0.0	0		0.0	20	3790620	isolated, not in a public collection		True
+104	L00732	GCF_000966195.1	Domibacillus	Domibacillus robiginosus	Domibacillus robiginosus	WS 4628	Asp	True	342	NZ_LAHL01000041.1:29739-30767(-)	0.0	0		0.0	20	103550	can be ordered	type material	True
+105	L00737	GCF_001418085.1	Lacinutrix	Lacinutrix algicola	Lacinutrix algicola	AKS293	Glu	True	374	NZ_LIQH01000039.1:142653-143777(+)	0.0	0		0.0	20	449564	can be ordered	type material; JCM 13825	True
+106	L00743	GCF_001424105.1	Chryseobacterium	Chryseobacterium sp001424105	Chryseobacterium sp. Leaf394	Leaf394	Glu	True	364	NZ_LMQH01000014.1:44636-45730(-)	0.0	0		0.0	20	345739	isolated, not in a public collection		True
+107	L00749	GCF_001678675.1	Gelidibacter	Gelidibacter algens	Gelidibacter algens	ACAM 536	Glu	True	371	NZ_LZRN01000003.1:47347-48462(+)	0.0	0		0.0	20	201937	can be ordered	type material; ATCC 700364	True
+108	L00754	GCF_001866725.1	Peribacillus	Peribacillus sp001866725	Bacillus sp. MUM 13	MUM 13	Asp	True	342	NZ_MLYQ01000040.1:27603-28631(-)	0.0	0		0.0	20	121947	isolated, not in a public collection		True
+109	L00759	GCF_001936475.1	Algoriphagus	Algoriphagus marinus	Algoriphagus marinus	am2	Glu	True	365	NZ_MSPQ01000002.1:493505-494602(-)	0.0	0		0.0	20	540737	can be ordered	type material	True
+110	L00764	GCF_002019605.1	Alkalihalobacterium	Alkalihalobacterium alkalinitrilicum	Alkalihalobacterium alkalinitrilicum	DSM 22532	Asp	True	345	NZ_KV917368.1:867204-868241(+)	0.0	0		0.0	20	5508547	can be ordered	type material; DSM 22532	True
+111	L00780	GCF_002844555.1	Brumimicrobium	Brumimicrobium salinarum	Brumimicrobium salinarum	LHR20	Glu	True	368	NZ_PJNI01000011.1:41835-42941(-)	0.0	0		0.0	20	116418	can be ordered	type material	True
+112	L00791	GCF_003025005.1	Brumimicrobium	Brumimicrobium mesophilum	Brumimicrobium mesophilum	JCM 14063	Glu	True	369	NZ_PVSS01000006.1:219164-220273(-)	0.0	0		0.0	20	271818	can be ordered	type material; JCM 14063	True
+113	L00796	GCF_003130795.1	Azospirillum	Azospirillum thermophilum	Azospirillum thermophilum	CFH 70021	Asp	True	347	NZ_CP029358.1:226197-227240(+)	0.0	0		0.0	20	405625	can be ordered	type material	True
+114	L00802	GCF_003143775.1	Brumimicrobium	Brumimicrobium oceani	Brumimicrobium oceani	C305	Glu	True	368	NZ_QFRJ01000002.1:529784-530890(+)	0.0	0		0.0	20	590491	can be ordered	type material	True
+115	L00808	GCF_003402975.1	Brumimicrobium	Brumimicrobium aurantiacum	Brumimicrobium aurantiacum	N62	Glu	True	365	NZ_QURB01000009.1:57045-58142(-)	0.0	0		0.0	20	200514	can be ordered	type material	True
+116	L00835	GCF_003945345.1	Paenibacillus_Z	Paenibacillus_Z baekrokdamisoli	Paenibacillus baekrokdamisoli	KCTC 33723	Asp	True	362	NZ_AP019308.1:4019064-4020152(-)	0.0	0		0.0	20	7261317	can be ordered	type material; KCTC 33723	True
+117	L00840	GCF_004115975.1	Gelidibacter	Gelidibacter gilvus	Gelidibacter gilvus	IC158	Glu	True	369	NZ_SDDZ01000002.1:561779-562888(-)	0.0	0		0.0	20	620360	can be ordered	type material	True
+118	L00850	GCF_007751035.1	Lignipirellula	Lignipirellula cremea	Lignipirellula cremea	Pla85_3_4	Glu	True	369	NZ_CP036433.1:6901486-6902595(-)	0.0	0		0.0	20	9565229	can be ordered	type material	True
+119	L00868	GCF_009696675.1	Acidaminococcus	Acidaminococcus sp000437815	Acidaminococcus fermentans	WCA-389-WT-5B	Asp	True	352	NZ_VULN01000006.1:99333-100391(-)	0.0	0		0.0	20	138861	can be ordered	DSM 105754	True
+120	L00885	GCF_011440305.1	Paenibacillus_S	Paenibacillus_S agricola	Paenibacillus agricola	S3N08	Asp	True	442	NZ_JAAOIW010000001.1:613673-615001(-)	0.0	0		0.0	20	969877	can be ordered	type material	True
+121	L00891	GCF_012524115.1	Sutcliffiella_A	Sutcliffiella_A sp012524115	Bacillus sp. RO1	RO1	Asp	True	348	NZ_JAAZWB010000087.1:79418-80464(+)	0.0	0		0.0	20	294795	isolated, not in a public collection		True
+122	L00901	GCF_014212125.1	Cohnella	Cohnella nanjingensis	Cohnella nanjingensis	DSM 28246	Asp	True	347	NZ_JACJVP010000041.1:74787-75830(-)	0.0	0		0.0	20	261442	can be ordered	type material; DSM 28246	True
+123	L00917	GCF_016908515.1	Virgibacillus_M	Virgibacillus_M halotolerans	Virgibacillus halotolerans	DSM 25060	Asp	True	356	NZ_JAFBEA010000008.1:21147-22217(-)	0.0	0		0.0	20	167471	can be ordered	type material; DSM 25060	True
+124	L00933	GCF_017581925.1	Gelidibacter	Gelidibacter pelagius	Gelidibacter pelagius	DF109	Glu	True	370	NZ_JAGEVG010000005.1:171551-172663(-)	0.0	0		0.0	20	226296	can be ordered	type material	True
+125	L00943	GCF_019263805.1	Polaribacter	Polaribacter sp011379025	Polaribacter sp. NJDZ03	NJDZ03	Glu	True	368	NZ_CP079195.1:2245925-2247031(+)	0.0	0		0.0	20	4078668	isolated, not in a public collection		True
+126	L00959	GCF_020731285.1	Cohnella	Cohnella sp020731285	Cohnella baijiui	REN36	Asp	True	347	NZ_JAJFOW010000023.1:74564-75607(+)	0.0	0		0.0	20	103510	can be ordered	type material	True
+127	L00964	GCF_021044795.1	Acidaminococcus	Acidaminococcus hominis	Acidaminococcus hominis	NSJ-142	Asp	True	347	NZ_JAJNOP010000001.1:34086-35129(+)	0.0	0		0.0	20	266997	can be ordered	type material	True
+128	L00970	GCF_021261315.1	Epilithonimonas	Epilithonimonas sp021261315	Epilithonimonas sp. JDS	JDS	Glu	True	372	NZ_JAJSAX010000001.1:545272-546390(+)	0.0	0		0.0	20	1435943	isolated, not in a public collection		True
+129	L00975	GCF_022458865.1	Paenibacillus_S	Paenibacillus_S periandrae	Paenibacillus periandrae	PM10	Asp	True	360	NZ_JAJNMU010000001.1:279859-280941(-)	0.0	0		0.0	20	569750	can be ordered	type material	True
+130	L01008	GCF_029525555.1	Cohnella	Cohnella ginsengisoli	Cohnella ginsengisoli	DSM 18997	Asp	True	347	NZ_JAPDHZ010000003.1:794845-795888(-)	0.0	0		0.0	20	2121708	can be ordered	type material; DSM 18997	True
+131	L01014	GCF_030014955.1	Cohnella	Cohnella hashimotonis	Cohnella hashimotonis	F6_2S_P_1	Asp	True	347	NZ_JAGRPV010000001.1:5394977-5396020(-)	0.0	0		0.0	20	8667868	can be ordered	type material	True
+132	L01024	GCF_031995545.1	Telluria	Telluria sp031995545	Massilia sp.	CTOTU48092	Asp	True	347	NZ_DAMAGA010000001.1:69610-70653(+)	0.0	0		0.0	20	415465	never grown		True
+133	L01035	GCF_032341995.1	Domibacillus	Domibacillus indicus_A	Domibacillus sp. DTU_2020_1001157_1_SI_ALB_TIR_016	DTU_2020_1001157_1_SI_ALB_TIR_016	Asp	True	342	NZ_CP135438.1:1562678-1563706(-)	0.0	0		0.0	20	1711846	isolated, not in a public collection		True
+134	L01045	GCF_037963805.1	Cohnella	Cohnella sp037963805	Cohnella sp. 56	56	Asp	True	347	NZ_JAZDQE010000019.1:94287-95330(-)	0.0	0		0.0	20	124382	isolated, not in a public collection		True
+135	L01050	GCF_038002185.1	Paenibacillus_S	Paenibacillus_S sp038002185	Paenibacillus sp. FSL H7-0331	FSL H7-0331	Asp	True	360	NZ_JBBOBT010000001.1:6217403-6218485(+)	0.0	0		0.0	20	9605319	isolated, not in a public collection		True
+136	L01060	GCF_039962255.1	Nodosilinea	Nodosilinea sp014696165	Leptolyngbya subtilissima AS-A7	AS-A7	Glu	True	367	NZ_JAMPKY010000002.1:420455-421558(-)	0.0	0		0.0	20	578773	isolated, not in a public collection		True
+137	L01071	GCF_042656405.1	Paenibacillus_Z	Paenibacillus_Z solisilvae	Paenibacillus solisilvae	CGMCC 1.16619	Asp	True	345	NZ_JBHSOW010000032.1:8439-9476(+)	0.0	0		0.0	20	203872	can be ordered	type material; CGMCC 1.16619	True
+138	L01081	GCF_044962685.1	Oceanobacter	Oceanobacter antarcticus	Oceanobacter antarcticus	wDCs-4	Glu	True	369	NZ_JBBKTX010000001.1:17143-18252(+)	0.0	0		0.0	20	329831	can be ordered	type material	True
+139	L01097	GCF_048572925.1	Peribacillus	Peribacillus sp048572925	Peribacillus sp. B-H-3	B-H-3	Asp	True	342	NZ_CP183879.1:4648496-4649524(-)	0.0	0		0.0	20	4664557	isolated, not in a public collection		True
+140	L01108	GCF_049310925.1	Virgibacillus_F	Virgibacillus_F sp049310925	Virgibacillus sp. DJP39	DJP39	Asp	True	349	NZ_JBMERP010000013.1:50434-51483(-)	0.0	0		0.0	20	66332	isolated, not in a public collection		True
+141	L01113	GCF_050873445.1	Acidaminococcus	Acidaminococcus sp050873445	Acidaminococcus sp.	CM_BacAci2191.88	Asp	True	347	NZ_JBNMIU010000003.1:25642-26685(+)	0.0	0		0.0	20	81702	never grown		True
+142	L01120	GCF_052119625.1	Flavobacterium	Flavobacterium sp052119625	Flavobacterium sp. W21_SRS_FM7	W21_SRS_FM7	Glu	True	371	NZ_JBGQOL010000001.1:111885-113000(-)	0.0	0		0.0	20	525333	isolated, not in a public collection		True
+143	L01126	GCF_052216985.1	Acidaminococcus	Acidaminococcus fermentans_A	Acidaminococcus nyctereutis	LBK-2	Asp	True	348	NZ_JBQOUY010000007.1:59844-60890(-)	0.0	0		0.0	20	97594	can be ordered	type material	True
+144	L01127	GCF_052216985.1	Acidaminococcus	Acidaminococcus fermentans_A	Acidaminococcus nyctereutis	LBK-2	Asp	True	352	NZ_JBQOUY010000007.1:60887-61945(-)	0.0	0		0.0	20	97594	can be ordered	type material	True
+145	L01133	GCF_900095825.1	Acidaminococcus	Acidaminococcus massiliensis	Acidaminococcus massiliensis	Marseille-P2828	Asp	True	348	NZ_LT608315.1:573034-574080(-)	0.0	0		0.0	20	2625322	can be ordered	type material	True
+146	L01134	GCF_900095825.1	Acidaminococcus	Acidaminococcus massiliensis	Acidaminococcus massiliensis	Marseille-P2828	Asp	True	352	NZ_LT608315.1:574077-575135(-)	0.0	0		0.0	20	2625322	can be ordered	type material	True
+147	L01141	GCF_900106585.1	Acidaminococcus	Acidaminococcus timonensis	Acidaminococcus timonensis	Marseille-P2764T	Asp	True	347	NZ_FNWH01000004.1:305068-306111(-)	0.0	0		0.0	20	336400	can be ordered	type material	True
+148	L01154	GCF_900112495.1	Peribacillus	Peribacillus sp900112495	Bacillus sp. OV322	OV322	Asp	True	342	NZ_FOMA01000002.1:438158-439186(+)	0.0	0		0.0	20	699651	isolated, not in a public collection		True
+149	L01159	GCF_900114475.1	Paenibacillus_S	Paenibacillus_S sp900114475	Paenibacillus sp. 1_12	1_12	Asp	True	360	NZ_FOTE01000002.1:213917-214999(-)	0.0	0		0.0	20	831770	isolated, not in a public collection		True
+150	L01164	GCF_900129225.1	Schwartzia	Schwartzia succinivorans	Schwartzia succinivorans DSM 10502	DSM 10502	Asp	True	356	NZ_FQUG01000008.1:87544-88614(-)	0.0	0		0.0	20	102524	can be ordered	type material; DSM 10502	True
+151	L01171	GCF_900142735.1	Flavobacterium	Flavobacterium saccharophilum	Flavobacterium saccharophilum	DSM 1811	Glu	True	371	NZ_FRBY01000008.1:37553-38668(-)	0.0	0		0.0	20	85046	can be ordered	type material; DSM 1811	True
+152	L01177	GCF_900182815.1	Algoriphagus	Algoriphagus winogradskyi	Algoriphagus winogradskyi	DSM 15360	Glu	True	365	NZ_FXUA01000001.1:1030379-1031476(-)	0.0	0		0.0	20	1072608	can be ordered	type material; DSM 15360	True
+153	L01183	GCF_900538365.1	Acidaminococcus	Acidaminococcus sp900538365	uncultured Acidaminococcus sp.	UMGS3	Glu	True	361	NZ_UPXT01000021.1:10945-12030(-)	0.0	0		0.0	20	28371	never grown		True
+154	L00016	GCA_004299305.1	Methylobacter_A	Methylobacter_A sp004299305	Methylobacter sp.	DP16D_bin.19	Asp	True	347	SCPZ01000130.1:1023-2066(+)	0.0	0		0.0	12	9687	never grown		True
+155	L00021	GCA_009918675.1	RFOM01	RFOM01 sp009918675	bacterium	WB6_1A_297	Glu	True	376	RGDM01000070.1:9617-10747(+)	0.0	0		0.0	9	11877	never grown		True
+156	L00043	GCA_016235345.1	JACRLG01	JACRLG01 sp016235345	Deltaproteobacteria bacterium	NC_groundwater_1875_Pr3_B-0.1um_58_12	Asp	True	355	JACRLG010000028.1:87333-88400(+)	0.0	0		0.0	18	383290	never grown		True
+157	L00059	GCA_016873095.1	VGYC01	VGYC01 sp016873095	Planctomycetota bacterium	K_Offshore_120m_mx_222	Asp	True	347	VGYC01000019.1:3914-4957(+)	0.0	0		0.0	13	59985	never grown		True
+158	L00071	GCA_018435055.1	Syntrophopropionicum	Syntrophopropionicum sp018435055	Pelotomaculum sp.	SL1-B34.2	Asp	True	349	JAHDOA010000069.1:3714-4763(+)	0.0	0		0.0	13	13899	never grown		True
+159	L00078	GCA_018714505.1	Avacidaminococcus	Avacidaminococcus intestinavium	Candidatus Avacidaminococcus intestinavium	CHK160-1198	Asp	True	342	DVNI01000021.1:2372-3400(-)	0.0	0		0.0	13	56190	never grown		True
+160	L00083	GCA_018970725.1	V1-115	V1-115 sp018970725	Verrucomicrobiota bacterium	REEB427	Glu	True	370	JAGWVU010000028.1:62614-63726(+)	0.0	0		0.0	11	64087	never grown		True
+161	L00090	GCA_019416065.1	Acidaminococcus	Acidaminococcus sp019416065	Acidaminococcus sp.	HRGM_Genome_3823	Asp	True	361	DXYB01000019.1:9317-10402(+)	0.0	0		0.0	19	36190	never grown		True
+162	L00102	GCA_020247005.1	JADCJN01	JADCJN01 sp020247005	Silvanigrellales bacterium	M112S1SP1A16QC	Glu	True	368	JADCJN010000078.1:1186-2292(-)	0.0	0		0.0	8	12120	never grown		True
+163	L00107	GCA_021815525.1	JACRLG01	JACRLG01 sp021815525	Deltaproteobacteria bacterium	WY2.bin34	Asp	True	355	JAKAGN010000095.1:1031-2098(-)	0.0	0		0.0	6	8662	never grown		True
+164	L00118	GCA_022653215.1	JALCSJ01	JALCSJ01 sp022653215	Acidaminococcaceae bacterium	UW_MP_ACID2_2	Asp	True	350	JALCSJ010000014.1:14954-16006(+)	0.0	0		0.0	14	20371	never grown		True
+165	L00119	GCA_022653215.1	JALCSJ01	JALCSJ01 sp022653215	Acidaminococcaceae bacterium	UW_MP_ACID2_2	Asp	True	345	JALCSJ010000014.1:16003-17040(+)	0.0	0		0.0	13	20371	never grown		True
+166	L00125	GCA_024102795.1	JAGFJK01	JAGFJK01 sp024102795	Pirellulaceae bacterium	mag.21	Asp	True	350	JAGFJK010000305.1:7091-8143(-)	0.0	0		0.0	13	15275	never grown		True
+167	L00136	GCA_024691625.1	Schwartzia	Schwartzia sp024691625	Schwartzia sp. (in: firmicutes)	RUI279	Asp	True	356	JAILNL010000141.1:9537-10607(-)	0.0	0		0.0	16	17688	never grown		True
+168	L00140	GCA_024958655.1	Cyanobium	Cyanobium sp024958655	Cyanobium sp. FGCU6	FGCU6	Glu	True	370	JANWUR010000021.1:6558-7670(+)	0.0	0		0.0	17	62172	never grown		True
+169	L00151	GCA_025361865.1	JANYJH01	JANYJH01 sp025361865	Phragmitibacter sp.	GL140_3_metabinner_74	Asp	True	357	JANYJH010000389.1:1528-2601(+)	0.0	0		0.0	10	9068	never grown		True
+170	L00163	GCA_028293625.1	CAIURC01	CAIURC01 sp028293625	Chthoniobacteraceae bacterium	RYN_612	Glu	True	372	JAQGOL010000040.1:235892-237010(+)	0.0	0		0.0	18	243693	never grown		True
+171	L00186	GCA_029213025.1	Arctic95D-9	Arctic95D-9 sp029213025	Verrucomicrobiales bacterium	bin_ji_oxhcr1.018	Glu	True	325	JARGOZ010000100.1:820-1797(+)	0.0	0		0.0	11	24539	never grown		True
+172	L00197	GCA_030066775.1	JASJAY01	JASJAY01 sp030066775	Planctomycetota bacterium	MO_035.B4	Glu	True	394	JASJAY010000058.1:1929-3113(-)	0.0	0		0.0	13	35422	never grown		True
+173	L00203	GCA_030950195.1	JAUZRS01	JAUZRS01 sp030950195	Gammaproteobacteria bacterium	12ROV5_HD12-AMOR20_M1286	Asp	True	349	JAUZRS010000305.1:8777-9826(+)	0.0	0		0.0	8	9832	never grown		True
+174	L00213	GCA_035285585.1	JAYKGU01	JAYKGU01 sp035285585	Synechococcales cyanobacterium	1108005	Glu	True	367	JAYKGU010000164.1:126962-128065(-)	0.0	0		0.0	12	129724	never grown		True
+175	L00224	GCA_035553375.1	JAJPHU01	JAJPHU01 sp035553375	Gemmataceae bacterium	SMAG_U11228	T	True	394	DATNCY010000054.1:6308-7492(+)	0.0	0		0.0	13	11454	never grown		True
+176	L00234	GCA_036499395.1	JACPPG01	JACPPG01 sp036499395	Pirellulales bacterium	SMAG_U4969	Glu	True	370	DASYDW010000063.1:25553-26665(-)	0.0	0		0.0	19	480816	never grown		True
+177	L00240	GCA_036557825.1	JAJPHU01	JAJPHU01 sp036557825	Gemmataceae bacterium	SMAG_U3846	T	True	391	DATBGU010000315.1:8416-9591(-)	0.0	0		0.0	6	9867	never grown		True
+178	L00260	GCA_036821645.1	DAISJD01	DAISJD01 sp036821645	Aliidongia sp.	CTOTU9737	Asp	True	345	DAISJD010000020.1:20711-21748(+)	0.0	0		0.0	14	35954	never grown		True
+179	L00271	GCA_038243395.1	Gelidibacter	Gelidibacter sp038243395	Flavobacteriales bacterium	SVL1_sbin.27	Glu	True	369	JBBSRC010000039.1:30868-31977(-)	0.0	0		0.0	14	35162	never grown		True
+180	L00293	GCA_040381675.1	Cyanobium	Cyanobium sp040381675	Aphanothece sp.	Sample-102-S76-bin-171	Glu	True	372	JBEIGX010000088.1:776-1894(-)	0.0	0		0.0	6	8914	never grown		True
+181	L00298	GCA_040398185.1	JBBAUO01	JBBAUO01 sp040398185	Microcystaceae cyanobacterium	EUL_299	Asp	True	354	JBBAUO010000074.1:8808-9872(-)	0.0	0		0.0	15	18526	never grown		True
+182	L00314	GCA_040508235.1	DASUME01	DASUME01 sp040508235	Polyangiales bacterium	T4R4BO_autometa_bin_0015	Asp	True	380	JBEVNG010000368.1:3321-4463(+)	0.0	0		0.0	10	10641	never grown		True
+183	L00319	GCA_040753055.1	JBFMHL01	JBFMHL01 sp040753055	Thermodesulfobacteriota bacterium	MAG322	Asp	True	353	JBFMHL010000103.1:9148-10209(+)	0.0	0		0.0	14	19168	never grown		True
+184	L00330	GCA_041171905.1	RFOM01	RFOM01 sp041171905	Pseudomonadota bacterium	NASQAN2015_101_B_bin.11	Glu	True	378	JBEDKY010000180.1:7948-9084(+)	0.0	0		0.0	14	14617	never grown		True
+185	L00340	GCA_041184525.1	RFOM01	RFOM01 sp041184525	Pseudomonadota bacterium	NASQAN2015_172_B_bin.31	Glu	True	380	JBEGJP010000165.1:2397-3539(-)	0.0	0		0.0	11	15260	never grown		True
+186	L00351	GCA_043747645.1	JAYTOT01	JAYTOT01 sp043747645	Pseudomonadota bacterium	GFS_4193	Glu	True	372	JAYTOT010000018.1:4249-5367(-)	0.0	0		0.0	15	30123	never grown		True
+187	L00366	GCA_044360135.1	Cyanobium	Cyanobium sp044360135	Cyanobium sp.	ME2014-08-07_3300034120_group5_bin76	Glu	True	383	JBIKKX010000003.1:540-1691(+)	0.0	0		0.0	11	169223	never grown		True
+188	L00371	GCA_044376655.1	RFOM01	RFOM01 sp044376655	Silvanigrellaceae bacterium	ME2017-07-14_3300042517_group7_bin117	Glu	True	372	JBILKQ010000018.1:18877-19995(-)	0.0	0		0.0	16	27918	never grown		True
+189	L00387	GCA_045863855.1	H5-PLA8	H5-PLA8 sp045863855	Planctomycetota bacterium	AMX-MBFR-7	Glu	True	383	BTVV01000167.1:412-1563(-)	0.0	0		0.0	10	11388	never grown		True
+190	L00397	GCA_046075745.1	Cyanobium	Cyanobium sp046075745	Cyanobium sp.	samp_4448_semibin_213	Glu	True	383	JBJTQT010000059.1:265-1416(+)	0.0	0		0.0	11	9854	never grown		True
+191	L00420	GCA_046309395.1	Cyanobium	Cyanobium sp046309395	Cyanobacteriota bacterium	samp_506_semibin_447	Glu	True	413	JBKCPG010000033.1:3499-4740(+)	0.0	0		0.0	13	17929	never grown		True
+192	L00425	GCA_046342315.1	Cyanobium	Cyanobium sp046342315	Cyanobacteriota bacterium	samp_2151_metadecoder_337	Glu	True	370	JBKDPV010000026.1:18600-19712(+)	0.0	0		0.0	17	25916	never grown		True
+193	L00447	GCA_049426205.1	Cyanobium	Cyanobium sp049426205	Cyanobium sp.	LKB_V5_S17_50percent_ser_metabat.79	Glu	True	377	JBMSXZ010000111.1:289-1422(+)	0.0	0		0.0	11	8235	never grown		True
+194	L00457	GCA_052033835.1	DAORDI01	DAORDI01 sp052033835	Spirochaetota bacterium	MAG_1308	Asp	True	347	JBPOJG010000549.1:160-1203(+)	0.0	0		0.0	10	19555	never grown		True
+195	L00464	GCA_900315205.1	Acidaminococcus	Acidaminococcus sp900315205	uncultured Acidaminococcus sp.	RUG075	Asp	True	347	OMYF01000007.1:91851-92894(-)	0.0	0		0.0	16	99538	never grown		True
+196	L00476	GCA_900552855.1	Phascolarctobacterium_A	Phascolarctobacterium_A sp900552855	uncultured Phascolarctobacterium sp.	UMGS1554	Asp	True	383	USBG01000007.1:23883-25034(+)	0.0	0		0.0	14	30888	never grown		True
+197	L00489	GCA_902782705.1	RUG12372	RUG12372 sp902782705	uncultured Selenomonadaceae bacterium	RUG12799	Asp	True	351	CACZOL010000010.1:4892-5947(+)	0.0	0		0.0	9	8642	never grown		True
+198	L00494	GCA_902796945.1	Acidaminococcus	Acidaminococcus sp902796945	uncultured Acidaminococcus sp.	RUG14209	Asp	True	347	CADBQR010000071.1:11535-12578(+)	0.0	0		0.0	12	14791	never grown		True
+199	L00495	GCA_902796945.1	Acidaminococcus	Acidaminococcus sp902796945	uncultured Acidaminococcus sp.	RUG14209	Asp	True	403	CADBQR010000071.1:10334-11545(+)	0.0	0		0.0	13	14791	never grown		True
+200	L00506	GCA_903933385.1	RFOM01	RFOM01 sp903933385	uncultured Silvanigrella sp.	Loc090721-4m_bin-0602	Glu	True	372	CAIZJW010000019.1:2672-3790(+)	0.0	0		0.0	12	22233	never grown		True
+201	L00512	GCA_903935205.1	Cyanobium	Cyanobium sp903935205	uncultured cyanobacterium	Loc090907-1m_bin-282	Glu	True	377	CAIZQU010000146.1:39127-40260(-)	0.0	0		0.0	12	41820	never grown		True
+202	L00518	GCA_905213155.1	Acidaminococcus	Acidaminococcus sp905213155	uncultured Acidaminococcus sp.	SRR1778452-bin.19	Asp	True	347	CAJMHI010000015.1:4895-5938(+)	0.0	0		0.0	14	38627	never grown		True
+203	L00519	GCA_905213155.1	Acidaminococcus	Acidaminococcus sp905213155	uncultured Acidaminococcus sp.	SRR1778452-bin.19	Asp	True	361	CAJMHI010000015.1:3813-4898(+)	0.0	0		0.0	13	38627	never grown		True
+204	L00532	GCA_937868695.1	UBA2334	UBA2334 sp937868695	uncultured Comamonadaceae bacterium	SRR5676434_bin.84_CONCOCT_v1.1_MAG	Asp	True	347	CALMMY010000160.1:1624-2667(+)	0.0	0		0.0	8	9077	never grown		True
+205	L00548	GCA_945883785.1	CAIJNA01	CAIJNA01 sp945883785	Helicobacter pylori PMSS1	MiH-14oct19-106	Asp	True	358	CAMCYD010000020.1:20959-22035(-)	0.0	0		0.0	16	27830	never grown		True
+206	L00553	GCA_947167825.1	RUG12372	RUG12372 sp947167825	uncultured Selenomonadales bacterium	SRR8387714_bin.27_metaWRAP_v1.3_MAG	Asp	True	356	CAMVJN010000058.1:6128-7198(-)	0.0	0		0.0	12	9644	never grown		True
+207	L00616	GCA_964373105.1	Aquirhabdus	Aquirhabdus sp964373105	uncultured Moraxellaceae bacterium	ERP125453_co1_470	Glu	True	390	CAYJTU010000067.1:13877-15049(+)	0.0	0		0.0	12	17421	never grown		True
+208	L00626	GCA_964460155.1	RFOM01	RFOM01 sp964460155	uncultured Oligoflexia bacterium	SRP278252_co3_411	Glu	True	378	CAYWSV010000056.1:7878-9014(-)	0.0	0		0.0	17	18159	never grown		True
+209	L00631	GCA_964482215.1	Snowella	Snowella sp964482215	uncultured bacterium	binchicken_co209_185	Asp	True	352	CAYZWO010000022.1:7127-8185(+)	0.0	0		0.0	19	42573	never grown		True
+210	L00637	GCA_964507205.1	Arctic95D-9	Arctic95D-9 sp964507205	uncultured Akkermansia sp.	SRP321284_co1_158	Glu	True	375	CAZDPC010000122.1:4589-5716(-)	0.0	0		0.0	9	12595	never grown		True
+211	L00669	GCA_965243535.1	Amaricoccus	Amaricoccus sp965243535	Amaricoccus sp.	d5c23e1e-6785-4e99-854b-a3fa1252761b	Glu	True	377	CBDEVG010000043.1:237238-238371(+)	0.0	0		0.0	17	260542	never grown		True
+212	L00675	GCF_000025305.1	Acidaminococcus	Acidaminococcus fermentans	Acidaminococcus fermentans DSM 20731	DSM 20731	Asp	True	352	NC_013740.1:2316474-2317532(-)	0.0	0		0.0	17	2329769	can be ordered	type material; ATCC 25085, DSM 20731	True
+213	L00682	GCF_000378385.1	Paenibacillus_D	Paenibacillus_D daejeonensis	Paenibacillus daejeonensis DSM 15491	DSM 15491	Asp	True	359	NZ_KB899671.1:7708-8787(+)	0.0	0		0.0	16	179136	can be ordered	type material; DSM 15491	True
+214	L00726	GCF_000820025.1	Aeromonas	Aeromonas popoffii	Aeromonas popoffii	CIP 105493	Glu	True	367	NZ_CDBI01000072.1:892-1995(+)	0.0	0		0.0	11	20091	can be ordered	type material; CIP 105493	True
+215	L00829	GCF_003858535.1	Flavobacterium	Flavobacterium viscosum	Paenimyroides viscosum	YIM 102796	Glu	True	370	NZ_RQTJ01000048.1:10120-11232(+)	0.0	0		0.0	10	14527	can be ordered	type material	True
+216	L00845	GCF_004152935.1	Brumimicrobium	Brumimicrobium glaciale	Brumimicrobium glaciale	IC156	Glu	True	369	NZ_SETE01000005.1:125672-126781(+)	0.0	0		0.0	17	429735	can be ordered	type material	True
+217	L00856	GCF_008086205.1	Algorimicrobium	Algorimicrobium myxarmorum	Bizionia myxarmorum	ADA-4	Glu	True	368	NZ_VSKK01000003.1:329-1435(-)	0.0	0		0.0	10	377460	can be ordered	type material	True
+218	L00862	GCF_008974325.1	Patiriisocius	Patiriisocius marinus	Patiriisocius marinus	KCTC 32322T	Glu	True	368	NZ_BKCG01000002.1:432945-434051(+)	0.0	0		0.0	12	436010	can be ordered	type material; KCTC 32322	True
+219	L00880	GCF_010725055.1	Gelidibacter	Gelidibacter japonicus	Gelidibacter japonicus	Bio7-1	Glu	True	370	NZ_BJKB01000016.1:114611-115723(+)	0.0	0		0.0	11	116760	can be ordered	type material	True
+220	L00896	GCF_014062315.1	Gelidibacter	Gelidibacter maritimus	Gelidibacter maritimus	F6074	Glu	True	370	NZ_JACGLT010000001.1:541854-542966(+)	0.0	0		0.0	12	545684	can be ordered	type material	True
+221	L00911	GCF_015277675.1	Flavobacterium	Flavobacterium soyangense	Flavobacterium soyangense	CGMCC 1.13493	Glu	True	371	NZ_JADHEC010000017.1:568-1683(+)	0.0	0		0.0	11	72720	can be ordered	CGMCC 1.13493	True
+222	L00938	GCF_019091135.1	Cohnella	Cohnella sp019091135	Cohnella sp. GbtcB17	GbtcB17	Asp	True	347	NZ_JAGXJW010000058.1:40275-41318(+)	0.0	0		0.0	16	48259	isolated, not in a public collection		True
+223	L00980	GCF_022668875.1	Domibacillus	Domibacillus sp022668875	Domibacillus sp. PGB-M46	PGB-M46	Asp	True	357	NZ_JAKGCR010000022.1:69096-70169(-)	0.0	0		0.0	17	75641	isolated, not in a public collection		True
+224	L01040	GCF_035515035.1	Gelidibacter	Gelidibacter sp035515035	Gelidibacter sp.	SMAG_U15369	Glu	True	369	NZ_DATJCA010000007.1:9584-10693(+)	0.0	0		0.0	10	14092	never grown		True
+225	L01055	GCF_039916245.1	Gelidibacter	Gelidibacter sp039916245	Gelidibacter sp.	cluster1_bin.375	Glu	True	369	NZ_JBDSLS010000162.1:29252-30361(-)	0.0	0		0.0	17	38767	never grown		True
+226	L01066	GCF_042655965.1	Thauera	Thauera sinica	Thauera sinica	CGMCC 1.15731	Asp	True	347	NZ_JBHSOG010000049.1:522-1565(+)	0.0	0		0.0	12	282830	can be ordered	type material; CGMCC 1.15731	True
+227	L01086	GCF_046296635.1	Algoriphagus	Algoriphagus sp046296635	Algoriphagus sp.	21H_022.bin.30	Q	True	369	NZ_JBKBKZ010000005.1:6102-7211(+)	0.0	0		0.0	13	206917	never grown		True

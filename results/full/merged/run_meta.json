@@ -1,0 +1,51 @@
+{
+ "shards": [
+  "results/full/shard0",
+  "results/full/shard1",
+  "results/full/shard2",
+  "results/full/shard3"
+ ],
+ "gpu_hours_total": 21.926107651458846,
+ "per_shard": [
+  {
+   "model": "evo2_7b",
+   "batch": 8,
+   "n_genes": 1171,
+   "n_variants": 31312,
+   "variant_seconds": 19419.19658589363,
+   "nt_per_s": 26417.972840990842,
+   "total_seconds": 20313.15996837616,
+   "startup_check_max_abs_diff": 0.0
+  },
+  {
+   "model": "evo2_7b",
+   "batch": 8,
+   "n_genes": 1171,
+   "n_variants": 31313,
+   "variant_seconds": 19381.952143907547,
+   "nt_per_s": 26469.58305287451,
+   "total_seconds": 19496.205278635025,
+   "startup_check_max_abs_diff": 0.0
+  },
+  {
+   "model": "evo2_7b",
+   "batch": 8,
+   "n_genes": 1171,
+   "n_variants": 31329,
+   "variant_seconds": 19401.392582654953,
+   "nt_per_s": 26456.571806030588,
+   "total_seconds": 19512.00657725334,
+   "startup_check_max_abs_diff": 0.0
+  },
+  {
+   "model": "evo2_7b",
+   "batch": 8,
+   "n_genes": 1171,
+   "n_variants": 31331,
+   "variant_seconds": 19504.27859687805,
+   "nt_per_s": 26318.692150047817,
+   "total_seconds": 19612.61572098732,
+   "startup_check_max_abs_diff": 0.0
+  }
+ ]
+}

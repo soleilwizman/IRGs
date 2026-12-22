@@ -77,14 +77,14 @@ def main():
         f = line.split()
         full[f[0]][f[2]] = float(f[5])
     doms = defaultdict(lambda: defaultdict(list))  # prot -> model -> [(score, env_from, env_to, ali_from)]
-    tlen = {}
     for line in open(S / 'hits.domtbl'):
         if line.startswith('#'):
             continue
         f = line.split()
-        tlen[f[0]] = int(f[2])
         doms[f[0]][f[3]].append((float(f[13]), int(f[19]), int(f[20]), int(f[17])))
     seqs, hdr = read_fasta(S / 'hits.faa')
+    seqs = {k: v.rstrip('*') for k, v in seqs.items()}
+    tlen = {k: len(v) for k, v in seqs.items()}  # protein length without the stop symbol
     t232, t220 = taxonomy(a.tax232), taxonomy(a.tax220)
     old = {g.split('_', 1)[1].split('.')[0].split('_')[-1] for g in t220}  # numeric part of GCA/GCF
     def is_new(g):
@@ -99,7 +99,7 @@ def main():
 
     irg = []
     for p, m in full.items():
-        if m.get('IIGP', 0) >= 60 and 300 <= tlen[p] <= 450:
+        if m.get('IIGP', 0) >= 60 and 300 <= tlen[p] <= 450 and doms[p]['IIGP']:
             start = min(d[3] for d in doms[p]['IIGP'])
             r = row(p, dict(iigp_ali_from=start))
             if start <= 120 and r['partial'] in ('00', None):

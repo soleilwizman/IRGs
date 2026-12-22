@@ -1,0 +1,103 @@
+{
+ "P1": {
+  "n_genes": 80,
+  "frac": 1.0,
+  "pass_": true,
+  "by_role": {
+   "Der": 1.0,
+   "EngB": 1.0,
+   "Era": 1.0,
+   "IRG": 1.0
+  }
+ },
+ "P2": {
+  "n_genera": 75,
+  "frac": 1.0,
+  "pass_": true
+ },
+ "P3": {
+  "n_genera": 63,
+  "frac": 1.0,
+  "pass_": true
+ },
+ "IRG_type_counts": {
+  "D": 41,
+  "E": 28,
+  "Q": 1,
+  "T": 1
+ },
+ "P4": {
+  "n_irg": 71,
+  "n_ctrl": 41,
+  "irg_genera": 63,
+  "ctrl_genera": 36,
+  "irg_median": 63.75661375661376,
+  "ctrl_median": 95.00446970160954,
+  "rank_sum_p_one_sided": 0.9999999999996001,
+  "exploratory_paired_wilcoxon_p": 0.9999880790710449,
+  "paired_genera": 21,
+  "pass_": false
+ },
+ "control_residue_at_106": {
+  "A": 0,
+  "C": 0,
+  "D": 28,
+  "E": 1,
+  "F": 0,
+  "G": 7,
+  "H": 0,
+  "I": 0,
+  "K": 0,
+  "L": 0,
+  "M": 0,
+  "N": 0,
+  "P": 5,
+  "Q": 0,
+  "R": 0,
+  "S": 0,
+  "T": 0,
+  "V": 0,
+  "W": 0,
+  "Y": 0
+ },
+ "P4_heldout_new_genomes": {
+  "n_irg": 29,
+  "n_ctrl": 41,
+  "irg_genera": 28,
+  "ctrl_genera": 36,
+  "irg_median": 57.677224616554696,
+  "ctrl_median": 95.00446970160954,
+  "rank_sum_p_one_sided": 0.999999999580456,
+  "exploratory_paired_wilcoxon_p": 1.0,
+  "paired_genera": 12,
+  "pass_": false,
+  "note": "new IRG genomes vs all controls; rule: same direction, at least half the effect",
+  "n_new_ctrl": 18
+ },
+ "P5": {
+  "E": {
+   "n_genera": 26,
+   "median": 0.00012544541449999999,
+   "frac_genera_positive": 0.8461538461538461
+  },
+  "D": {
+   "n_genera": 36,
+   "median": 0.000276736915,
+   "frac_genera_positive": 0.9444444444444444
+  },
+  "pass_": true
+ },
+ "P6": {
+  "n_genera": 63,
+  "frac": 0.6507936507936508,
+  "pass_": false
+ },
+ "check_strand_rank_corr": 0.960220403104951,
+ "mean_certainty_by_role": {
+  "CTRL": 0.7213044762611389,
+  "Der": 0.7495748400688171,
+  "EngB": 0.6914334297180176,
+  "Era": 0.7223610281944275,
+  "IRG": 0.4430672526359558
+ }
+}

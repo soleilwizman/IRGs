@@ -1,0 +1,167 @@
+{
+ "E3a": {
+  "n_genes": 70,
+  "n_genera": 63,
+  "median_over_genera": 1.0388406095944203,
+  "frac_genera_below_minus2": 0.0,
+  "wilcoxon_p": 0.9999999999967135,
+  "holm_p": 1.0,
+  "verdict": "tolerated"
+ },
+ "E3b": {
+  "n_genes": 70,
+  "n_genera": 63,
+  "median_over_genera": 0.3352831777984651,
+  "wilcoxon_p": 0.9999999998428641,
+  "holm_p": 1.0,
+  "verdict": "site as tolerant as other loops"
+ },
+ "E3c_family": {
+  "irg_genera": 63,
+  "ctrl_genera": 46,
+  "irg_median": 1.9655391818533963,
+  "ctrl_median": 0.8534402318671969,
+  "mannwhitney_two_sided_p": 1.0569091088760855e-06
+ },
+ "exploratory": {
+  "consensus_z_irg_median_over_genera": 1.9655391818533963,
+  "nonanimal_z_irg_median_over_genera": 0.8440123994665338,
+  "consensus_s91_minus_median_loops_total_ll": 2.0458989999999986,
+  "per_insertion_median_over_genera": {
+   "animal:Ac_IRG": 0.8985354056902257,
+   "animal:Bb_IRG": 0.3420878810517886,
+   "animal:Dr_IRG1": 1.4720394698311112,
+   "animal:Dr_IRG2": 0.8740847355386546,
+   "animal:Hs_IRGC": 1.2263840788106843,
+   "animal:Ma_IRG": 0.4150461740989648,
+   "animal:Mm_Irga6": 1.3262859359426944,
+   "animal:Mm_Irgb6": 0.5905049268840857,
+   "animal:Mm_Irgm1": 0.9384247349346777,
+   "animal:Pb_IRG": 1.5374935093530253,
+   "animal:Xt_IRG": 1.2258059304027038,
+   "consensus:LKDED": 1.9655391818533963,
+   "nonanimal:Cp_IRG": 0.7169083647356859,
+   "nonanimal:Pc_IRG": 1.7080116141726083,
+   "nonanimal:Rf_IRG": 0.947474553752273,
+   "nonanimal:Sm_IRG": -0.2640822114072924
+  }
+ },
+ "E3a_heldout_new_genomes": {
+  "n_genes": 29,
+  "n_genera": 28,
+  "median_over_genera": 0.8813374328311732
+ },
+ "E3d": {
+  "n_genes": 10,
+  "n_s91_below_all": 4,
+  "verdict": "in between",
+  "genes": {
+   "Mm_Irga6": {
+    "s91": -42.130371,
+    "loops": {
+     "L198": -21.688965,
+     "L265": -50.273926,
+     "L296": -29.210449,
+     "L353": -13.053711,
+     "L380": -1.743652
+    },
+    "s91_below_all": false,
+    "s91_minus_median_loops": -20.441405999999997
+   },
+   "Mm_Irgb6": {
+    "s91": -55.858398,
+    "loops": {
+     "L198": -21.637207,
+     "L265": -48.861328,
+     "L296": -51.875488,
+     "L353": -32.771484,
+     "L380": -21.710938
+    },
+    "s91_below_all": true,
+    "s91_minus_median_loops": -23.086914
+   },
+   "Mm_Irgm1": {
+    "s91": -49.770508,
+    "loops": {
+     "L265": -16.787598,
+     "L353": 7.185547
+    },
+    "s91_below_all": true,
+    "s91_minus_median_loops": -44.9694825
+   },
+   "Hs_IRGC": {
+    "s91": -44.297607,
+    "loops": {
+     "L198": -47.509766,
+     "L265": -48.897705,
+     "L296": -55.888428,
+     "L353": -70.790283,
+     "L380": -177.132324
+    },
+    "s91_below_all": false,
+    "s91_minus_median_loops": 11.590820999999998
+   },
+   "Xt_IRG": {
+    "s91": 14.889893,
+    "loops": {
+     "L265": -13.34375,
+     "L296": -17.770264,
+     "L353": 13.248779,
+     "L380": -13.069092
+    },
+    "s91_below_all": false,
+    "s91_minus_median_loops": 28.096314
+   },
+   "Dr_IRG1": {
+    "s91": -50.202637,
+    "loops": {
+     "L265": -69.65625,
+     "L296": -39.513184,
+     "L353": -38.297852,
+     "L380": -109.290527
+    },
+    "s91_below_all": false,
+    "s91_minus_median_loops": 4.382079999999995
+   },
+   "Ss_IRG": {
+    "s91": -22.415527,
+    "loops": {
+     "L265": 15.789062
+    },
+    "s91_below_all": true,
+    "s91_minus_median_loops": -38.204589
+   },
+   "Dr_IRG2": {
+    "s91": -21.95459,
+    "loops": {
+     "L265": -47.544922,
+     "L296": -69.372803,
+     "L353": -49.455322
+    },
+    "s91_below_all": false,
+    "s91_minus_median_loops": 27.500732000000003
+   },
+   "Bb_IRG": {
+    "s91": -1.708496,
+    "loops": {
+     "L198": 0.741699,
+     "L265": 17.556152,
+     "L296": 17.488281
+    },
+    "s91_below_all": true,
+    "s91_minus_median_loops": -19.196777
+   },
+   "Ed_IRG": {
+    "s91": -6.536133,
+    "loops": {
+     "L265": -0.643555,
+     "L296": -14.611816,
+     "L353": 19.657715,
+     "L380": 2.811035
+    },
+    "s91_below_all": false,
+    "s91_minus_median_loops": -7.619873
+   }
+  }
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "tool_runs": {
+  "windows": 1206,
+  "defensefinder_done": 1206,
+  "padloc_done": 1206,
+  "genomad_whole_windows": 31,
+  "genomad_proviruses": 11
+ },
+ "2a-D": {
+  "n_genera": 105,
+  "median_diff": 0.0,
+  "mean_a": 0.042128169645971505,
+  "mean_b": 0.010106677359257339,
+  "p_one_sided": 0.0004672390530761649,
+  "holm_p": 0.0023361952653808246,
+  "verdict": "negative"
+ },
+ "2a-M": {
+  "n_genera": 105,
+  "median_diff": 0.0,
+  "mean_a": 0.11354264782836211,
+  "mean_b": 0.03693939393939393,
+  "p_one_sided": 0.011099465161221279,
+  "holm_p": 0.044397860644885115,
+  "verdict": "negative"
+ },
+ "exploratory": {
+  "IRG_vs_HK_defense": {
+   "n_genera": 104,
+   "median_diff": 0.0,
+   "mean_a": 0.04253324820025969,
+   "mean_b": 0.003449519230769231,
+   "p_one_sided": 2.979254321374417e-06
+  },
+  "IRG_vs_HK_mobile": {
+   "n_genera": 104,
+   "median_diff": 0.0,
+   "mean_a": 0.11463440405748099,
+   "mean_b": 0.0,
+   "p_one_sided": 0.00017863736905861008
+  },
+  "CTRL_vs_RANDOM_defense": {
+   "n_genera": 59,
+   "median_diff": 0.0,
+   "mean_a": 0.004866313757141275,
+   "mean_b": 0.007991309829151567,
+   "p_one_sided": 0.919307519893954
+  },
+  "CTRL_vs_RANDOM_mobile": {
+   "n_genera": 59,
+   "median_diff": 0.0,
+   "mean_a": 0.029661016949152543,
+   "mean_b": 0.02379472693032015,
+   "p_one_sided": 0.4645238987917109
+  },
+  "IRG_vs_RANDOM_defense_with_DMS_other": {
+   "n_genera": 105,
+   "median_diff": 0.0,
+   "mean_a": 0.04323928075708262,
+   "mean_b": 0.01052497801285211,
+   "p_one_sided": 0.000494473171910914
+  },
+  "Glu_type_vs_RANDOM_defense": {
+   "n_genera": 42,
+   "median_diff": 0.0,
+   "mean_a": 0.02948847813979393,
+   "mean_b": 0.0118920497048722,
+   "p_one_sided": 0.1243202367276719
+  },
+  "Asp_type_vs_RANDOM_defense": {
+   "n_genera": 63,
+   "median_diff": 0.0,
+   "mean_a": 0.05055463065008989,
+   "mean_b": 0.008821329360545046,
+   "p_one_sided": 0.0006906126697014614
+  },
+  "frac_loci_with_defense_gene": {
+   "IRG": 0.18141592920353983,
+   "HK": 0.04205607476635514,
+   "RANDOM": 0.08602150537634409,
+   "CTRL": 0.10434782608695652
+  },
+  "systems_next_to_IRGs": [
+   [
+    "RM_Type_I",
+    12
+   ],
+   [
+    "PDC-S27",
+    8
+   ],
+   [
+    "RM_type_I",
+    7
+   ],
+   [
+    "HEC-06",
+    6
+   ],
+   [
+    "McrBC",
+    5
+   ],
+   [
+    "PD-T4-6",
+    5
+   ],
+   [
+    "RM_type_II",
+    3
+   ],
+   [
+    "RM_Type_IIG",
+    3
+   ],
+   [
+    "RM_type_IIG",
+    3
+   ],
+   [
+    "Septu",
+    2
+   ],
+   [
+    "septu_type_I",
+    2
+   ],
+   [
+    "RM_Type_II",
+    2
+   ],
+   [
+    "PDC-S02",
+    2
+   ],
+   [
+    "Gabija",
+    2
+   ],
+   [
+    "Dag",
+    2
+   ],
+   [
+    "Viperin",
+    2
+   ],
+   [
+    "viperin_solo",
+    2
+   ],
+   [
+    "AbiL",
+    2
+   ],
+   [
+    "PDC-S05",
+    2
+   ],
+   [
+    "SoFic",
+    2
+   ],
+   [
+    "RM_type_IV",
+    1
+   ],
+   [
+    "PDC-S01",
+    1
+   ],
+   [
+    "PDC-S07",
+    1
+   ],
+   [
+    "GAO_19",
+    1
+   ],
+   [
+    "PD-T7-2",
+    1
+   ]
+  ]
+ },
+ "positive_control_frac_genera_with_DF_system": 0.49523809523809526
+}

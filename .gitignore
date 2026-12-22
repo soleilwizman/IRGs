@@ -7,3 +7,6 @@ __pycache__/
 data/gtdb/*.gz
 data/raw/
 data/exp3/raw/
+results/exp2a/df/
+results/exp2a/padloc/
+results/exp2a/genomad/

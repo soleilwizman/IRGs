@@ -1,0 +1,10 @@
+defense-finder Using DefenseFinder version 3.0.0
+MacSyFinder             2.1.4
+mdmparis-defense-finder 3.0.0
+pyrodigal               3.7.1
+CasFinder
+defense-finder-models
+padloc v2.0.0
+geNomad, version 1.13.0
+df_models
+genomad_db

@@ -189,8 +189,12 @@ def main():
                                             for g in sorted(irg_genera)])
     write('pilot_overlap.tsv', overlap)
     with open(out / 'sets.faa', 'w') as fh:
-        for tag, rows in (('IRG', irg), ('CTRL', controls), ('HK', hk)):
+        done = set()
+        for tag, rows in (('IRG', irg), ('CTRL', controls), ('CTRL', controls_nx), ('HK', hk)):
             for r in rows:
+                if (r['prot'], tag) in done:
+                    continue
+                done.add((r['prot'], tag))
                 fh.write(f">{r['prot']}|{tag}\n{seqs[r['prot']]}\n")
     n_iigp60 = sum(1 for m in full.values() if m.get('IIGP', 0) >= 60)
     print(f"IIGP>=60 proteins: {n_iigp60}; IRG set (length, start, complete): {len(irg)} proteins in "

@@ -1,7 +1,7 @@
 # Experiment 3 (insertion swap): design and decision rules — amendment A8
 
-Written 2026-12-22, before any Experiment 3 sequence was scored. Status: proposed; the GPU run
-waits for the user's approval. Extends docs/predictions_2026-12-21.md (definitions, gene sets
+Written 2026-12-22, before any Experiment 3 sequence was scored. Approved by the user (run of
+about 3.1 GPU-h, two jobs) before any scoring. Extends docs/predictions_2026-12-21.md (definitions, gene sets
 A1–A7 and scoring model unchanged: evo2_7b, 8,192-nt windows, both strands).
 
 ## What is inserted where

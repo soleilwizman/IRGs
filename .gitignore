@@ -15,3 +15,11 @@ results/exp2a_vpara/padloc/
 results/exp2a_vpara/genomad/
 results/exp2a_vpara/win/
 results/exp2a_vpara/windows.fna
+# residue-106 check: large downloads and BLAST databases
+data/r106/pdb_seqres*
+data/r106/uniprot_sprot*
+data/r106/pdbdb*
+data/r106/sprotdb*
+data/r106/struct/
+data/r106/*.cif
+data/r106/tmp/

@@ -1,0 +1,42 @@
+{
+ "n_controls": 189,
+ "families_taken": 13,
+ "cutoff_A": 3.5,
+ "1TPZ": {
+  "resolved": 0,
+  "acidic": 0,
+  "frac_acidic": null,
+  "aa_counts": {},
+  "same_as_mafft": 0,
+  "status_counts": {
+   "unreliable": 130,
+   "unresolved": 59
+  }
+ },
+ "1TQ2": {
+  "resolved": 0,
+  "acidic": 0,
+  "frac_acidic": null,
+  "aa_counts": {},
+  "same_as_mafft": 0,
+  "status_counts": {
+   "unreliable": 130,
+   "unresolved": 59
+  }
+ },
+ "decision": "undetermined (no family passed the sanity check)",
+ "P4_reread_1TPZ": {
+  "irg_genera": 105,
+  "ctrl_genera": 0,
+  "irg_median": 65.39509536784742,
+  "ctrl_median": null,
+  "p_one_sided": null
+ },
+ "P4_reread_1TQ2": {
+  "irg_genera": 105,
+  "ctrl_genera": 0,
+  "irg_median": 65.39509536784742,
+  "ctrl_median": null,
+  "p_one_sided": null
+ }
+}

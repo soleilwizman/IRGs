@@ -57,3 +57,16 @@ defense gene, so a high score must come from the IRG itself or its non-defense n
 - The short partner's scores.
 - Rare GTPases (the A16 T2 comparators): the share called.
 - The distribution of IRG log-odds (quartiles), and the share at log-odds ≥ 0 and ≥ 4.
+
+## Note added before any score was computed (2026-12-23)
+
+The model's training set (Zenodo 24450382, `model_seq_info.pq`) has 200,458 proteins, 14,623 of them
+labelled defensive. It was searched with the Pfam IIGP profile (Pfam 39.0):
+- *IRGs:* no training protein reaches the IRG threshold of 60 bits. IRGs are new to the model.
+- *Weak hits:* 9 proteins score 20–31 bits. Eight are labelled defensive and all eight are Eleos
+  proteins (LeoA, LeoBC); the ninth is a TIR protein labelled non-defensive.
+
+So a high IRG score may partly mean "resembles the Eleos GTPases the model learned as defensive".
+A16 showed that IRGs resemble Eleos only at a generic GTPase level. The planned rare-GTPase
+comparison (descriptive) is the check: if rare GTPases, dynamin-like ones in particular, also score
+high, the IRG score says little on its own. The rules above are unchanged.

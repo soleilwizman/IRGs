@@ -109,8 +109,14 @@ genomes held a full-length IRG.
 
 - *Patchier than matched genes:* in 3 of 13 species.
 - *Less conserved neighbourhood than matched genes:* in 6 of the 10 species where both could be scored.
-- *Pattern:* in four species from four genera the IRG is strain-specific, as in *V. parahaemolyticus*
-  (1 of 170 complete genomes). In *Acidaminococcus* it is nearly universal within each species.
+- *Pattern:* in four species from four genera the IRG is found in few or none of the other strains.
+  In *Acidaminococcus* it is nearly universal within each species.
+- *Correction to that pattern (added on re-reading the per-species rows):* in *Aeromonas popoffii* and
+  *Flavobacterium viscosum* the matched rare genes are just as absent (0.08 and 0.00). So the reference
+  genome simply carries a lot of content its sister strains lack; the IRG is not special there. The IRG
+  is clearly rarer than its matched genes only in *Phascolarctobacterium_A* (0.08 vs 0.26) and
+  *Paraburkholderia hospita* (0.00 vs 0.25). Prevalence counts the downloaded NCBI genomes, which may
+  or may not include the reference itself.
 
 **Stage 2 verdict.** IRGs show no more neighbourhood turnover than equally rare genes, so the defense
 claim rests on Stage 1 alone. Stage 1 showed that IRGs sit near known defense genes about 3× more

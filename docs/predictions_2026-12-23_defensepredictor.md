@@ -70,3 +70,54 @@ So a high IRG score may partly mean "resembles the Eleos GTPases the model learn
 A16 showed that IRGs resemble Eleos only at a generic GTPase level. The planned rare-GTPase
 comparison (descriptive) is the check: if rare GTPases, dynamin-like ones in particular, also score
 high, the IRG score says little on its own. The rules above are unchanged.
+
+---
+
+# Results (2026-12-23)
+
+**Runs.**
+- All 916,312 genes in the 217 genomes were scored.
+- GPU embedding took about 1.5 h on one H100 (job 4338751), and the CPU predict step finished.
+- *Disclosure:* while testing the pipeline on one genome I saw one IRG score. NVXG01000049.1_12 (*Robiginitomaculum_B*) scored −3.38, not called. No other IRG score was seen before this readout.
+
+**Readability: passes.**
+- AUROC is 0.951 for 7,317 known defense genes against 908,995 other genes.
+- At log-odds ≥ 4 the model calls:
+  - 57% of known defense genes;
+  - 0.5% of other genes;
+  - 0 of 214 housekeeping genes.
+
+**Primary test: Negative.**
+
+| | Loci | IRGs called (≥ 4) | Matched genes called | R_dp | p | Verdict |
+|---|---|---|---|---|---|---|
+| No known defense gene within ±2 | 165 in 61 genera | 0% | 4.8% (of 3,073) | 0 | 1.0 | **Negative** |
+| All loci (no filter) | 178 in 70 genera | 0% | 5.5% | 0 | 1.0 | — |
+
+- 13 loci were dropped because the IRG has a known defense gene within ±2.
+
+**Descriptive.**
+- *No IRG is called anywhere:*
+  - IRG log-odds for all 226: quartiles −6.7, −5.3 and −3.6; maximum 0.72.
+  - 0.4% of IRGs reach 0, and none reach 4.
+- *But IRGs score higher than their matched genes:* mean −4.5 against −10.2 under the primary filter. The paired, genus-averaged difference is +5.7 log-odds units.
+- *By type:* Glu-type IRGs score a little higher than Asp-type (median −4.6 against −6.1). Neither has a call.
+- *The score follows the neighbourhood a little:*
+  - IRGs with a known defense gene within ±10: median −3.7;
+  - IRGs without one: median −5.7;
+  - no calls in either group.
+- *Short partner:* median −6.8, none called.
+- *Comparators:*
+
+| Gene set | Median log-odds | Share called (≥ 4) |
+|---|---|---|
+| Eleos genes in these genomes (17) | 5.2 | 65% |
+| Rare dynamin-like GTPases (43) | 1.8 | 30% |
+| All rare GTPases (1,199) | −13.0 | 1.5% |
+
+**Reading.**
+- DefensePredictor learned Eleos as defensive, and it scores Eleos and many dynamin-like proteins as defense. It does not do so for bacterial IRGs.
+- The IRGs sit in between:
+  - well above ordinary rare genes and rare GTPases;
+  - well below anything the model calls.
+- So the model gives no independent support for "bacterial IRGs are defense genes". At most it says they look somewhat more defense-like than a typical gene of the same rarity. Part of that may come from their neighbourhoods, which the model also reads.

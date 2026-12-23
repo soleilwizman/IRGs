@@ -1,0 +1,92 @@
+{
+ "readability": {
+  "auroc": 0.951,
+  "readable": true,
+  "n_defense": 7317,
+  "n_other": 908995,
+  "defense_called": 0.5721,
+  "other_called": 0.0054,
+  "housekeeping_n": 214,
+  "housekeeping_called": 0.0,
+  "defense_median": 5.2,
+  "other_median": -12.71
+ },
+ "primary": {
+  "n_loci": 165,
+  "n_genera": 61,
+  "irg_share": 0.0,
+  "matched_share": 0.0478,
+  "R": 0.0,
+  "p": 1.0,
+  "n_matched": 3073,
+  "verdict": "NEGATIVE",
+  "dropped": {
+   "IRG has a defense gene within 2": 13
+  },
+  "irg_mean_lo": -4.453,
+  "matched_mean_lo": -10.181,
+  "paired_diff_genus_mean": 5.728
+ },
+ "all_loci": {
+  "n_loci": 178,
+  "n_genera": 70,
+  "irg_share": 0.0,
+  "matched_share": 0.0549,
+  "R": 0.0,
+  "p": 1.0,
+  "n_matched": 3386
+ },
+ "irg_distribution": {
+  "n": 226,
+  "q25": -6.7,
+  "median": -5.33,
+  "q75": -3.61,
+  "max": 0.72,
+  "share_ge0": 0.004,
+  "share_ge4": 0.0
+ },
+ "by_type": {
+  "D": {
+   "n": 118,
+   "median": -6.1,
+   "share_ge4": 0.0
+  },
+  "E": {
+   "n": 102,
+   "median": -4.57,
+   "share_ge4": 0.0
+  }
+ },
+ "by_neighbourhood": {
+  "defense within 10": {
+   "n": 36,
+   "median": -3.74,
+   "share_ge4": 0.0
+  },
+  "no defense within 10": {
+   "n": 190,
+   "median": -5.67,
+   "share_ge4": 0.0
+  }
+ },
+ "partner": {
+  "n": 35,
+  "median": -6.8,
+  "share_ge4": 0.0
+ },
+ "rare_gtpases": {
+  "n": 1199,
+  "median": -13.04,
+  "share_ge4": 0.015,
+  "dynamin_like": {
+   "n": 43,
+   "median": 1.76,
+   "share_ge4": 0.302
+  }
+ },
+ "eleos_genes": {
+  "n": 17,
+  "median": 5.15,
+  "share_ge4": 0.647
+ }
+}

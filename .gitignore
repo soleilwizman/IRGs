@@ -31,3 +31,5 @@ data/defense3/*.domtbl
 data/defense3/global_cluster.tsv.gz
 data/defense3/pfam_sel/*.hmm
 data/defense5/chimera/
+data/defense6/fold/pdb/
+data/defense4/pred/

@@ -147,3 +147,39 @@ Their CRISPR spacers, short pieces of past phages, should then include jumbo pha
 1. R2a first: its data are already in hand.
 2. Then the R1 download, gene calls, the power figure, defense calls, families and the test.
 3. Then R2b, on the same genomes.
+
+---
+
+## R2a result (run 2026-12-23, `scripts/defense7_partner.py`, `results/defense7/partner.json`)
+
+**Check.** The class "any defense" reproduces Stage 1 Bar 1 exactly: 178 loci in 70 genera, R = 2.866.
+
+| Class within ±10 genes | IRG loci with it | IRG rate | Matched-gene rate | R (95% genus bootstrap) | Permutation p |
+|---|---|---|---|---|---|
+| CRISPR-Cas (CR) | 0 | 0.000 | 0.006 (14 / 3,386) | 0.00 (0–0) | 1.0 |
+| Restriction–modification (RM) | 9 (9 genera) | 0.103 | 0.034 | 3.01 (1.08–6.52) | 0.004 |
+| Other defense (OTHER) | 24 (21 genera) | 0.234 | 0.071 | 3.32 (1.95–5.23) | 0.0001 |
+| CR or RM | 9 | 0.103 | 0.039 | 2.62 (0.95–5.51) | 0.008 |
+| Any defense | 27 (24 genera) | 0.265 | 0.093 | 2.87 (1.75–4.40) | 0.0001 |
+
+**Primary:** Q = R_(CR or RM) / R_OTHER = **0.79** (95% interval 0.31–1.61). **Verdict: Not distinguished.**
+The point estimate leans the other way: other defense systems are at least as enriched as the proposed
+partners.
+
+**Reported with it.**
+- *CRISPR-Cas:* no IRG locus has a Cas gene within 10 genes. Background is 0.4% of matched genes, so about
+  one locus would be expected by chance. This is descriptive, not a pre-registered test: if IRGs sat next to
+  CRISPR-Cas at three times background, as they do for defense in general, about 3 loci would be expected,
+  and seeing none would have a chance of about 5%.
+- *RM subtypes at IRG loci:* almost all are type I (DefenseFinder RM_Type_I at 7 loci, PADLOC RM_type_I at
+  6). Single loci have type IIG and type III.
+- *Class mix at the 27 IRG loci with any defense:* 18 have OTHER only, 6 have OTHER and RM, and 3 have RM
+  only.
+- *Sensitivity:*
+  - Reading OTHER as "any non-CR/RM label" gives the same Q, 0.79.
+  - Counting DefenseFinder type IV and McrBC as RM gives Q 0.87 (0.39–1.78).
+  - Neither changes the verdict.
+
+**Plain reading.** IRGs sit next to defense genes in general. They do not sit next to CRISPR-Cas at all, and
+they sit next to restriction systems no more than next to other systems. The specific partners the
+conjecture's follow-up proposes are not singled out.

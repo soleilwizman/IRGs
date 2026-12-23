@@ -1,0 +1,12 @@
+irg_name	gene	assembly	species	genus	phylum	type	n_reps_genus	irg_species	irg_len	avail	n_cands	irg_def	irg_def_sec	irg_is_defense	n_matched	matched_def_rate	def_types
+GCF_001721705.1|NZ_CP012587.1_1486|IRG	GCF_001721705.1|NZ_CP012587.1_1486	GCF_001721705.1	s__Acinetobacter baumannii	g__Acinetobacter	Pseudomonadota	E	247	4	385	20	17	True	True	False	17	0.0	DF:McrBC,DF:RM_Type_II,PL:RM_type_II
+GCF_003053305.1|NZ_QAYN01000006.1_202|IRG	GCF_003053305.1|NZ_QAYN01000006.1_202	GCF_003053305.1	s__Acinetobacter oleivorans	g__Acinetobacter	Pseudomonadota	E	247	4	384	20	22	True	True	False	20	0.1	DF:RM_Type_II
+GCF_041532695.1|NZ_JAHTXY010000009.1_204|IRG	GCF_041532695.1|NZ_JAHTXY010000009.1_204	GCF_041532695.1	s__Acinetobacter pittii	g__Acinetobacter	Pseudomonadota	E	247	4	384	20	8	True	True	False	8	0.0	DF:McrBC,DF:RM_Type_IIG,PL:RM_type_IIG
+GCF_040670745.1|NZ_JAVLAC010000013.1_2160|IRG	GCF_040670745.1|NZ_JAVLAC010000013.1_2160	GCF_040670745.1	s__Aeromonas dhakensis	g__Aeromonas	Pseudomonadota	D	46	5	347	20	51	True	True	False	20	0.1	DF:Belisama
+GCF_046089125.1|NZ_JBGWSS010000004.1_45|IRG	GCF_046089125.1|NZ_JBGWSS010000004.1_45	GCF_046089125.1	s__Aeromonas hydrophila	g__Aeromonas	Pseudomonadota	D	46	5	347	20	41	True	True	False	20	0.0	DF:Belisama
+GCF_046079545.1|NZ_JBGWZL010000004.1_53|IRG	GCF_046079545.1|NZ_JBGWZL010000004.1_53	GCF_046079545.1	s__Aeromonas rivipollensis	g__Aeromonas	Pseudomonadota	E	46	5	366	20	26	False	False	False	20	0.05	
+GCF_021608665.1|NZ_JAIEXX010000001.1_380|IRG	GCF_021608665.1|NZ_JAIEXX010000001.1_380	GCF_021608665.1	s__Aeromonas veronii	g__Aeromonas	Pseudomonadota	E	46	5	367	20	51	False	False	False	20	0.15	
+GCA_050232755.1|CP084120.1_1580|IRG	GCA_050232755.1|CP084120.1_1580	GCA_050232755.1	s__Capnocytophaga gingivalis	g__Capnocytophaga	Bacteroidota	E	32	2	363	20	55	False	True	False	20	0.1	
+GCF_022117555.1|NZ_JAJPGF010000004.1_55|IRG	GCF_022117555.1|NZ_JAJPGF010000004.1_55	GCF_022117555.1	s__Comamonas acidovorans	g__Comamonas	Pseudomonadota	D	77	2	347	20	100	False	False	False	20	0.1	
+GCF_905203155.1|NZ_CAJKUT010000027.1_18|IRG	GCF_905203155.1|NZ_CAJKUT010000027.1_18	GCF_905203155.1	s__Phascolarctobacterium_A sp902463975	g__Phascolarctobacterium_A	Bacillota	D	44	6	362	20	34	False	False	False	20	0.1	
+GCF_008180715.1|NZ_VTET01000005.1_72|IRG	GCF_008180715.1|NZ_VTET01000005.1_72	GCF_008180715.1	s__Sutcliffiella_A horikoshii_C	g__Sutcliffiella_A	Bacillota	D	21	2	348	20	36	True	True	False	20	0.15	PL:Mokosh_TypeII,PL:PT_PbeABCD,PL:RM_type_II

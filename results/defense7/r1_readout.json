@@ -1,0 +1,181 @@
+{
+ "tool_runs": {
+  "genomes": 11,
+  "df_done": 11,
+  "padloc_done": 11,
+  "irg_loci": 11,
+  "genera_clustered": 6
+ },
+ "dropped": {},
+ "irgs_called_defense": 0,
+ "power": {
+  "genomes_called": 9338,
+  "irg_genomes": 17,
+  "species": 2200,
+  "irg_species": 11,
+  "irg_loci": 11,
+  "genera_with_loci": 6,
+  "loci_per_genus": [
+   [
+    "g__Aeromonas",
+    4
+   ],
+   [
+    "g__Acinetobacter",
+    3
+   ],
+   [
+    "g__Sutcliffiella_A",
+    1
+   ],
+   [
+    "g__Comamonas",
+    1
+   ],
+   [
+    "g__Capnocytophaga",
+    1
+   ],
+   [
+    "g__Phascolarctobacterium_A",
+    1
+   ]
+  ],
+  "reps_dropped": 11,
+  "chosen_without_rep": 0,
+  "median_neighbours": 20,
+  "expected_loci_with_defense_if_like_stage1": 2.04,
+  "underpowered": true,
+  "r2b_genera": 6,
+  "r2b_irg_species": 11,
+  "r2b_non_irg_species": 263
+ },
+ "primary": {
+  "n_loci": 11,
+  "n_genera": 6,
+  "irg_loci_with_defense": 6,
+  "irg_rate": 0.4167,
+  "null_rate": 0.0949,
+  "R": 4.39,
+  "p": 0.012198780121987801,
+  "verdict": "Inconclusive",
+  "n_matched": 205
+ },
+ "reported": {
+  "all_loci": {
+   "n_loci": 11,
+   "n_genera": 6,
+   "irg_loci_with_defense": 6,
+   "irg_rate": 0.4167,
+   "null_rate": 0.0949,
+   "R": 4.39,
+   "p": 0.012198780121987801,
+   "verdict": "Inconclusive",
+   "n_matched": 205
+  },
+  "asp_type": {
+   "n_loci": 5,
+   "n_genera": 4,
+   "irg_loci_with_defense": 3,
+   "irg_rate": 0.5,
+   "null_rate": 0.1,
+   "R": 5.0,
+   "p": 0.04697651174412794,
+   "verdict": "Inconclusive",
+   "n_matched": 100
+  },
+  "glu_type": {
+   "n_loci": 6,
+   "n_genera": 3,
+   "irg_loci_with_defense": 3,
+   "irg_rate": 0.3333,
+   "null_rate": 0.0815,
+   "R": 4.091,
+   "p": 0.04297851074462768,
+   "verdict": "Inconclusive",
+   "n_matched": 105
+  },
+  "secondary_definition": {
+   "n_loci": 11,
+   "n_genera": 6,
+   "irg_loci_with_defense": 7,
+   "irg_rate": 0.5833,
+   "null_rate": 0.122,
+   "R": 4.782,
+   "p": 0.0014992503748125937,
+   "verdict": "Replicates",
+   "n_matched": 205
+  },
+  "leave_one_genus_out_min": {
+   "R": 2.857,
+   "genus": "g__Acinetobacter"
+  },
+  "per_genus": {
+   "g__Acinetobacter": {
+    "species": 3,
+    "loci": 3,
+    "with_defense": 3
+   },
+   "g__Aeromonas": {
+    "species": 4,
+    "loci": 4,
+    "with_defense": 2
+   },
+   "g__Capnocytophaga": {
+    "species": 1,
+    "loci": 1,
+    "with_defense": 0
+   },
+   "g__Comamonas": {
+    "species": 1,
+    "loci": 1,
+    "with_defense": 0
+   },
+   "g__Phascolarctobacterium_A": {
+    "species": 1,
+    "loci": 1,
+    "with_defense": 0
+   },
+   "g__Sutcliffiella_A": {
+    "species": 1,
+    "loci": 1,
+    "with_defense": 1
+   }
+  },
+  "types_near_irgs": [
+   [
+    "DF:McrBC",
+    2
+   ],
+   [
+    "DF:RM_Type_II",
+    2
+   ],
+   [
+    "PL:RM_type_II",
+    2
+   ],
+   [
+    "DF:Belisama",
+    2
+   ],
+   [
+    "DF:RM_Type_IIG",
+    1
+   ],
+   [
+    "PL:RM_type_IIG",
+    1
+   ],
+   [
+    "PL:Mokosh_TypeII",
+    1
+   ],
+   [
+    "PL:PT_PbeABCD",
+    1
+   ]
+  ],
+  "median_neighbours": 20.0
+ }
+}

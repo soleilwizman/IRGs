@@ -208,3 +208,33 @@ conjecture's follow-up proposes are not singled out.
 
 The pre-registered steps continue (defense calls, families, test) and are reported with the underpowered
 label.
+
+## R1 result (run 2026-12-23, `scripts/defense7_analyze.py`, `results/defense7/r1_readout.json`, `r1_loci.tsv`)
+
+**Tool runs.**
+- DefenseFinder and PADLOC finished on 11 of 11 genomes, and all 6 genera were clustered.
+- No locus was dropped. Every one has ≥ 3 matched genes, and all 6 genera have ≥ 5 species representatives, so
+  primary = all loci.
+- No IRG is itself called a defense gene.
+
+| | Loci (genera) | IRG loci with defense | IRG rate | Matched rate | R | p | Verdict |
+|---|---|---|---|---|---|---|---|
+| **Primary** | 11 (6) | 6 | 0.417 | 0.095 | **4.39** | **0.012** | **Inconclusive (underpowered)** |
+| Secondary definition | 11 (6) | 7 | 0.583 | 0.122 | 4.78 | 0.0015 | (reported only) |
+| Asp-type | 5 (4) | 3 | 0.50 | 0.10 | 5.0 | 0.047 | — |
+| Glu-type | 6 (3) | 3 | 0.33 | 0.08 | 4.1 | 0.043 | — |
+
+**Reported with it.**
+- *Leave one genus out:* the minimum R is 2.86, when *Acinetobacter* is dropped.
+- *Expected against observed:* the power figure expected 2.0 loci with defense if the new IRGs behaved like
+  Stage 1 IRGs. Six do.
+- *Per genus:*
+  - *Acinetobacter*: 3 of 3 loci have a type II or IIG RM system within 10 genes, and 2 also have McrBC.
+  - *Aeromonas*: 2 of 4 have Belisama.
+  - *Sutcliffiella_A*: 1 of 1, with Mokosh type II, PbeABCD and RM type II.
+  - *Capnocytophaga*, *Comamonas* and *Phascolarctobacterium_A*: none.
+
+**Plain reading.** Same direction as Stage 1, and a larger effect. But it misses the p < 0.01 bar, and with 11
+loci it cannot settle the question. It neither replicates nor fails. The defense strand does not stop. No
+independent, powered replication can be built from GTDB r232: Stage 1 and the held-out set already hold
+nearly every IRG-carrying species.

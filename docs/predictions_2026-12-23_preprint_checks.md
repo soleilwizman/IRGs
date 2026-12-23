@@ -137,3 +137,34 @@ or a web service.
 - Rerun with ±10, as pre-registered. Neither the IRG count (0) nor the verdict changed.
 
 **One detail settled while coding.** "Not in an IRG family" excludes families holding a held-out IRG or a Stage 1 IRG of the same genus.
+
+## Amendment A18a to P (written before any corrected tree exists)
+
+**1. Domain cropping fixed.**
+- *The fault:* the A16 "GTPase" profile set was picked by keyword. Besides GTPase domains it holds GAPs, effector domains and accessory domains.
+- *Effect:* 7 of the 516 reference proteins (all in the MMR_HSR1 group) were cut to a non-GTPase domain:
+  - the KH-like domain of EngA (2);
+  - TrmE_N (3);
+  - GN3L_Grn1 (2).
+- *Fix:* cropping now uses only the 19 P-loop GTPase (G) domain profiles: AIG1, Arf, DO-GTPase1/2, Dynamin_N, FeoB_N, GBP, GTP_EFTU, Gtr1_RagA, IIGP, MeaB, MMR_HSR1, Ras, RHD3_GTPase, Roc, RsgA_GTPase, Septin, SRP54, URGCP_GTPase.
+- *What changed:* all 7 are now cut to MMR_HSR1 (19) or Ras (1). Every other protein is cut exactly as before. Bacterial and eukaryotic IRGs are all cut to IIGP.
+- The faulty runs are discarded.
+
+**2. What I saw from the discarded runs (disclosure).**
+- *Main ML run:* only the chosen model (LG+R7). It was stopped at search iteration 6, and no topology was read.
+- *Untrimmed FastTree (the sensitivity tree):*
+  - One eukaryotic IRG (A0ABN7TE74, 538 aa, a TrEMBL entry) fell outside everything else, next to two of the mis-cut proteins.
+  - The other 79 eukaryotic IRGs sat in a large clade that also held all bacterial IRGs and several other families.
+- The fault came to light while I looked at that stray.
+
+**3. Stray sequences.** One divergent sequence can sit outside its family and decide a strict monophyly call. P1 and P2 are therefore reported two ways:
+- *Strict, as pre-registered:* uses every sequence. This stays the primary verdict.
+- *Core, added here after seeing the stray:*
+  - The eukaryotic IRG group is the smallest clade that holds at least 90% of the eukaryotic IRG sequences.
+  - The bacterial IRG group is the smallest clade that holds at least 90% of the bacterial IRGs plus partners.
+  - The P1 and P2 rules are applied to these groups, and every sequence left out is named.
+- *Unchanged:* the AU test and its constraint (all sequences).
+
+**4. Software and where things run.**
+- IQ-TREE 3.1.4 replaces IQ-TREE 2: same model set, ultrafast bootstrap, SH-aLRT and AU test. The `+R` search allows up to 10 rate categories.
+- ModelFinder runs first. The main tree and the constrained tree then run in parallel on Chimera CPUs, with the same model and seed.

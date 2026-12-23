@@ -3,6 +3,9 @@ Writes data/defense6/{gdom.faa, labels.tsv, prep_log.json}."""
 import csv, glob, json, random, subprocess, tempfile
 from collections import Counter
 from pathlib import Path
+# P-loop GTPase (G) domain profiles only; the A16 set also holds GAPs, effector and accessory domains (KH, TrmE_N, ...)
+GDOM = {'AIG1', 'Arf', 'DO-GTPase1', 'DO-GTPase2', 'Dynamin_N', 'FeoB_N', 'GBP', 'GTP_EFTU', 'Gtr1_RagA', 'IIGP', 'MeaB', 'MMR_HSR1',
+        'Ras', 'RHD3_GTPase', 'Roc', 'RsgA_GTPase', 'Septin', 'SRP54', 'URGCP_GTPase'}
 SEED = 20261223; O = Path('data/defense6'); U = O / 'uniprot'; D2 = Path('data/defense2/chimera'); D3 = Path('data/defense3')
 
 
@@ -61,6 +64,7 @@ def main():
         for l in open(f'{td}/d.tbl'):
             if l.startswith('#'): continue
             x = l.split(); g, sc = x[0], float(x[13])
+            if x[3] not in GDOM: continue
             if g not in best or sc > best[g][0]: best[g] = (sc, int(x[19]), int(x[20]), x[3])
     miss = Counter(lab[g] for g in seqs if g not in best)
     with open(O / 'gdom.faa', 'w') as fh, open(O / 'labels.tsv', 'w') as lt:

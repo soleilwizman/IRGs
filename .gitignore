@@ -23,3 +23,5 @@ data/r106/sprotdb*
 data/r106/struct/
 data/r106/*.cif
 data/r106/tmp/
+data/defense2/bac120_taxonomy_r232.tsv.gz
+data/defense2/genomes.tsv

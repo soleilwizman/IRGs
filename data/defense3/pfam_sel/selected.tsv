@@ -1,0 +1,217 @@
+set	acc	name	desc
+mge	PF02739.24	5_3_exonuc_N	5'-3' exonuclease, N-terminal resolvase-like domain
+gtp	PF04548.24	AIG1	AIG1 family
+gtp	PF00025.28	Arf	ADP-ribosylation factor family
+gtp	PF01412.24	ArfGap	Putative GTPase activating protein for Arf
+gtp	PF31649.1	ARHGAP33_C	Rho GTPase-activating protein 33 C-terminal region
+mge	PF09003.18	Arm-DNA-bind_1	Bacteriophage lambda integrase, Arm DNA-binding domain
+mge	PF15710.12	Brme1	Break repair meiotic recombinase recruitment factor 1
+mge	PF18802.7	CxC1	CxC1 like cysteine cluster associated with KDZ transposases
+mge	PF18803.8	CxC2	CxC2 like cysteine cluster associated with KDZ transposases
+mge	PF18804.7	CxC3	CxC3 like cysteine cluster associated with KDZ transposases
+mge	PF18717.8	CxC4	CxC4 like cysteine cluster associated with KDZ transposases
+mge	PF18718.8	CxC5	CxC5 like cysteine cluster associated with KDZ transposases
+mge	PF18721.8	CxC6	CxC6 like cysteine cluster associated with KDZ transposases
+mge	PF18866.9	CxC7	CxC7 like cysteine cluster associated with KDZ transposases
+mge	PF10683.17	DBD_Tnp_Hermes	Hermes transposase DNA-binding domain
+mge	PF03108.22	DBD_Tnp_Mut	MuDR family transposase
+mge	PF02914.23	DDE_2	Bacteriophage Mu transposase
+mge	PF01609.29	DDE_Tnp_1	Transposase DDE domain
+mge	PF13586.13	DDE_Tnp_1_2	Transposase DDE domain
+mge	PF13612.14	DDE_Tnp_1_3	Transposase DDE domain
+mge	PF13701.14	DDE_Tnp_1_4	Transposase DDE domain group 1
+mge	PF13737.14	DDE_Tnp_1_5	Transposase DDE domain
+mge	PF13751.13	DDE_Tnp_1_6	Transposase DDE domain
+mge	PF13843.13	DDE_Tnp_1_7	Transposase IS4
+mge	PF04693.18	DDE_Tnp_2	Archaeal putative transposase ISC1217
+mge	PF03400.19	DDE_Tnp_IS1	IS1 transposase
+mge	PF12762.15	DDE_Tnp_IS1595	ISXO2-like transposase domain
+mge	PF03050.22	DDE_Tnp_IS66	Transposase IS66 family
+mge	PF07592.19	DDE_Tnp_ISAZ013	Rhodopirellula transposase DDE domain
+mge	PF01610.25	DDE_Tnp_ISL3	Transposase
+mge	PF01526.25	DDE_Tnp_Tn3	Tn3 transposase DDE domain
+mge	PF01548.25	DEDD_Tnp_IS110	Transposase
+mge	PF02281.23	Dimer_Tnp_Tn5	Transposase Tn5 dimerisation domain
+gtp	PF19975.7	DO-GTPase1	Double-GTPase 1
+gtp	PF19993.7	DO-GTPase2	Double-GTPase 2
+gtp	PF06371.20	Drf_GBD	Diaphanous GTPase-binding Domain
+mge	PF12482.16	DUF3701	Phage integrase protein
+mge	PF13340.13	DUF4096	Putative transposase of IS4/5 family (DUF4096)
+mge	PF05598.18	DUF772	Transposase domain (DUF772)
+gtp	PF00350.30	Dynamin_N	Dynamin family
+gtp	PF25118.3	EFL1	Elongation factor-like GTPase 1-like domain
+mge	PF10107.18	Endonuc_Holl	Endonuclease related to archaeal Holliday junction resolvase
+gtp	PF02421.26	FeoB_N	Ferrous iron transport protein B
+gtp	PF23083.3	FF_RHG35_4th	Rho GTPase-activating protein 35-like, FF domain
+mge	PF05202.19	Flp_C	Recombinase Flp protein
+mge	PF03930.22	Flp_N	Recombinase Flp protein N-terminus
+gtp	PF19976.7	GAAD	GTPase-associated adaptor domain
+mge	PF13976.13	gag_pre-integrs	GAG-pre-integrase domain
+gtp	PF20052.7	GAP1-C	GTPase-associated protein 1, C-terminal domain
+gtp	PF20014.6	GAP1-M	GTPase-associated protein 1, middle domain
+gtp	PF20012.7	GAP1-N1	GTPase-associated protein 1, N-terminal domain type 1
+gtp	PF20013.6	GAP1-N2	GTPase-associated protein 1, N-terminal domain type 2
+gtp	PF19994.6	GASH	GTPase-associated system helical domain
+gtp	PF02263.26	GBP	Guanylate-binding protein, N-terminal domain
+gtp	PF02212.24	GED	Dynamin GTPase effector domain
+mge	PF18380.9	GEN1_C	Holliday junction resolvase Gen1 C-terminal domain
+gtp	PF08701.18	GN3L_Grn1	GNL3L/Grn1 putative GTPase
+gtp	PF46438.1	GPN2_C	GPN-loop GTPase 2 C-terminal domain
+gtp	PF16360.12	GTP-bdg_M	GTP-binding GTPase Middle Region
+gtp	PF13167.13	GTP-bdg_N	GTP-binding GTPase N-terminal
+gtp	PF09027.17	GTPase_binding	GTPase binding
+gtp	PF00009.34	GTP_EFTU	Elongation factor Tu GTP binding domain
+gtp	PF04670.19	Gtr1_RagA	Gtr1/RagA G protein conserved region
+gtp	PF25974.2	GVIN1	Interferon-induced very large GTPase 1 domain
+gtp	PF29651.2	GVIN1_2nd	Interferon-induced very large GTPase 1, second domain
+gtp	PF26772.2	GVIN1_C	Interferon-induced very large GTPase 1, C-terminal domain
+gtp	PF26771.2	GVIN1_N	Interferon-induced very large GTPase 1, N-terminal domain
+mge	PF14372.14	hAT-like_RNase-H	hAT-like transposase, RNase-H fold
+gtp	PF43636.1	HflX_C_Acidobact	GTPase HlfX, C-terminal domain
+mge	PF01870.26	Hjc	Archaeal holliday junction resolvase (hjc)
+mge	PF17906.9	HTH_48	HTH domain in Mos1 transposase
+mge	PF20552.6	HTH_62	Recombinase-like helix-turn-helix domain
+mge	PF02796.22	HTH_7	Helix-turn-helix domain of resolvase
+mge	PF32944.1	HTH_IS1161_2nd	IS1161 transposase-like, second helix-turn-helix domain
+mge	PF31326.1	HTH_IS3_N	IS3/IS911 transposase N-terminal HTH domain
+mge	PF25787.2	HTH_SB	Sleeping Beauty transposase HTH domain
+mge	PF01527.27	HTH_Tnp_1	Transposase
+mge	PF13022.13	HTH_Tnp_1_2	Helix-turn-helix of insertion element transposase
+mge	PF38088.1	HTH_Tnp_IS1595	IS1595-family transposase HTH domain
+mge	PF01710.23	HTH_Tnp_IS630	Transposase
+mge	PF13542.14	HTH_Tnp_ISL3	Helix-turn-helix domain of transposase family ISL3
+mge	PF11427.15	HTH_Tnp_Tc3_1	Tc3 transposase
+mge	PF01498.26	HTH_Tnp_Tc3_2	Transposase
+mge	PF21517.4	HTH_Tnp_Tc3_2_like	Transposable element Tc3 transposase, HTH
+mge	PF03221.24	HTH_Tnp_Tc5	Tc5 transposase DNA-binding domain
+mge	PF27135.2	HTH_TnsB	TnsB transposase helix-turn-helix domain
+mge	PF37864.1	ICE_integrase_M	ICE integrase middle domain
+gtp	PF05049.20	IIGP	Interferon-inducible GTPase (IIGP)
+mge	PF12835.14	Integrase_1	Integrase
+mge	PF13009.13	Integrase_2	Putative integrase
+mge	PF02920.23	Integrase_DNA	DNA binding domain of tn916 integrase
+mge	PF17921.9	Integrase_H2C2	Integrase zinc binding domain
+mge	PF26003.2	Integrase_N_phage	Phage integrase, N-terminal domain
+mge	PF22938.4	Integrase_p58_C	Integrase p58, C-terminal domain
+mge	PF02022.27	Integrase_Zn	Integrase Zinc binding domain
+mge	PF24624.3	Int_N	Phage integrase, N-terminal domain
+mge	PF14882.13	INT_rpt	Integrase repeat unit
+mge	PF00552.29	IN_DBD_C	Integrase DNA binding domain
+mge	PF43990.1	IS1016_N	IS1016 transposase N-terminal domain
+mge	PF38391.1	IS1202_4th	Transposase for insertion sequence IS1202, fourth domain
+mge	PF31631.1	IS21_tnp_C	IS21 family transposase C-terminal domain
+mge	PF32322.1	IS408_TnpA_2nd	IS408 transposase second domain
+mge	PF36886.1	IS607_recomb	IS607-like serine recombinase
+mge	PF39239.1	IS66_C	IS66 family transposase C-terminal domain
+mge	PF50262.1	ISL3_HTH	ISL3 family transposase HTH domain
+mge	PF18758.9	KDZ	Kyakuja-Dileera-Zisupton transposase
+gtp	PF14714.13	KH_dom-like	KH-domain-like of EngA bacterial GTPase enzymes, C-terminal
+gtp	PF06421.19	LepA_C	GTP-binding protein LepA C-terminus
+gtp	PF24550.3	LIS_MGM1	Dynamin-like GTPase MGM1-like, lipid interacting stalk
+mge	PF13007.14	LZ_Tnp_IS66	Transposase C of IS166 homeodomain
+gtp	PF03308.23	MeaB	Methylmalonyl Co-A mutase-associated GTPase MeaB
+mge	PF18697.9	MLVIN_C	Murine leukemia virus (MLV) integrase (IN) C-terminal domain
+gtp	PF01926.31	MMR_HSR1	50S ribosome-binding GTPase
+mge	PF09299.19	Mu-transpos_C	Mu transposase, C-terminal
+mge	PF22483.4	Mu-transpos_C_2	Mu transposase, C-terminal domain
+mge	PF28962.2	Mu-transpos_M	Mu-like transposase middle domain
+mge	PF10551.17	MULE	MULE transposase domain
+mge	PF20700.4	Mutator	Mutator-like transposase
+gtp	PF06858.22	NOG1	Nucleolar GTP-binding protein 1 (NOG1)
+mge	PF13006.14	Nterm_IS4	Insertion element 4 transposase N-terminal
+gtp	PF19434.6	OPA1_C	Dynamin-like GTPase OPA1 C-terminal
+mge	PF01385.27	OrfB_IS605	Probable transposase
+mge	PF12784.15	PDDEXK_2	PD-(D/E)XK nuclease family transposase
+mge	PF33020.1	PhageInt_N	Phage integrase N-terminal domain
+mge	PF00589.28	Phage_integrase	Phage integrase family
+mge	PF16795.12	Phage_integr_3	Archaeal phage integrase
+mge	PF30395.2	Phage_integr_N	Phage integrase N-terminal domain
+mge	PF30405.2	Phage_int_CB	Phage integrase core-binding domain
+mge	PF22022.4	Phage_int_M	Phage integrase central domain
+mge	PF32598.1	Phage_int_N	Tyrosine recombinase XerC-like N-terminal domain
+mge	PF02899.24	Phage_int_SAM_1	Phage integrase, N-terminal SAM-like domain
+mge	PF12834.15	Phage_int_SAM_2	Phage integrase, N-terminal
+mge	PF14659.14	Phage_int_SAM_3	Phage integrase, N-terminal SAM-like domain
+mge	PF13495.14	Phage_int_SAM_4	Phage integrase, N-terminal SAM-like domain
+mge	PF13102.14	Phage_int_SAM_5	Phage integrase SAM-like domain
+mge	PF18644.9	Phage_int_SAM_6	Phage integrase SAM-like domain
+mge	PF41517.1	Phage_int_SAM_7	Phage integrase SAM-like domain
+mge	PF18759.9	Plavaka	Plavaka transposase
+gtp	PF20170.6	Plexin_RBD	Plexin cytoplasmic RhoGTPase-binding domain
+gtp	PF19533.6	Rab3-GAP_cat_C	Rab3 GTPase-activating protein catalytic subunit C-terminal
+gtp	PF13890.13	Rab3-GTPase_cat	Rab3 GTPase-activating protein catalytic subunit
+gtp	PF33233.1	Rab3GAP1_N	Rab3 GTPase-activating protein catalytic subunit, N-terminal domain
+gtp	PF14656.13	RAB3GAP2_C	Rab3 GTPase-activating protein regulatory subunit C-terminus
+gtp	PF14655.14	RAB3GAP2_N	Rab3 GTPase-activating protein regulatory subunit N-terminus
+gtp	PF00566.27	RabGAP-TBC	Rab-GTPase-TBC domain
+gtp	PF50947.1	RalGAPB_M	Ral GTPase-activating protein beta subunit middle domain
+gtp	PF05508.18	Ran-binding	RanGTP-binding protein
+gtp	PF00071.30	Ras	Ras family
+gtp	PF00616.25	RasGAP	GTPase-activator protein for Ras-like GTPase
+mge	PF07508.21	Recombinase	Recombinase
+mge	PF45347.1	Recomb_C	Site-specific recombinase C-terminal domain
+mge	PF00239.28	Resolvase	Resolvase, N terminal domain
+mge	PF16684.12	ResT-TelK_cat	Telomere resolvase ResT/TelK catalytic domain
+mge	PF31818.1	ResT_C	Telomere resolvase ResT, C-terminal domain
+mge	PF31890.1	ResT_N	Telomere resolvase ResT, N-terminal domain
+gtp	PF05879.19	RHD3_GTPase	Root hair defective 3 GTP-binding protein (RHD3) GTPase domain
+gtp	PF22286.4	RHG20_PH	Rho GTPase-activating protein 20, PH domain
+gtp	PF24235.3	RHG29_45_N	Rho GTPase-activating protein 29/45 N-terminal
+gtp	PF37555.1	Rid1_C	GTPase-binding protein rid1 C-terminal domain
+gtp	PF08477.20	Roc	Ras of Complex, Roc, domain of DAPkinase
+gtp	PF03193.23	RsgA_GTPase	RsgA GTPase
+mge	PF43858.1	RuvC_2	RuvC-like Holliday junction resolvase
+mge	PF03652.22	RuvX	Holliday junction resolvase
+mge	PF00665.34	rve	Integrase core domain
+mge	PF13333.14	rve_2	Integrase core domain
+mge	PF13683.13	rve_3	Integrase core domain
+mge	PF24764.2	rve_4	Integrase core domain
+gtp	PF26701.1	SAM_ARHGAP18_N	Rho GTPase-activating protein 18-like, N-terminal SAM domain
+gtp	PF00735.25	Septin	Septin
+mge	PF18103.9	SH3_11	Retroviral integrase C-terminal SH3 domain
+gtp	PF21026.4	SLFN_GTPase-like	Schlafen, GTPase-like domain
+gtp	PF00448.29	SRP54	SRP54-type protein, GTPase domain
+mge	PF22824.4	THAP9_C	DNA transposase THAP9, C-terminal domain
+mge	PF32318.1	Tn2501_Helix	Tn2501 transposase, helical domain
+mge	PF32316.1	Tn2501_Tnp_M	Tn3-family transposase central domain
+gtp	PF21788.4	TNP-like_GBD	TNP-like, GTP-binding insertion domain
+mge	PF45251.1	TnpA_IS408_C	Transposase C-terminal domain
+mge	PF32508.1	TnpB_C	Transposase B C-terminal domain
+mge	PF32507.1	TnpB_N	Transposase B N-terminal domain
+mge	PF30517.2	Tnp_cyano_C	Cyanobacterial transposase-derived protein, C-terminal domain
+mge	PF14706.13	Tnp_DNA_bind	Transposase DNA-binding
+mge	PF30413.2	Tnp_IS1634_N	IS1634 family transposase, N-terminal domain
+mge	PF30445.2	Tnp_IS2_N	IS2 transposase InsD, N-terminal domain
+mge	PF30461.2	Tnp_IS30_N	IS30 family transposase, N-terminal domain
+mge	PF30374.2	Tnp_IS481_C	IS481 family transposase, C-terminal domain
+mge	PF12017.15	Tnp_P_element	Transposable element P transposase-like, HTH domain
+mge	PF12596.14	Tnp_P_element_C	87kDa Transposase
+mge	PF01359.26	Transposase_1	Transposase (partial DDE domain)
+mge	PF02371.24	Transposase_20	Transposase IS116/IS110/IS902 family
+mge	PF02992.21	Transposase_21	Transposase family tnp2
+mge	PF03017.19	Transposase_23	TNP1/EN/SPM transposase
+mge	PF03004.21	Transposase_24	Plant transposase (Ptta/En/Spm family)
+mge	PF21804.5	Transposase_29	Transposase protein
+mge	PF04754.20	Transposase_31	Putative transposase, YhgA-like
+mge	PF00872.25	Transposase_mut	Transposase, Mutator family
+mge	PF13963.12	Transpos_assoc	Transposase-associated domain
+mge	PF04236.22	Transp_Tc5_C	Tc5 transposase C-terminal domain
+gtp	PF10396.16	TrmE_N	GTP-binding protein TrmE N-terminus
+gtp	PF00091.33	Tubulin	Tubulin/FtsZ family, GTPase domain
+mge	PF30198.2	Tyr_recomb_halo_M	Halobacterial tyrosine recombinase, middle domain
+mge	PF26683.2	Tyr_recomb_halo_N	Halobacterial tyrosine recombinase N-terminal domain
+gtp	PF25683.3	URGCP_GTPase	URGCP-like GTPase domain
+mge	PF01797.23	Y1_Tnp	Transposase IS200 like
+mge	PF04986.20	Y2_Tnp	Putative transposase
+mge	PF32926.1	Y4bF_Tpase_C	Putative transposase y4bF C-terminal domain
+mge	PF43901.1	Y4rF_N	y4rF integrase/recombinase N-terminal domain
+mge	PF09159.18	Ydc2-catalyt	Mitochondrial resolvase Ydc2 / RNA splicing MRS1
+gtp	PF08438.18	YGR210-like_G4	Obg-like GTPase YGR210-like, G4 motif-containing domain
+gtp	PF04220.19	YihI	Der GTPase activator (YihI)
+mge	PF09588.17	YqaJ	YqaJ-like viral recombinase domain
+mge	PF14639.12	YqgF	Holliday-junction resolvase-like of SPT6
+mge	PF13005.14	zf-IS66	zinc-finger binding domain of transposase IS66
+mge	PF12760.14	Zn_ribbon_IS1595	Transposase zinc-ribbon domain
+mge	PF14690.13	Zn_ribbon_ISL3	zinc-finger of transposase IS204/IS1001/IS1096/IS1165
+mge	PF13408.14	Zn_ribbon_recom	Recombinase zinc beta ribbon domain
+mge	PF14319.13	Zn_Tnp_IS91	Transposase zinc-binding domain

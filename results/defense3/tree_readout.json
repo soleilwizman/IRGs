@@ -1,0 +1,76 @@
+{
+ "n_tips": 378,
+ "dropped_no_domain": [
+  [
+   "GCA_947466075.1|CANIBP010000076.1_7",
+   "no GTPase domain"
+  ],
+  [
+   "GCA_963678395.1|OY782827.1_1682",
+   "no GTPase domain"
+  ],
+  [
+   "GCF_000466425.1|NZ_KE992092.1_36",
+   "no GTPase domain"
+  ],
+  [
+   "GCF_020731285.1|NZ_JAJFOW010000023.1_64",
+   "no GTPase domain"
+  ],
+  [
+   "GCF_042655965.1|NZ_JBHSOG010000047.1_10",
+   "no GTPase domain"
+  ],
+  [
+   "GCF_042655965.1|NZ_JBHSOG010000047.1_11",
+   "no GTPase domain"
+  ]
+ ],
+ "dlp_note": "149 dynamin-like proteins found; 100 drawn at random (seed 20261223) to keep the tree readable",
+ "n_by_label": {
+  "IRG": 226,
+  "PARTNER": 34,
+  "DLP": 100,
+  "ELEOS": 12,
+  "ANIMAL": 6
+ },
+ "domains_used": {
+  "IIGP": 232,
+  "TrmE_N": 3,
+  "Dynamin_N": 82,
+  "MMR_HSR1": 60,
+  "AIG1": 1
+ },
+ "smallest_clade_with_all_animal_IRGs": {
+  "ANIMAL": 5
+ },
+ "sister_of_animal_IRG_clade": {
+  "IRG": 13
+ },
+ "smallest_clade_with_all_bacterial_IRGs": {
+  "IRG": 226,
+  "PARTNER": 34,
+  "DLP": 1,
+  "ANIMAL": 5
+ },
+ "smallest_clade_with_animal_and_bacterial_IRGs": {
+  "IRG": 226,
+  "PARTNER": 34,
+  "DLP": 1,
+  "ANIMAL": 5
+ },
+ "parsimony_defense": {
+  "tips": 226,
+  "with_def": 36,
+  "observed_steps": 29,
+  "null_median": 34.0,
+  "null_q05": 31.0,
+  "p": 0.003,
+  "verdict": "CLADE-ASSOCIATED"
+ },
+ "asp_glu_steps": {
+  "observed": 4,
+  "n_D": 118,
+  "n_E": 102
+ }
+}

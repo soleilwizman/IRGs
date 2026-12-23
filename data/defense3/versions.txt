@@ -1,0 +1,3 @@
+Failed to parse command line: No such option "--version".
+Usage: hmmsearch [options] <hmmfile> <seqdb>
+20.ae60e

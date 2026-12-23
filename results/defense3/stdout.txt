@@ -1,0 +1,24 @@
+annotation: genes 916312, mobile-element marker genes 9244, GTPase-domain genes 5369
+Stage 1 Bar 1 re-derived (check, 2,000 perms): {'n_loci': 178, 'n_genera': 70, 'irg_rate': 0.2654, 'null_rate': 0.0926, 'R': 2.866, 'p': 0.0005, 'n_matched': 3386}
+T1: {'n_loci': 165, 'n_genera': 66, 'irg_rate': 0.2596, 'null_rate': 0.1098, 'R': 2.365, 'p': 0.0001, 'n_matched': 2629, 'mean_A_irg': 0.485, 'mean_A_matched': 0.486} -> PASS | dropped {'fewer than 3 candidates': 17}
+T1b: {'n_loci': 146, 'n_genera': 62, 'irg_rate': 0.2355, 'null_rate': 0.1094, 'R': 2.152, 'p': 0.001, 'n_matched': 2077, 'mean_A_irg': 0.48, 'mean_A_matched': 0.48} -> PASS | dropped {'fewer than 3 candidates': 36}
+accessory share (Stage 1 sets): IRG {'irg_mean': 0.494, 'matched_mean': 0.455}
+mobile-element marker within 10 genes (Stage 1 sets): {'irg': 0.253, 'matched': 0.137}
+T2: {'n_genera': 46, 'n_irg_loci': 148, 'n_comparators': 1199, 'comparators_within_10_of_irg': 14, 'irg_rate': 0.1466, 'comparator_rate': 0.0778, 'R_gtp': 1.884, 'p': 0.0307, 'verdict': 'IRG-SPECIFIC', 'stage1_matched_rate': 0.0926, 'dynamin_like': {'n': 43, 'genera': 18, 'rate': 0.2093}, 'comparator_top_domains': [('GTP_EFTU', 363), ('MMR_HSR1', 246), ('SRP54', 117), ('FeoB_N', 71), ('MeaB', 64), ('Tubulin', 51), ('RsgA_GTPase', 49), ('GTP-bdg_N', 43), ('KH_dom-like', 41), ('TrmE_N', 41), ('Dynamin_N', 34), ('Roc', 19)]}
+T3: {'1-3': {'irg': 0.1511, 'matched': 0.0463, 'ratio': 3.26}, '4-6': {'irg': 0.1429, 'matched': 0.0528, 'ratio': 2.707}, '7-10': {'irg': 0.1064, 'matched': 0.0462, 'ratio': 2.303}, 'reading': 'island-level'}
+T4 a_DF_only {'n_loci': 178, 'n_genera': 70, 'irg_rate': 0.2171, 'null_rate': 0.0758, 'R': 2.863, 'p': 0.0001, 'n_matched': 3386}
+T4 b_PADLOC_only {'n_loci': 178, 'n_genera': 70, 'irg_rate': 0.2197, 'null_rate': 0.0689, 'R': 3.19, 'p': 0.0001, 'n_matched': 3386}
+T4 c_no_RM {'n_loci': 178, 'n_genera': 70, 'irg_rate': 0.234, 'null_rate': 0.0754, 'R': 3.103, 'p': 0.0001, 'n_matched': 3386}
+T4 d_no_RM_type_I {'n_loci': 178, 'n_genera': 70, 'irg_rate': 0.234, 'null_rate': 0.0844, 'R': 2.771, 'p': 0.0001, 'n_matched': 3386}
+T4 e_full_neighbourhood {'n_loci': 113, 'n_genera': 48, 'irg_rate': 0.2456, 'null_rate': 0.0994, 'R': 2.472, 'p': 0.0004, 'n_matched': 2219}
+T4 g_pm5 {'n_loci': 178, 'n_genera': 70, 'irg_rate': 0.1975, 'null_rate': 0.0639, 'R': 3.09, 'p': 0.0002, 'n_matched': 3386}
+T4 f LOPO: {'lowest': 'Pseudomonadota', 'lowest_R': 2.118, 'lowest_p': 0.002, 'all': {'Bacillota': 3.026, 'Bacteroidota': 3.752, 'Bdellovibrionota_B': 2.886, 'Campylobacterota': 2.934, 'Chloroflexota': 2.889, 'Cyanobacteriota': 2.952, 'Deinococcota': 2.746, 'Desulfobacterota': 2.911, 'Myxococcota_A': 2.78, 'Nitrospirota': 2.712, 'Planctomycetota': 2.759, 'Pseudomonadota': 2.118, 'Verrucomicrobiota': 3.037}}
+T4 verdict: ROBUST
+T5: {'D_irg': 0.2309, 'irg_genera': 105, 'n_families_10genera': 6769, 'n_accessory_nondefense': 740, 'n_all_nondefense': 6687, 'n_defense_families': 67, 'irg_percentile_accessory': 95.14, 'irg_rank_accessory': 37, 'irg_percentile_all_nondefense': 98.44, 'acc_q95': 0.2275, 'acc_q99': 0.5196, 'acc_median': 0.057, 'defense_family_median_D': 0.2506, 'verdict': 'NOTABLE'}
+T6a: {'irg': [('GKS', 225), ('none', 1)], 'partner': [('GKS', 35)]}
+T6b: {'irg': [('IIGP+FeoB_N+MMR_HSR1', 103), ('IIGP+MMR_HSR1', 69), ('IIGP+ABC_tran+FeoB_N+MMR_HSR1', 13), ('IIGP+ABC_tran+MMR_HSR1', 7), ('IIGP+RsgA_GTPase+MMR_HSR1', 7), ('IIGP+FeoB_N+MMR_HSR1+Dynamin_N', 6), ('IIGP+RsgA_GTPase+FeoB_N+MMR_HSR1', 5), ('IIGP+ABC_tran+FeoB_N+MMR_HSR1+Dynamin_N', 4), ('IIGP+MMR_HSR1+Dynamin_N', 4), ('IIGP+GTP_EFTU+FeoB_N+MMR_HSR1', 2)], 'partner': [('MMR_HSR1', 30), ('Arf+MMR_HSR1', 1), ('RsgA_GTPase+Arf+MMR_HSR1', 1), ('IIGP+MMR_HSR1', 1), ('(none)', 1), ('IIGP+ABC_tran+MMR_HSR1', 1)]}
+T6d: {'irg_with_def': '4/36', 'irg_without_def': '16/190', 'fisher_p': 0.5345, 'partner': '0/2 (of 35; rest lack an IIGP match)'}
+T6c (top 15):
+   {'rep': 'GCF_023370075.1|NZ_CP097151.1_7', 'genera_near_irg': 15, 'irg_loci_share': 0.1236, 'matched_share': 0.0, 'def_frac': 0.0, 'types': [], 'pfam': 'MMR_HSR1', 'is_partner': True}
+   {'rep': 'GCA_013298565.1|JAAFIC010000018.1_32', 'genera_near_irg': 7, 'irg_loci_share': 0.073, 'matched_share': 0.0, 'def_frac': 0.0, 'types': [], 'pfam': 'MMR_HSR1', 'is_partner': True}
+== done

@@ -161,3 +161,111 @@ defense islands. Here we place IRGs on that scale within the same 217 genomes.
 DefensePredictor (Laub lab, Science 2026; public code). It scores proteins as defensive from
 protein-language-model embeddings. It needs whole-genome input and recommends a GPU. 2.5 of the 32
 approved GPU-hours remain.
+
+## Results (added 2026-12-23, after the readout)
+
+**Runs** (results/defense3/stdout.txt, readout.json, tree_readout.json):
+- Chimera job 4338669: Pfam 39.0 (53,275 families), HMMER 3.4, MMseqs2 20.ae60e.
+- Selected profiles: 150 mobile-element and 66 GTPase profiles.
+- Marked genes: 9,244 mobile-element marker genes and 5,369 GTPase-domain genes among 916,312.
+- Global families: 263,365.
+- Re-deriving Stage 1 Bar 1 gives R = 2.87, as recorded.
+
+| Test | Result | Verdict |
+|---|---|---|
+| T1, island-matched | 26.0% vs 11.0%, R = 2.37, p = 1 × 10⁻⁴; 165 loci, 66 genera; accessory share 0.485 (IRG) vs 0.486 (matched) | **PASS** |
+| T1b, also matched on mobile elements | 23.6% vs 10.9%, R = 2.15, p = 0.001; 146 loci, 62 genera | **PASS** |
+| T2, rare GTPases | IRG 14.7% vs rare GTPases 7.8% (1,199 genes, 46 genera), R_gtp = 1.88, p = 0.031 | **IRG-SPECIFIC** |
+| T3, distance | IRG/matched ratio 3.3 (1–3 genes), 2.7 (4–6), 2.3 (7–10) | **island-level** |
+| T4, robustness | R from 2.12 to 3.19 across variants (below) | **ROBUST** |
+| T5, guilt-by-association scale | IRG D = 0.231; accessory non-defense 95th percentile 0.228, 99th 0.520; rank 37 of 740 | **NOTABLE** |
+| T6e, tree | defense neighbour: 29 parsimony steps vs null median 34, p = 0.003 | **CLADE-ASSOCIATED** |
+
+**Part 1 reading: robust defense-island association, specific to IRGs among rare GTPases.**
+
+**T1 and T1b, context.**
+- *Mobile elements:* a mobile-element marker lies within 10 genes of 25% of IRGs, against 14% of the
+  Stage 1 matched genes. Matching on it (T1b) still leaves R = 2.15.
+- *Drops:* T1 dropped 17 loci with fewer than 3 candidates; T1b dropped 36.
+
+**T2, context.**
+- *Comparator rate:* 7.8%, below the Stage 1 matched-gene rate (9.3%). Rare GTPases as a class are not
+  defense-linked.
+- *Rare dynamin-like proteins:* the exception, at 20.9% (43 genes, 18 genera). This fits the known
+  dynamin-like defense proteins (DynA, Eleos).
+- *Comparators near IRGs:* 14 comparators lie within 10 genes of an IRG. The rule did not exclude them.
+- *p-value:* 0.031 is a modest margin.
+
+**T4, variants.**
+
+| Variant | R | p |
+|---|---|---|
+| (a) DefenseFinder only | 2.86 | 1 × 10⁻⁴ |
+| (b) PADLOC only | 3.19 | 1 × 10⁻⁴ |
+| (c) no restriction–modification | 3.10 | 1 × 10⁻⁴ |
+| (d) no Type I restriction–modification | 2.77 | 1 × 10⁻⁴ |
+| (e) all 20 neighbours | 2.47 | 4 × 10⁻⁴ |
+| (f) leave one phylum out, lowest (Pseudomonadota) | 2.12 | 0.002 |
+| (g) ±5 genes | 3.09 | 2 × 10⁻⁴ |
+
+The literal "RM" rule in (c) also removes DISARM, which carries a DNA methylase.
+
+**T5, context.**
+- *IRGs against known defense genes:* the median D of 67 defense families is 0.25. So IRGs sit near
+  other defense systems about as often as known defense genes do.
+- *Partner family:* the family ranked 16th above the IRGs (MMR_HSR1, D = 0.39) is the IRG partner
+  (22 of its 25 members). It is not independent. Without it, IRGs rank 36th of 739.
+- *The 35 families above the IRGs* are mostly known defense-island residents:
+  - *genes recently tied to defense but not in our catalogs:* prokaryotic Schlafen, SNF2-type
+    helicases, YeeC nucleases, Fic, RhuM;
+  - *toxin–antitoxin genes:* HicA, HepT-like, HipA, PIN, Gp49;
+  - *integrases and transposases.*
+
+  The list with Pfam names is in results/defense3/T5_highD.domtbl and T5_families.tsv.
+
+**Part 3, why (descriptive).**
+- *T6a:* all IRGs (225 of 226; one has no match) and all 35 partners carry a canonical GKS P-loop. There is
+  no GMS-type regulator, so the animal GKS/GMS split has no bacterial counterpart here.
+- *T6b:* every IRG is one IIGP domain covering most of the protein (median match end at residue 316),
+  with no domain after it. The other Pfam hits (MMR_HSR1, FeoB_N, ABC_tran, Dynamin_N) overlap the same
+  GTPase region. There is no fused nuclease, TIR or other effector domain. Partners are a single
+  MMR_HSR1-type GTPase.
+- *T6c:* the only neighbour families within ±5 genes of IRGs in at least 5 genera are the two partner
+  families (15 and 7 genera; absent near matched genes). There is no other recurring cassette.
+- *T6d (proxy):* a hydrophobic segment after the G domain is found in 4 of 36 IRGs with a defense
+  neighbour and 16 of 190 without (Fisher p = 0.53).
+- *T6e, tree* (372 G domains, FastTree LG, rooted on human GIMAP5):
+  - the animal IRGs form a clade (support 1.0);
+  - they sit inside the bacterial IRG clade, sister (support 0.88) to 13 Glu-type IRGs from
+    Bdellovibrionota_B (RFOM01, JAYTOT01, JADCJN01), none of which has a defense neighbour;
+  - Eleos proteins and 99 of 100 dynamin-like proteins fall outside the IRG clade;
+  - the partners form one clade (support 0.999) inside it;
+  - Asp- and Glu-type IRGs split cleanly (4 parsimony steps).
+- *Deviations in T6e:* 100 of 149 dynamin-like proteins were drawn at random (seed 20261223) to keep
+  the tree readable. Proteins with no GTPase-domain hit (some Eleos genes, 1 partner) were left out.
+  The tree uses one domain and FastTree's local support. Treat its shape as a lead, not a result.
+
+**Part 4, importance (descriptive).** Bacterial IRGs are found in 245 of 189,801 GTDB r232
+bacterial species (0.13%), in 119 genera across 16 phyla. They are rare but scattered across distant
+lineages.
+
+**Reading.**
+- *Is it real?* Every computational check passes:
+  - the defense enrichment survives matching on rarity, on how variable the neighbourhood is, and on
+    nearby mobile elements;
+  - it holds with either tool alone, without restriction–modification, and with any phylum removed;
+  - it is specific to IRGs among rare GTPases, though rare dynamin-like proteins show a similar rate;
+  - it is carried by particular IRG lineages (the Asp-type ones).
+- *Why?* IRGs behave like stand-alone residents of defense islands, not like a part of one known system.
+  - The enrichment is spread over ±10 genes, and the only recurring neighbour is their own short
+    paralog.
+  - The protein is a bare GTPase with no fused effector. If it defends, the GTPase itself does the
+    work, as in DynA, Eleos and animal IRGs, all of which act on membranes.
+  - The tandem pair of related GTPases echoes Eleos and the tandem arrays the 2026 preprint links to
+    immunity.
+- *How strong?* IRGs sit near other defense systems about as often as known defense genes do. That
+  puts them in the top 5% of uncharacterized accessory families, alongside other defense-island
+  residents. It is a solid candidate, not an outlier.
+- *What remains:* computation cannot show function. The next steps need a GPU, so the user's approval:
+  DefensePredictor, and structure prediction of the IRG–partner pair. A phage-challenge experiment is
+  the real test.

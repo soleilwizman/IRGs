@@ -27,3 +27,6 @@ data/defense2/bac120_taxonomy_r232.tsv.gz
 data/defense2/genomes.tsv
 data/defense2/chimera/
 data/defense2/stage2b_dl/
+data/defense3/*.domtbl
+data/defense3/global_cluster.tsv.gz
+data/defense3/pfam_sel/*.hmm

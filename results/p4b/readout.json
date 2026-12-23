@@ -1,0 +1,195 @@
+{
+ "planned": {
+  "n_ctrl": 167,
+  "ctrl_genera": 75,
+  "irg_genera": 105,
+  "irg_median": 65.9,
+  "ctrl_median": 34.9,
+  "p_one_sided": 0.00011180153547830332,
+  "verdict": "PASS",
+  "acidic": 6,
+  "frac_acidic": 0.036,
+  "identity_verdict": "consistent with the conjecture",
+  "residues": {
+   "A": 53,
+   "S": 41,
+   "V": 28,
+   "Q": 13,
+   "R": 12,
+   "K": 8,
+   "E": 5,
+   "T": 3,
+   "F": 1,
+   "D": 1,
+   "L": 1,
+   "N": 1
+  },
+  "same_as_mafft106": 0
+ },
+ "exploratory_without_F01_F02": {
+  "n_ctrl": 81,
+  "ctrl_genera": 39,
+  "irg_genera": 105,
+  "irg_median": 65.9,
+  "ctrl_median": 48.1,
+  "p_one_sided": 0.09388782792477202,
+  "verdict": "FAIL, no clear difference",
+  "acidic": 6,
+  "frac_acidic": 0.074,
+  "identity_verdict": "consistent with the conjecture",
+  "residues": {
+   "V": 28,
+   "Q": 13,
+   "R": 12,
+   "K": 8,
+   "E": 5,
+   "S": 5,
+   "T": 3,
+   "A": 3,
+   "F": 1,
+   "D": 1,
+   "L": 1,
+   "N": 1
+  },
+  "same_as_mafft106": 0
+ },
+ "irg_thr_at_minus4": {
+  "n": 226,
+  "thr": 7
+ },
+ "by_family": {
+  "F01": {
+   "n": 63,
+   "residues": {
+    "S": 36,
+    "A": 27
+   },
+   "pct_median": 23.6
+  },
+  "F02": {
+   "n": 23,
+   "residues": {
+    "A": 23
+   },
+   "pct_median": 88.3
+  },
+  "F03": {
+   "n": 22,
+   "residues": {
+    "V": 22
+   },
+   "pct_median": 85.6
+  },
+  "F04": {
+   "n": 13,
+   "residues": {
+    "Q": 9,
+    "E": 4
+   },
+   "pct_median": 36.4
+  },
+  "F06": {
+   "n": 11,
+   "residues": {
+    "R": 5,
+    "V": 5,
+    "K": 1
+   },
+   "pct_median": 19.5
+  },
+  "F07": {
+   "n": 6,
+   "residues": {
+    "R": 4,
+    "S": 1,
+    "F": 1
+   },
+   "pct_median": 79.8
+  },
+  "F08": {
+   "n": 4,
+   "residues": {
+    "R": 2,
+    "T": 2
+   },
+   "pct_median": 45.3
+  },
+  "F09": {
+   "n": 4,
+   "residues": {
+    "Q": 3,
+    "E": 1
+   },
+   "pct_median": 41.7
+  },
+  "F10": {
+   "n": 4,
+   "residues": {
+    "A": 1,
+    "D": 1,
+    "R": 1,
+    "K": 1
+   },
+   "pct_median": 22.5
+  },
+  "F11": {
+   "n": 4,
+   "residues": {
+    "K": 3,
+    "Q": 1
+   },
+   "pct_median": 45.4
+  },
+  "F12": {
+   "n": 3,
+   "residues": {
+    "K": 2,
+    "L": 1
+   },
+   "pct_median": 78.2
+  },
+  "F13": {
+   "n": 3,
+   "residues": {
+    "S": 3
+   },
+   "pct_median": 13.5
+  },
+  "F14": {
+   "n": 2,
+   "residues": {
+    "A": 2
+   },
+   "pct_median": 88.7
+  },
+  "F15": {
+   "n": 2,
+   "residues": {
+    "S": 1,
+    "T": 1
+   },
+   "pct_median": 38.9
+  },
+  "F23": {
+   "n": 1,
+   "residues": {
+    "N": 1
+   },
+   "pct_median": 23.4
+  },
+  "F25": {
+   "n": 1,
+   "residues": {
+    "V": 1
+   },
+   "pct_median": 47.7
+  },
+  "F26": {
+   "n": 1,
+   "residues": {
+    "K": 1
+   },
+   "pct_median": 99.7
+  }
+ }
+}

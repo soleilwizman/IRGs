@@ -1,0 +1,5 @@
+IRGs with residue 106: 226 | residue at 106: {'D': 118, 'E': 102, 'T': 5, 'Q': 1}
+residue in the Irga6-T102 column: {'V': 153, 'T': 47, 'S': 12, 'E': 5, 'A': 3, 'P': 2, 'I': 2, 'M': 1, '-': 1}
+own-sequence distance from the T102-column residue to residue 106: {4: 100, 5: 125}
+P-loop Lys to T102-column Thr (when Thr): {15: 47}
+alignment columns between Irga6 102 and 106: 5

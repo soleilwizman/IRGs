@@ -1,0 +1,33 @@
+qualifying PDB entries by threshold: 732 | with Mg + GTP-state ligand: 176
+Route 2 validation: {'judged': ['F03', 'F10', 'F12'], 'agree': ['F10', 'F12'], 'route2_used': True}
+controls: {'anchored': 167, 'unresolved': 22} | anchored genera: 75
+F01 n=63 used=structure  8QHC_C Elongation factor Tu                   id=0.747 Thr62 Mg 2.04 Å spacing K+32
+F02 n=23 used=structure  1EFT_A ELONGATION FACTOR TU                   id=0.259 Thr62 Mg 2.23 Å spacing K+52
+F03 n=22 used=structure  7C1O_A GTPase Era                             id=0.344 Thr38 Mg 2.16 Å spacing K+22 | route2 K+21 share 1.0
+F04 n=13 used=sequence   route1: no qualifying structure | route2 K+22 share 1.0
+F05 n=12 used=unresolved route1: no qualifying structure
+F06 n=11 used=sequence   route1: no qualifying structure | route2 K+19 share 1.0
+F07 n= 6 used=sequence   route1: no qualifying structure | route2 K+23 share 1.0
+F08 n= 4 used=sequence   route1: no qualifying structure | route2 K+22 share 1.0
+F09 n= 4 used=sequence   route1: no qualifying structure | route2 K+23 share 1.0
+F10 n= 4 used=structure  7C1O_A GTPase Era                             id=0.329 Thr38 Mg 2.16 Å spacing K+22 | route2 K+22 share 1.0
+F11 n= 4 used=sequence   route1: no qualifying structure | route2 K+22 share 1.0
+F12 n= 3 used=structure  3SS8_B Ferrous iron uptake transporter protei id=0.425 Thr35 Mg 2.15 Å spacing K+21 | route2 K+21 share 1.0
+F13 n= 3 used=sequence   route1: no qualifying structure | route2 K+21 share 1.0
+F14 n= 2 used=structure  4H9G_A Elongation factor Tu-A                 id=0.295 Thr62 Mg 2.07 Å spacing K+54
+F15 n= 2 used=structure  4LC0_A Elongation factor Tu-A                 id=0.332 Thr62 Mg 1.98 Å spacing K+52
+F16 n= 1 used=unresolved route1: no qualifying structure
+F17 n= 1 used=unresolved route1: no qualifying structure
+F18 n= 1 used=unresolved route1: no qualifying structure
+F19 n= 1 used=unresolved route1: no qualifying structure
+F20 n= 1 used=unresolved route1: no qualifying structure
+F21 n= 1 used=unresolved route1: no qualifying structure
+F22 n= 1 used=unresolved route1: no qualifying structure
+F23 n= 1 used=structure  4V90_AY ELONGATION FACTOR G                    id=0.277 Thr64 Mg 1.99 Å spacing K+39
+F24 n= 1 used=unresolved route1: no qualifying structure
+F25 n= 1 used=structure  7O9K_G Mitochondrial ribosome-associated GTPa id=0.432 Thr258 Mg 2.14 Å spacing K+21
+F26 n= 1 used=structure  5J8B_z GDPCP fused to the N-terminus of the r id=0.314 Thr58 Mg 2.03 Å spacing K+37
+F27 n= 1 used=unresolved route1: no qualifying structure
+F28 n= 1 used=unresolved route1: no qualifying structure
+
+[exited with code 1]

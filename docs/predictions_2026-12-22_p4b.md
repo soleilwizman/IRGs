@@ -83,3 +83,53 @@ anchored controls with Asp or Glu at the 106 equivalent:
 - How many controls and genera were anchored, by family and route.
 - How often the 106 equivalent is the same residue as P4's MAFFT 106 residue.
 - Both readouts without the translation GTPases (F01 EF-Tu, F02 CysN/EF-1α), labelled exploratory.
+
+## Results (added 2026-12-22, after the readout)
+
+**Disclosed before the readout.**
+- *F06 (IRG relatives).* Route 2 anchored them on a Thr 19 residues after the P-loop Lys. A Thr 15
+  residues after it sits in an R-T-G-V stretch that resembles Irga6's K-T-G-V. Under that
+  alternative, the 106 equivalent would be the anchored Thr itself, which I saw while checking anchors.
+  The pre-registered choice was kept.
+- *EF-Tu (F01).* Anchored on the Thr of its R-G-I-T switch I. This is Thr62 in the Mg-bound
+  structure 8QHC, which lies 32 residues after the Lys; this EF-Tu has a shorter loop than E. coli's.
+
+**Anchoring** (results/p4b/anchor_stdout.txt, families.json).
+- *Route 1 (structure):* 15 families. Examples: F01 EF-Tu (8QHC), F02 CysN via EF-Tu (1EFT),
+  F03 and F10 via Era (7C1O, Thr38), F12 FeoB (3SS8, Thr35).
+- *Route 2 (sequence):* checked against F03, F10 and F12. It agreed in F10 and F12. In F03 it chose
+  the Thr one residue before the structural one, from a Thr-Thr pair. That is 2 of 3, which meets the
+  rule, so Route 2 was used for F04, F06–F09, F11 and F13.
+- *Unresolved:* F05 (YchF-like; its nucleotide is ATP, so it has no GTP-state structure) and
+  10 single-member families.
+- *Total:* 167 of 189 controls anchored, in 75 genera.
+
+**P4b (planned): PASS.** IRG residue 106 sits at the 66th percentile (105 genera), against the 35th
+at the controls' 106 equivalent (75 genera). One-sided p = 1.1 × 10⁻⁴.
+
+**Residue identity (planned): consistent with the conjecture.** 6 of 167 anchored controls (3.6%)
+have Asp or Glu at Thr + 4: 4 in F04, 1 in F09, 1 in F10. In none of the 167 is the anchored position
+the same residue as the MAFFT 106 residue P4 used.
+
+**Exploratory checks.**
+- *Without EF-Tu and CysN/EF-1α:* IRG 66th vs controls 48th (81 controls, 39 genera), p = 0.094.
+  That is "no clear difference", so the PASS leans on EF-Tu. EF-Tu's Thr + 4 is a variable Ser/Ala at
+  the 24th percentile.
+- *The IRG side is not measured the same way.* Only 7 of 226 IRGs have a Thr 4 residues before
+  residue 106. In the IRG alignment, the residue in the Irga6 T102 column is Val in 153 of 225 and
+  Thr in 47. Residue 106 follows it by 4 (100 IRGs) or 5 (125) residues, about 19–20 residues after
+  the P-loop Lys; in Irga6 it is 24. So the IRGs' acidic residue is located by alignment to Irga6,
+  while the controls' position is located by their Thr. The two are not the same landmark.
+- *Offset sensitivity (acidic share in anchored controls):*
+
+  | Offset | Thr + 2 | Thr + 3 | Thr + 4 | Thr + 5 | Thr + 6 |
+  |---|---|---|---|---|---|
+  | Acidic | 54/167 | 0 | 6 | 20 | 0 |
+
+  At the offsets that match the IRGs' spacing (+4 and +5), acidic residues stay at or below 12%.
+
+**Reading.** On a fair anchor, controls almost never carry an acidic residue where Irga6 has E106.
+That reverses the earlier 116/189 figure, which came from the misaligned column, and supports the
+conjecture's outgroup claim. The planned Evo 2 test now passes. However, it depends on EF-Tu, and the
+IRG and control positions are not found by the same landmark. It is a supporting result, not a
+decisive one.

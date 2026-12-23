@@ -1,0 +1,2 @@
+all anchored     Thr+2: 54/167 acidic | Thr+3: 0/167 acidic | Thr+4: 6/167 acidic | Thr+5: 20/167 acidic | Thr+6: 0/167 acidic
+without F01/F02  Thr+2: 31/81 acidic | Thr+3: 0/81 acidic | Thr+4: 6/81 acidic | Thr+5: 20/81 acidic | Thr+6: 0/81 acidic

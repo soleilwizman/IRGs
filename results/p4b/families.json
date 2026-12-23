@@ -1,0 +1,494 @@
+{
+ "families": [
+  {
+   "family": "F01",
+   "rep": "NVXG01000002.1_38",
+   "size": 63,
+   "route1": {
+    "route": "structure",
+    "structure": "8QHC_C",
+    "title": "Elongation factor Tu",
+    "identity": 0.747,
+    "thr_auth": 62,
+    "thr_mg_dist": 2.04,
+    "rep_thr": 56,
+    "rep_k": 24,
+    "spacing": 32
+   },
+   "route1_log": [
+    "43YH_A: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "9Q3R_z: no Mg in this chain"
+   ],
+   "route2": null,
+   "used": "structure"
+  },
+  {
+   "family": "F02",
+   "rep": "NZ_FSRK01000003.1_146",
+   "size": 23,
+   "route1": {
+    "route": "structure",
+    "structure": "1EFT_A",
+    "title": "ELONGATION FACTOR TU",
+    "identity": 0.259,
+    "thr_auth": 62,
+    "thr_mg_dist": 2.23,
+    "rep_thr": 67,
+    "rep_k": 15,
+    "spacing": 52
+   },
+   "route1_log": [
+    "5M1J_A6: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "7NWH_jj: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "5LZT_jj: no Thr OG1 <= 2.6 A from Mg at Lys+10..50"
+   ],
+   "route2": null,
+   "used": "structure"
+  },
+  {
+   "family": "F03",
+   "rep": "JALCSJ010000045.1_3",
+   "size": 22,
+   "route1": {
+    "route": "structure",
+    "structure": "7C1O_A",
+    "title": "GTPase Era",
+    "identity": 0.344,
+    "thr_auth": 38,
+    "thr_mg_dist": 2.16,
+    "rep_thr": 45,
+    "rep_k": 23,
+    "spacing": 22
+   },
+   "route1_log": [],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 44,
+    "rep_k": 23,
+    "spacing": 21,
+    "thr_share": 1.0
+   },
+   "used": "structure"
+  },
+  {
+   "family": "F04",
+   "rep": "JBBASA010000004.1_72",
+   "size": 13,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 78,
+    "rep_k": 56,
+    "spacing": 22,
+    "thr_share": 1.0
+   },
+   "used": "sequence"
+  },
+  {
+   "family": "F05",
+   "rep": "JBKBIP010000017.1_68",
+   "size": 12,
+   "route1": null,
+   "route1_log": [
+    "5EE9_B: no GTP-state nucleotide in this chain",
+    "5EE9_A: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F06",
+   "rep": "NZ_CAOJCN010000009.1_97",
+   "size": 11,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 52,
+    "rep_k": 33,
+    "spacing": 19,
+    "thr_share": 1.0
+   },
+   "used": "sequence"
+  },
+  {
+   "family": "F07",
+   "rep": "NZ_JAPNOA010000009.1_14",
+   "size": 6,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 65,
+    "rep_k": 42,
+    "spacing": 23,
+    "thr_share": 1.0
+   },
+   "used": "sequence"
+  },
+  {
+   "family": "F08",
+   "rep": "JAPLIE010000066.1_8",
+   "size": 4,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 57,
+    "rep_k": 35,
+    "spacing": 22,
+    "thr_share": 1.0
+   },
+   "used": "sequence"
+  },
+  {
+   "family": "F09",
+   "rep": "NZ_JADEWR010000026.1_39",
+   "size": 4,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 95,
+    "rep_k": 72,
+    "spacing": 23,
+    "thr_share": 1.0
+   },
+   "used": "sequence"
+  },
+  {
+   "family": "F10",
+   "rep": "NZ_JBALSN010000452.1_7",
+   "size": 4,
+   "route1": {
+    "route": "structure",
+    "structure": "7C1O_A",
+    "title": "GTPase Era",
+    "identity": 0.329,
+    "thr_auth": 38,
+    "thr_mg_dist": 2.16,
+    "rep_thr": 30,
+    "rep_k": 8,
+    "spacing": 22
+   },
+   "route1_log": [],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 30,
+    "rep_k": 8,
+    "spacing": 22,
+    "thr_share": 1.0
+   },
+   "used": "structure"
+  },
+  {
+   "family": "F11",
+   "rep": "NZ_LAYY01000001.1_41",
+   "size": 4,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 86,
+    "rep_k": 64,
+    "spacing": 22,
+    "thr_share": 1.0
+   },
+   "used": "sequence"
+  },
+  {
+   "family": "F12",
+   "rep": "NZ_SNTY01000037.1_1",
+   "size": 3,
+   "route1": {
+    "route": "structure",
+    "structure": "3SS8_B",
+    "title": "Ferrous iron uptake transporter protein B",
+    "identity": 0.425,
+    "thr_auth": 35,
+    "thr_mg_dist": 2.15,
+    "rep_thr": 36,
+    "rep_k": 15,
+    "spacing": 21
+   },
+   "route1_log": [
+    "3I92_B: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "3I92_A: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "2WIC_A: no Thr OG1 <= 2.6 A from Mg at Lys+10..50"
+   ],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 36,
+    "rep_k": 15,
+    "spacing": 21,
+    "thr_share": 1.0
+   },
+   "used": "structure"
+  },
+  {
+   "family": "F13",
+   "rep": "NZ_WHNQ01000023.1_73",
+   "size": 3,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": {
+    "route": "sequence",
+    "rep_thr": 68,
+    "rep_k": 47,
+    "spacing": 21,
+    "thr_share": 1.0
+   },
+   "used": "sequence"
+  },
+  {
+   "family": "F14",
+   "rep": "CAVTQN010000005.1_136",
+   "size": 2,
+   "route1": {
+    "route": "structure",
+    "structure": "4H9G_A",
+    "title": "Elongation factor Tu-A",
+    "identity": 0.295,
+    "thr_auth": 62,
+    "thr_mg_dist": 2.07,
+    "rep_thr": 99,
+    "rep_k": 45,
+    "spacing": 54
+   },
+   "route1_log": [
+    "5LZT_jj: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "7O9K_t: no GTP-state nucleotide in this chain",
+    "7A5G_Z: no Mg in this chain"
+   ],
+   "route2": null,
+   "used": "structure"
+  },
+  {
+   "family": "F15",
+   "rep": "DYPS01000046.1_1",
+   "size": 2,
+   "route1": {
+    "route": "structure",
+    "structure": "4LC0_A",
+    "title": "Elongation factor Tu-A",
+    "identity": 0.332,
+    "thr_auth": 62,
+    "thr_mg_dist": 1.98,
+    "rep_thr": 72,
+    "rep_k": 20,
+    "spacing": 52
+   },
+   "route1_log": [
+    "7NWH_jj: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "5LZT_jj: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "5M1J_A6: no Thr OG1 <= 2.6 A from Mg at Lys+10..50"
+   ],
+   "route2": null,
+   "used": "structure"
+  },
+  {
+   "family": "F16",
+   "rep": "JAHDFZ010000114.1_6",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "5OPD_B: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "5OPD_A: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F17",
+   "rep": "JAHDOA010000031.1_61",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F18",
+   "rep": "JANQAI010000014.1_91",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "6YDW_BC: rep residue at Thr101 is S",
+    "6YDP_BC: rep residue at Thr101 is S",
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F19",
+   "rep": "NZ_CAESCH010000002.1_111",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F20",
+   "rep": "NZ_CP007441.1_3936",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F21",
+   "rep": "NZ_CP026109.1_374",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F22",
+   "rep": "NZ_CP036433.1_632",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F23",
+   "rep": "NZ_CP183879.1_2602",
+   "size": 1,
+   "route1": {
+    "route": "structure",
+    "structure": "4V90_AY",
+    "title": "ELONGATION FACTOR G",
+    "identity": 0.277,
+    "thr_auth": 64,
+    "thr_mg_dist": 1.99,
+    "rep_thr": 54,
+    "rep_k": 15,
+    "spacing": 39
+   },
+   "route1_log": [],
+   "route2": null,
+   "used": "structure"
+  },
+  {
+   "family": "F24",
+   "rep": "NZ_JAPDHZ010000002.1_217",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F25",
+   "rep": "NZ_JBHSWD010000001.1_1430",
+   "size": 1,
+   "route1": {
+    "route": "structure",
+    "structure": "7O9K_G",
+    "title": "Mitochondrial ribosome-associated GTPase 2",
+    "identity": 0.432,
+    "thr_auth": 258,
+    "thr_mg_dist": 2.14,
+    "rep_thr": 134,
+    "rep_k": 113,
+    "spacing": 21
+   },
+   "route1_log": [
+    "7BL6_9: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "7BL4_9: no Thr OG1 <= 2.6 A from Mg at Lys+10..50"
+   ],
+   "route2": null,
+   "used": "structure"
+  },
+  {
+   "family": "F26",
+   "rep": "NZ_QAIH01000195.1_11",
+   "size": 1,
+   "route1": {
+    "route": "structure",
+    "structure": "5J8B_z",
+    "title": "GDPCP fused to the N-terminus of the ribosomal protein L9,El",
+    "identity": 0.314,
+    "thr_auth": 58,
+    "thr_mg_dist": 2.03,
+    "rep_thr": 54,
+    "rep_k": 17,
+    "spacing": 37
+   },
+   "route1_log": [],
+   "route2": null,
+   "used": "structure"
+  },
+  {
+   "family": "F27",
+   "rep": "OY782827.1_1681",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  },
+  {
+   "family": "F28",
+   "rep": "WGCQ01000112.1_13",
+   "size": 1,
+   "route1": null,
+   "route1_log": [
+    "8DPB_B: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "8DPB_A: no Thr OG1 <= 2.6 A from Mg at Lys+10..50",
+    "no qualifying structure"
+   ],
+   "route2": null,
+   "used": "unresolved"
+  }
+ ],
+ "route2_validation": {
+  "judged": [
+   "F03",
+   "F10",
+   "F12"
+  ],
+  "agree": [
+   "F10",
+   "F12"
+  ],
+  "route2_used": true
+ }
+}

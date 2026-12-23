@@ -1,0 +1,317 @@
+[
+ {
+  "partner": "PARTNER|GCA_002733805.1|NVXG01000049.1_11",
+  "len": 219,
+  "plddt": 78.25,
+  "best_ref": "Irga6_mouse",
+  "best_tm": 0.69097,
+  "own_irg": "BIRG|GCA_002733805.1|NVXG01000049.1_12",
+  "tm_vs_own_irg": 0.64167
+ },
+ {
+  "partner": "PARTNER|GCA_004134985.1|REGQ01000008.1_71",
+  "len": 217,
+  "plddt": 87.1,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.66046,
+  "own_irg": "BIRG|GCA_004134985.1|REGQ01000008.1_70",
+  "tm_vs_own_irg": 0.60422
+ },
+ {
+  "partner": "PARTNER|GCA_004299305.1|SCPZ01000130.1_4",
+  "len": 214,
+  "plddt": 83.21,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.65557,
+  "own_irg": "BIRG|GCA_004299305.1|SCPZ01000130.1_3",
+  "tm_vs_own_irg": 0.61239
+ },
+ {
+  "partner": "PARTNER|GCA_013298565.1|JAAFIC010000018.1_32",
+  "len": 248,
+  "plddt": 79.71,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.59675,
+  "own_irg": "BIRG|GCA_013298565.1|JAAFIC010000018.1_33",
+  "tm_vs_own_irg": 0.5772
+ },
+ {
+  "partner": "PARTNER|GCA_031180405.1|JAPSLU010000007.1_11",
+  "len": 216,
+  "plddt": 83.97,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.68837,
+  "own_irg": "BIRG|GCA_031180405.1|JAPSLU010000007.1_10",
+  "tm_vs_own_irg": 0.63542
+ },
+ {
+  "partner": "PARTNER|GCA_050259735.1|JBLNBE010000035.1_47",
+  "len": 220,
+  "plddt": 78.29,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.62476,
+  "own_irg": "BIRG|GCA_050259735.1|JBLNBE010000035.1_48",
+  "tm_vs_own_irg": 0.60621
+ },
+ {
+  "partner": "PARTNER|GCA_937868695.1|CALMMY010000160.1_4",
+  "len": 217,
+  "plddt": 84.44,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.64953,
+  "own_irg": "BIRG|GCA_937868695.1|CALMMY010000160.1_3",
+  "tm_vs_own_irg": 0.59947
+ },
+ {
+  "partner": "PARTNER|GCA_963793665.1|CAWCBD010000003.1_139",
+  "len": 205,
+  "plddt": 86.24,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.66999,
+  "own_irg": "BIRG|GCA_963793665.1|CAWCBD010000003.1_140",
+  "tm_vs_own_irg": 0.64709
+ },
+ {
+  "partner": "PARTNER|GCF_000612625.1|NZ_CCAS010000052.1_16",
+  "len": 211,
+  "plddt": 80.67,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.66559,
+  "own_irg": "BIRG|GCF_000612625.1|NZ_CCAS010000052.1_15",
+  "tm_vs_own_irg": 0.66895
+ },
+ {
+  "partner": "PARTNER|GCF_000966195.1|NZ_LAHL01000041.1_30",
+  "len": 217,
+  "plddt": 85.34,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.68102,
+  "own_irg": "BIRG|GCF_000966195.1|NZ_LAHL01000041.1_31",
+  "tm_vs_own_irg": 0.65331
+ },
+ {
+  "partner": "PARTNER|GCF_001866725.1|NZ_MLYQ01000040.1_25",
+  "len": 217,
+  "plddt": 84.03,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.71871,
+  "own_irg": "BIRG|GCF_001866725.1|NZ_MLYQ01000040.1_26",
+  "tm_vs_own_irg": 0.66036
+ },
+ {
+  "partner": "PARTNER|GCF_002019605.1|NZ_KV917368.1_876",
+  "len": 215,
+  "plddt": 84.06,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.65891,
+  "own_irg": "BIRG|GCF_002019605.1|NZ_KV917368.1_875",
+  "tm_vs_own_irg": 0.65392
+ },
+ {
+  "partner": "PARTNER|GCF_002902965.1|NZ_CP026108.1_410",
+  "len": 209,
+  "plddt": 80.22,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.65298,
+  "own_irg": "BIRG|GCF_002902965.1|NZ_CP026108.1_409",
+  "tm_vs_own_irg": 0.61455
+ },
+ {
+  "partner": "PARTNER|GCF_003569765.1|NZ_QXMG01000095.1_8",
+  "len": 212,
+  "plddt": 82.37,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.66409,
+  "own_irg": "BIRG|GCF_003569765.1|NZ_QXMG01000095.1_7",
+  "tm_vs_own_irg": 0.63541
+ },
+ {
+  "partner": "PARTNER|GCF_003945345.1|NZ_AP019308.1_3602",
+  "len": 203,
+  "plddt": 85.34,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.68064,
+  "own_irg": "BIRG|GCF_003945345.1|NZ_AP019308.1_3603",
+  "tm_vs_own_irg": 0.66775
+ },
+ {
+  "partner": "PARTNER|GCF_012524115.1|NZ_JAAZWB010000087.1_74",
+  "len": 219,
+  "plddt": 82.74,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.69598,
+  "own_irg": "BIRG|GCF_012524115.1|NZ_JAAZWB010000087.1_73",
+  "tm_vs_own_irg": 0.6249
+ },
+ {
+  "partner": "PARTNER|GCF_014212125.1|NZ_JACJVP010000041.1_70",
+  "len": 199,
+  "plddt": 88.92,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.70377,
+  "own_irg": "BIRG|GCF_014212125.1|NZ_JACJVP010000041.1_71",
+  "tm_vs_own_irg": 0.66399
+ },
+ {
+  "partner": "PARTNER|GCF_019091135.1|NZ_JAGXJW010000058.1_29",
+  "len": 209,
+  "plddt": 86.7,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.66832,
+  "own_irg": "BIRG|GCF_019091135.1|NZ_JAGXJW010000058.1_28",
+  "tm_vs_own_irg": 0.64236
+ },
+ {
+  "partner": "PARTNER|GCF_020731285.1|NZ_JAJFOW010000023.1_64",
+  "len": 203,
+  "plddt": 84.76,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.67935,
+  "own_irg": "BIRG|GCF_020731285.1|NZ_JAJFOW010000023.1_63",
+  "tm_vs_own_irg": 0.65133
+ },
+ {
+  "partner": "PARTNER|GCF_022668875.1|NZ_JAKGCR010000022.1_64",
+  "len": 217,
+  "plddt": 85.42,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.65693,
+  "own_irg": "BIRG|GCF_022668875.1|NZ_JAKGCR010000022.1_65",
+  "tm_vs_own_irg": 0.62962
+ },
+ {
+  "partner": "PARTNER|GCF_023370075.1|NZ_CP097151.1_7",
+  "len": 192,
+  "plddt": 83.27,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.73196,
+  "own_irg": "BIRG|GCF_023370075.1|NZ_CP097151.1_6",
+  "tm_vs_own_irg": 0.69415
+ },
+ {
+  "partner": "PARTNER|GCF_024753285.1|NZ_JANUGW010000003.1_210",
+  "len": 215,
+  "plddt": 81.9,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.65889,
+  "own_irg": "BIRG|GCF_024753285.1|NZ_JANUGW010000003.1_211",
+  "tm_vs_own_irg": 0.63117
+ },
+ {
+  "partner": "PARTNER|GCF_029525555.1|NZ_JAPDHZ010000003.1_773",
+  "len": 221,
+  "plddt": 84.9,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.66017,
+  "own_irg": "BIRG|GCF_029525555.1|NZ_JAPDHZ010000003.1_774",
+  "tm_vs_own_irg": 0.60852
+ },
+ {
+  "partner": "PARTNER|GCF_030014955.1|NZ_JAGRPV010000001.1_4307",
+  "len": 199,
+  "plddt": 86.59,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.69878,
+  "own_irg": "BIRG|GCF_030014955.1|NZ_JAGRPV010000001.1_4308",
+  "tm_vs_own_irg": 0.66228
+ },
+ {
+  "partner": "PARTNER|GCF_030271215.1|NZ_JASNGB010000066.1_11",
+  "len": 226,
+  "plddt": 81.67,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.61373,
+  "own_irg": "BIRG|GCF_030271215.1|NZ_JASNGB010000066.1_12",
+  "tm_vs_own_irg": 0.58586
+ },
+ {
+  "partner": "PARTNER|GCF_031995545.1|NZ_DAMAGA010000001.1_72",
+  "len": 215,
+  "plddt": 81.94,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.65579,
+  "own_irg": "BIRG|GCF_031995545.1|NZ_DAMAGA010000001.1_71",
+  "tm_vs_own_irg": 0.63413
+ },
+ {
+  "partner": "PARTNER|GCF_032341995.1|NZ_CP135438.1_1411",
+  "len": 216,
+  "plddt": 82.47,
+  "best_ref": "IRGC_human",
+  "best_tm": 0.66032,
+  "own_irg": "BIRG|GCF_032341995.1|NZ_CP135438.1_1412",
+  "tm_vs_own_irg": 0.63424
+ },
+ {
+  "partner": "PARTNER|GCF_037963805.1|NZ_JAZDQE010000019.1_96",
+  "len": 202,
+  "plddt": 86.87,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.69554,
+  "own_irg": "BIRG|GCF_037963805.1|NZ_JAZDQE010000019.1_97",
+  "tm_vs_own_irg": 0.67021
+ },
+ {
+  "partner": "PARTNER|GCF_042655965.1|NZ_JBHSOG010000049.1_4",
+  "len": 216,
+  "plddt": 85.38,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.63965,
+  "own_irg": "BIRG|GCF_042655965.1|NZ_JBHSOG010000049.1_3",
+  "tm_vs_own_irg": 0.60388
+ },
+ {
+  "partner": "PARTNER|GCF_042656405.1|NZ_JBHSOW010000032.1_12",
+  "len": 206,
+  "plddt": 86.71,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.67896,
+  "own_irg": "BIRG|GCF_042656405.1|NZ_JBHSOW010000032.1_11",
+  "tm_vs_own_irg": 0.64784
+ },
+ {
+  "partner": "PARTNER|GCF_048572925.1|NZ_CP183879.1_4548",
+  "len": 225,
+  "plddt": 82.65,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.70927,
+  "own_irg": "BIRG|GCF_048572925.1|NZ_CP183879.1_4549",
+  "tm_vs_own_irg": 0.63812
+ },
+ {
+  "partner": "PARTNER|GCF_049310925.1|NZ_JBMERP010000013.1_45",
+  "len": 218,
+  "plddt": 83.31,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.66739,
+  "own_irg": "BIRG|GCF_049310925.1|NZ_JBMERP010000013.1_46",
+  "tm_vs_own_irg": 0.64419
+ },
+ {
+  "partner": "PARTNER|GCF_900108945.1|NZ_FNYE01000023.1_72",
+  "len": 209,
+  "plddt": 80.92,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.65533,
+  "own_irg": "BIRG|GCF_900108945.1|NZ_FNYE01000023.1_71",
+  "tm_vs_own_irg": 0.61771
+ },
+ {
+  "partner": "PARTNER|GCF_900112495.1|NZ_FOMA01000002.1_386",
+  "len": 222,
+  "plddt": 82.41,
+  "best_ref": "DynA_bsub",
+  "best_tm": 0.7087,
+  "own_irg": "BIRG|GCF_900112495.1|NZ_FOMA01000002.1_385",
+  "tm_vs_own_irg": 0.6397
+ },
+ {
+  "partner": "PARTNER|GCF_937926365.1|NZ_CALAOH010000255.1_131",
+  "len": 224,
+  "plddt": 84.42,
+  "best_ref": "Irgm1_mouse",
+  "best_tm": 0.67531,
+  "own_irg": "BIRG|GCF_937926365.1|NZ_CALAOH010000255.1_134",
+  "tm_vs_own_irg": 0.62281
+ }
+]

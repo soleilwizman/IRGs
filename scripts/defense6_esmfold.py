@@ -11,7 +11,7 @@ for l in open(inp):
     if l.startswith('>'): k = l[1:].strip(); seqs[k] = ''
     else: seqs[k] += l.strip()
 torch.backends.cuda.matmul.allow_tf32 = True
-m = EsmForProteinFolding.from_pretrained('facebook/esmfold_v1', low_cpu_mem_usage=True).cuda().eval()
+m = EsmForProteinFolding.from_pretrained('facebook/esmfold_v1').cuda().eval()
 m.esm = m.esm.half()
 log = open(out / 'plddt.tsv', 'a')
 for i, (k, s) in enumerate(seqs.items()):

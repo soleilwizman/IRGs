@@ -1,0 +1,65 @@
+{
+ "n_birg": 255,
+ "included": 255,
+ "left_out_low_plddt": 0,
+ "plddt_median_birg": 89.94,
+ "frac_best_animal_irg": 1.0,
+ "median_best_animal_irg_tm": 0.853,
+ "verdict": "STRUCTURALLY IRG",
+ "best_ref_counts_included": {
+  "IRGC_human": 243,
+  "Irgb6_mouse": 10,
+  "Irga6_mouse": 2
+ },
+ "best_family_counts_included": {
+  "animal IRG": 255
+ },
+ "median_tm_by_ref_included": {
+  "Der_ecoli": 0.396,
+  "DynA_bsub": 0.414,
+  "EFTu_ecoli": 0.389,
+  "Era_ecoli": 0.399,
+  "GBP1_human": 0.383,
+  "GIMAP5_human": 0.398,
+  "IRGC_human": 0.853,
+  "IRGM_human": 0.359,
+  "Irga6_mouse": 0.802,
+  "Irgb6_mouse": 0.817,
+  "Irgm1_mouse": 0.458,
+  "MxA_human": 0.39,
+  "atlastin1_human": 0.403,
+  "dynamin1_human": 0.375,
+  "septin2_human": 0.403
+ },
+ "median_margin_animal_irg_minus_best_other": 0.438,
+ "partners": {
+  "n": 35,
+  "best_family": {
+   "animal IRG": 12,
+   "bacterial dynamin": 23
+  },
+  "median_plddt": 83.97,
+  "median_tm_vs_own_irg": 0.63542,
+  "with_own_irg": 35
+ },
+ "eleos": {
+  "n": 17,
+  "best_family": {
+   "bacterial dynamin": 11,
+   "dynamin/Mx": 5,
+   "GBP": 1
+  }
+ },
+ "by_defense": {
+  "defense": {
+   "n": 34,
+   "frac_best_animal_irg": 1.0,
+   "median_best_animal_irg_tm": 0.849
+  },
+  "no_defense": {
+   "n": 188,
+   "frac_best_animal_irg": 1.0,
+   "median_best_animal_irg_tm": 0.855
+  }
+ }
+}

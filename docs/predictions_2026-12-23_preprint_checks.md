@@ -168,3 +168,48 @@ or a web service.
 **4. Software and where things run.**
 - IQ-TREE 3.1.4 replaces IQ-TREE 2: same model set, ultrafast bootstrap, SH-aLRT and AU test. The `+R` search allows up to 10 rate categories.
 - ModelFinder runs first. The main tree and the constrained tree then run in parallel on Chimera CPUs, with the same model and seed.
+
+## S. Structures: Structurally IRG
+
+**Runs.**
+- ESMFold (facebook/esmfold_v1, transformers 4.49, torch 2.5.1) folded all 322 proteins in one job: about 22 GPU-minutes, H100, job 4339013. These are the 255 bacterial IRGs, 35 partners, 17 Eleos proteins and 15 references.
+- A first submission died after 18 s. Installing transformers had pulled in a PyTorch too new for the GPU driver; it was rebuilt pinned to torch 2.5.1.
+- TM-align (version 20240303) was run locally.
+- A parser bug was fixed before this readout: this TM-align version prints "Structure_1" where the parser expected "Chain_1", so the first pass returned no scores.
+
+**Rule result.**
+- All 255 bacterial IRGs pass the confidence filter: pLDDT minimum 70, median 90. None was left out.
+- **255 of 255 (100%) match an animal IRG best:** human IRGC 243, mouse Irgb6 10, mouse Irga6 2.
+- The median best animal-IRG TM-score is **0.853**.
+- **Verdict: Structurally IRG.**
+
+| Reference | Median TM-score (bacterial IRGs) |
+|---|---|
+| Human IRGC | 0.853 |
+| Mouse Irgb6 | 0.817 |
+| Mouse Irga6 | 0.802 |
+| Mouse Irgm1 | 0.458 |
+| Human IRGM (181 aa, truncated) | 0.359 |
+| *B. subtilis* DynA | 0.414 |
+| Septin-2, atlastin-1, Era, GIMAP5, Der, MxA, EF-Tu, GBP1, dynamin-1 | 0.375–0.403 |
+
+- *The match is clean:*
+  - every bacterial IRG scores at least 0.52 against IRGC, and 90% score at least 0.80;
+  - the best non-IRG score for any bacterial IRG is 0.51, with a median of 0.42;
+  - the median lead of the animal-IRG match over the best other family is 0.44.
+- *What that means:* a TM-score near 0.4 is what two P-loop GTPases share through the G domain alone. A score near 0.85 means the same fold along the whole length, helical domains included.
+- *Mouse Irgm1 scores low:* its predicted structure matches mouse Irga6 at only 0.46. Irgm1 belongs to the GMS subfamily, while all bacterial IRGs carry the GKS P-loop (A16); its prediction may also be off.
+
+**Reported with it.**
+- *Partners:*
+  - best match is an animal IRG for 12 of 35 and *B. subtilis* DynA for 23;
+  - median pLDDT 84;
+  - median TM-score against their own IRG 0.64, normalised by the partner's length. Most of the partner fits onto the IRG.
+- *Eleos proteins (a negative control):* best match bacterial dynamin for 11 of 17, dynamin/Mx for 5 and GBP for 1; animal IRG for none.
+- *Defense-linked IRGs against the rest:* no difference. Both groups are 100% IRG-best, with medians of 0.849 and 0.855.
+
+**Caveats.**
+- Every structure here is a prediction, the references included.
+- ESMFold works from a protein language model. Its predictions for proteins of the same Pfam family may agree partly because the model recognises the family, so this is not independent of sequence similarity.
+- TM-scores are normalised by the bacterial protein's length. Longer references (IRGC, 463 aa) can score a little higher for that reason alone.
+- Even so, the result is strong and specific. Bacterial IRGs are predicted with high confidence to have the full IRG architecture, not just a GTPase domain, and to be closer to animal IRGs than to GIMAPs, GBPs, dynamins or septins.

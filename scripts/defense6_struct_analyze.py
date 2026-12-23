@@ -14,7 +14,7 @@ FAMILY = {**{k: 'animal IRG' for k in ANIMAL_IRG}, 'GIMAP5_human': 'GIMAP', 'GBP
 
 def tm(a, b):
     o = subprocess.run(['TMalign', str(a), str(b)], capture_output=True, text=True).stdout
-    x = re.findall(r'TM-score= ([\d.]+) \(if normalized by length of Chain_1', o)
+    x = re.findall(r'TM-score= ([\d.]+) \((?:if )?normalized by length of (?:Chain|Structure)_1', o)
     return float(x[0]) if x else float('nan')
 
 

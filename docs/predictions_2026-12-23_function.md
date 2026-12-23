@@ -183,3 +183,28 @@ partners.
 **Plain reading.** IRGs sit next to defense genes in general. They do not sit next to CRISPR-Cas at all, and
 they sit next to restriction systems no more than next to other systems. The specific partners the
 conjecture's follow-up proposes are not singled out.
+
+## R1 power figure (written 2026-12-23 after gene calls, before any defense call was made)
+
+- *Genomes:* 9,338 of 9,341 downloaded and called. Three accessions had no FASTA at NCBI.
+- *IIGP hits:* 20 proteins score ≥ 60. Three are 898-aa *Capnocytophaga granulosa* fusions, excluded by length.
+- *IRGs:* 17 genes in 17 genomes, from **11 species in 6 genera**:
+  - *Aeromonas*, 4 species;
+  - *Acinetobacter*, 3 species (*A. baumannii*, *A. oleivorans* and *A. pittii*);
+  - one species each of *Sutcliffiella_A*, *Comamonas*, *Capnocytophaga* and *Phascolarctobacterium_A*.
+- *Loci:* 11, one genome per species.
+- *Median neighbours:* 20 within ±10 genes.
+- **Expected loci with a defense gene if they behave like Stage 1 IRGs: 2.04 (< 10) → R1 is underpowered.**
+- *R2b pool:* 11 IRG and 263 non-IRG species in the 6 genera. That is fewer than 15 IRG genomes in total, so
+  R2b is necessarily **underpowered** by its own rule.
+
+**Why so few (a design error, disclosed).**
+- The feasibility check counted genomes but did not estimate how many would carry an IRG.
+- Excluding every species with a Stage 1 or held-out IRG genome removes most IRG-carrying species, because
+  IRG carriage runs largely within species.
+- In the Stage 1/held-out genera, 245 of 5,100 species representatives (4.8%) carry an IRG. In the new
+  species it is 11 of 2,200 (0.5%).
+- Within *A. baumannii*, 5 of its genomes in the set carry an IRG. So the gene can be strain-variable.
+
+The pre-registered steps continue (defense calls, families, test) and are reported with the underpowered
+label.

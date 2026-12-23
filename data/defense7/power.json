@@ -1,0 +1,42 @@
+{
+ "genomes_called": 9338,
+ "irg_genomes": 17,
+ "species": 2200,
+ "irg_species": 11,
+ "irg_loci": 11,
+ "genera_with_loci": 6,
+ "loci_per_genus": [
+  [
+   "g__Aeromonas",
+   4
+  ],
+  [
+   "g__Acinetobacter",
+   3
+  ],
+  [
+   "g__Sutcliffiella_A",
+   1
+  ],
+  [
+   "g__Comamonas",
+   1
+  ],
+  [
+   "g__Capnocytophaga",
+   1
+  ],
+  [
+   "g__Phascolarctobacterium_A",
+   1
+  ]
+ ],
+ "reps_dropped": 11,
+ "chosen_without_rep": 0,
+ "median_neighbours": 20,
+ "expected_loci_with_defense_if_like_stage1": 2.04,
+ "underpowered": true,
+ "r2b_genera": 6,
+ "r2b_irg_species": 11,
+ "r2b_non_irg_species": 263
+}

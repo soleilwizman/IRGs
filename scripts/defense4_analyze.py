@@ -151,6 +151,17 @@ def main():
         if nsp[g] <= max(1, 1.5 * max(nsp[x] for x in lbg[gn])): comp.append(g)
     cv = [lo[g] for g in comp if g in lo]
     out['rare_gtpases'] = dict(n=len(cv), median=round(float(np.median(cv)), 2), share_ge4=round(float(np.mean([y >= CUT for y in cv])), 3))
+    dyn = set(l.split()[0] for l in open(D3 / 'hmm_gtp.domtbl') if not l.startswith('#') and l.split()[3] == 'Dynamin_N')
+    dv2 = [lo[g] for g in comp if g in lo and g in dyn]
+    out['rare_gtpases']['dynamin_like'] = dict(n=len(dv2), median=round(float(np.median(dv2)), 2) if dv2 else None,
+                                               share_ge4=round(float(np.mean([y >= CUT for y in dv2])), 3) if dv2 else None)
+    ev = []
+    for f in glob.glob(str(D / 'df' / '*' / '*defense_finder_genes.tsv')):
+        asm = Path(f).parent.name
+        ev += [lo[f"{asm}|{r['hit_id']}"] for r in csv.DictReader(open(f), delimiter='\t') if r['type'] == 'Eleos' and f"{asm}|{r['hit_id']}" in lo]
+    out['eleos_genes'] = dict(n=len(ev), median=round(float(np.median(ev)), 2) if ev else None,
+                              share_ge4=round(float(np.mean([y >= CUT for y in ev])), 3) if ev else None)
+    say('Eleos genes in these genomes:', out['eleos_genes'])
     say('rare GTPase comparators:', out['rare_gtpases'])
     json.dump(out, open(R / 'readout.json', 'w'), indent=1, default=str)
     with open(R / 'irg_scores.tsv', 'w') as fh:

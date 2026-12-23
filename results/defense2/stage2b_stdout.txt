@@ -1,0 +1,22 @@
+{'species': 's__Acidaminococcus fermentans', 'reference': 'GCF_000025305.1', 'genomes': 42, 'missing': 0, 'irg_prev': 1.0, 'matched_prev_median': 0.952, 'hk_prev': 1.0, 'irg_cons': 0.772, 'matched_cons_median': 0.825, 'hk_cons': 0.625, 'n_matched': 1}
+{'species': 's__Acidaminococcus hominis', 'reference': 'GCF_021044795.1', 'genomes': 9, 'missing': 1, 'irg_prev': 1.0, 'matched_prev_median': 1.0, 'hk_prev': 1.0, 'irg_cons': 0.895, 'matched_cons_median': 0.824, 'hk_cons': 0.788, 'n_matched': 20}
+{'species': 's__Acidaminococcus intestini', 'reference': 'GCF_000425045.1', 'genomes': 50, 'missing': 0, 'irg_prev': 0.98, 'matched_prev_median': 0.96, 'hk_prev': 0.94, 'irg_cons': 0.787, 'matched_cons_median': 0.807, 'hk_cons': 0.817, 'n_matched': 20}
+{'species': 's__Acidaminococcus massiliensis', 'reference': 'GCF_900095825.1', 'genomes': 9, 'missing': 1, 'irg_prev': 1.0, 'matched_prev_median': 1.0, 'hk_prev': 1.0, 'irg_cons': 0.834, 'matched_cons_median': 0.73, 'hk_cons': 0.655, 'n_matched': 40}
+{'species': 's__Acidaminococcus sp000437815', 'reference': 'GCF_009696675.1', 'genomes': 19, 'missing': 0, 'irg_prev': 0.947, 'matched_prev_median': 0.947, 'hk_prev': 1.0, 'irg_cons': 0.885, 'matched_cons_median': 0.794, 'hk_cons': 0.574, 'n_matched': 20}
+{'species': 's__Acidaminococcus sp900538365', 'reference': 'GCF_900538365.1', 'genomes': 9, 'missing': 0, 'irg_prev': 1.0, 'matched_prev_median': 0.889, 'hk_prev': 0.889, 'irg_cons': 0.593, 'matched_cons_median': 0.817, 'hk_cons': 0.719, 'n_matched': 20}
+{'species': 's__Acidaminococcus timonensis', 'reference': 'GCF_900106585.1', 'genomes': 21, 'missing': 0, 'irg_prev': 1.0, 'matched_prev_median': 1.0, 'hk_prev': 0.952, 'irg_cons': 0.787, 'matched_cons_median': 0.679, 'hk_cons': 0.53, 'n_matched': 20}
+{'species': 's__Aeromonas popoffii', 'reference': 'GCF_000820025.1', 'genomes': 12, 'missing': 0, 'irg_prev': 0.083, 'matched_prev_median': 0.083, 'hk_prev': 1.0, 'irg_cons': None, 'matched_cons_median': 0.581, 'hk_cons': 0.775, 'n_matched': 20}
+{'species': 's__Cyanobium sp014191755', 'reference': 'GCA_014191755.1', 'genomes': 13, 'missing': 0, 'irg_prev': 0.846, 'matched_prev_median': 0.423, 'hk_prev': 0.923, 'irg_cons': 0.407, 'matched_cons_median': 0.542, 'hk_cons': 0.801, 'n_matched': 20}
+{'species': 's__Cyanobium sp041181185', 'reference': 'GCA_041181185.1', 'genomes': 16, 'missing': 0, 'irg_prev': 0.812, 'matched_prev_median': 0.938, 'hk_prev': 0.938, 'irg_cons': 0.431, 'matched_cons_median': 0.594, 'hk_cons': 0.79, 'n_matched': 20}
+{'species': 's__Flavobacterium viscosum', 'reference': 'GCF_003858535.1', 'genomes': 49, 'missing': 0, 'irg_prev': 0.0, 'matched_prev_median': 0.0, 'hk_prev': 0.918, 'irg_cons': None, 'matched_cons_median': 0.526, 'hk_cons': 0.628, 'n_matched': 9}
+{'species': 's__Paraburkholderia hospita', 'reference': 'GCF_002902965.1', 'genomes': 18, 'missing': 0, 'irg_prev': 0.0, 'matched_prev_median': 0.25, 'hk_prev': 1.0, 'irg_cons': None, 'matched_cons_median': 0.691, 'hk_cons': 0.858, 'n_matched': 20}
+{'species': 's__Phascolarctobacterium_A succinatutens_B', 'reference': 'GCF_958453765.1', 'genomes': 50, 'missing': 0, 'irg_prev': 0.08, 'matched_prev_median': 0.26, 'hk_prev': 0.92, 'irg_cons': 0.366, 'matched_cons_median': 0.372, 'hk_cons': 0.621, 'n_matched': 9}
+{
+ "species": 13,
+ "irg_patchier_than_matched": 3,
+ "irg_less_conserved_than_matched": 6,
+ "comparable_conservation": 10,
+ "median_irg_prev": 0.9473684210526315,
+ "median_matched_prev": 0.9375,
+ "median_hk_prev": 0.9523809523809523
+}

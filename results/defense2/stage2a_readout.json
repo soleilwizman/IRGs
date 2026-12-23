@@ -1,0 +1,29 @@
+{
+ "planned_2A": {
+  "n_genera": 19,
+  "irg_median": 0.225,
+  "null_median": 0.144,
+  "median_diff": 0.013,
+  "p_one_sided": 0.7909793853759766,
+  "verdict": "opposite"
+ },
+ "asp_type": {
+  "n_genera": 10,
+  "irg_median": 0.239,
+  "null_median": 0.17,
+  "median_diff": 0.069,
+  "p_one_sided": 0.9677734375,
+  "verdict": "opposite"
+ },
+ "glu_type": {
+  "n_genera": 9,
+  "verdict": "too few genera"
+ },
+ "hk_reference": {
+  "n_genera": 70,
+  "hk_median": 0.428
+ },
+ "genera_total": 70,
+ "genera_dropped_no_irg_score": 51,
+ "genera_dropped_few_matched": 45
+}

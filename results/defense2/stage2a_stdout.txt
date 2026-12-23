@@ -1,0 +1,99 @@
+g__Acidaminococcus: IRG fams 1 scored 1 | matched fams 292 scored 292 | HK 1
+g__Acidocella: IRG fams 1 scored 0 | matched fams 8 scored 0 | HK 1
+g__Acidovorax: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Acinetobacter: IRG fams 1 scored 0 | matched fams 11 scored 0 | HK 1
+g__Aequorivita: IRG fams 1 scored 0 | matched fams 18 scored 0 | HK 1
+g__Aeromonas: IRG fams 1 scored 0 | matched fams 19 scored 0 | HK 1
+g__Algorimicrobium: IRG fams 1 scored 0 | matched fams 4 scored 0 | HK 1
+g__Algoriphagus: IRG fams 1 scored 1 | matched fams 72 scored 50 | HK 1
+g__Alkalihalobacterium: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Alkanindiges: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Amaricoccus: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Aquirhabdus: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Arctic95D-9: IRG fams 1 scored 1 | matched fams 98 scored 74 | HK 1
+g__Azohydromonas: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Azospirillum: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Bin18: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Brumimicrobium: IRG fams 1 scored 1 | matched fams 97 scored 94 | HK 1
+g__CAIJNA01: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__CAIURC01: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__CAXXIC01: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Caldimonas: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Capnocytophaga: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Chryseobacterium: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Cohnella: IRG fams 1 scored 1 | matched fams 107 scored 107 | HK 1
+g__Comamonas: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Cyanobium: IRG fams 1 scored 1 | matched fams 205 scored 205 | HK 2
+g__DASUME01: IRG fams 1 scored 1 | matched fams 97 scored 93 | HK 1
+g__Deinococcus: IRG fams 1 scored 0 | matched fams 25 scored 1 | HK 1
+g__Domibacillus: IRG fams 1 scored 1 | matched fams 58 scored 41 | HK 1
+g__Elstera: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Epilithonimonas: IRG fams 1 scored 1 | matched fams 54 scored 30 | HK 1
+g__Flavobacterium: IRG fams 1 scored 1 | matched fams 117 scored 115 | HK 1
+g__Gelidibacter: IRG fams 1 scored 1 | matched fams 173 scored 173 | HK 2
+g__Gillisia: IRG fams 1 scored 0 | matched fams 19 scored 0 | HK 1
+g__JAABPW01: IRG fams 1 scored 0 | matched fams 19 scored 0 | HK 1
+g__JABFXX01: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__JACPPG01: IRG fams 1 scored 0 | matched fams 20 scored 4 | HK 1
+g__JAHBVH01: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__JAHHUH01: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__JAJPHU01: IRG fams 1 scored 1 | matched fams 96 scored 84 | HK 1
+g__Lacinutrix: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Magnetospirillum: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Mesobacillus_B: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Metabacillus: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Methylobacter_A: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Neobacillus: IRG fams 1 scored 0 | matched fams 20 scored 5 | HK 1
+g__Nitrospira_E: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Nodosilinea: IRG fams 1 scored 0 | matched fams 20 scored 2 | HK 1
+g__Oceanobacter: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Paenibacillus_D: IRG fams 1 scored 1 | matched fams 77 scored 65 | HK 1
+g__Paenibacillus_S: IRG fams 1 scored 1 | matched fams 79 scored 67 | HK 1
+g__Paenibacillus_Z: IRG fams 1 scored 1 | matched fams 60 scored 31 | HK 1
+g__Paraburkholderia: IRG fams 1 scored 0 | matched fams 40 scored 10 | HK 1
+g__Patiriisocius: IRG fams 1 scored 0 | matched fams 15 scored 0 | HK 1
+g__Peribacillus: IRG fams 1 scored 1 | matched fams 50 scored 42 | HK 1
+g__Phascolarctobacterium_A: IRG fams 1 scored 1 | matched fams 9 scored 7 | HK 2
+g__Polaribacter: IRG fams 1 scored 0 | matched fams 24 scored 8 | HK 1
+g__Prosthecobacter: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__RFOM01: IRG fams 1 scored 1 | matched fams 187 scored 187 | HK 1
+g__RUG12372: IRG fams 1 scored 1 | matched fams 58 scored 57 | HK 2
+g__Robiginitomaculum_B: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Salegentibacter: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Schlesneria: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Snowella: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Sutcliffiella_A: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Syntrophopropionicum: IRG fams 1 scored 0 | matched fams 39 scored 3 | HK 1
+g__Telluria: IRG fams 1 scored 0 | matched fams 40 scored 3 | HK 1
+g__Thauera: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__UBA2334: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+g__Virgibacillus_F: IRG fams 1 scored 0 | matched fams 20 scored 0 | HK 1
+{
+ "planned_2A": {
+  "n_genera": 19,
+  "irg_median": 0.225,
+  "null_median": 0.144,
+  "median_diff": 0.013,
+  "p_one_sided": 0.7909793853759766,
+  "verdict": "opposite"
+ },
+ "asp_type": {
+  "n_genera": 10,
+  "irg_median": 0.239,
+  "null_median": 0.17,
+  "median_diff": 0.069,
+  "p_one_sided": 0.9677734375,
+  "verdict": "opposite"
+ },
+ "glu_type": {
+  "n_genera": 9,
+  "verdict": "too few genera"
+ },
+ "hk_reference": {
+  "n_genera": 70,
+  "hk_median": 0.428
+ },
+ "genera_total": 70,
+ "genera_dropped_no_irg_score": 51,
+ "genera_dropped_few_matched": 45
+}

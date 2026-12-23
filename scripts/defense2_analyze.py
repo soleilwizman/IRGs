@@ -93,6 +93,10 @@ def main():
                          irg_species=n0, irg_len=len0, avail=av0, n_cands=len(cands), matched=m,
                          irg_def=has_def(gid), irg_def_sec=has_def(gid, sec), irg_is_defense=gid in prim,
                          m_def=[has_def(x) for x in m], m_def_sec=[has_def(x, sec) for x in m]))
+    with open(R / 'matched.tsv', 'w') as fh:
+        fh.write('irg_name\tirg_gene\tgenus\tmatched_gene\n')
+        for r in rows:
+            for x in r['matched']: fh.write(f"{r['irg_name']}\t{r['gene']}\t{r['genus']}\t{x}\n")
     prim_rows = [r for r in rows if r['n_reps_genus'] >= 5 and len(r['matched']) >= 3]
     for r in rows:
         if r['n_reps_genus'] < 5: drop['genus < 5 species reps'] += 1

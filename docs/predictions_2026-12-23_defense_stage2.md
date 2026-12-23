@@ -81,3 +81,37 @@ genomes held a full-length IRG.
   every computational test set out.
 - *Opposite or no clear difference:* the defense claim rests on Stage 1 alone, which is reported
   as such.
+
+## Results (added 2026-12-23, after computing)
+
+**2A (planned): "opposite" by the rule, which in practice means no difference.**
+- *Coverage:* 19 of 70 genera could be scored. In 51 genera no IRG family had at least 3 copies with
+  10 or more neighbours; 45 genera had fewer than 3 scored matched families.
+- *Result:* IRG families have a median neighbourhood conservation of 0.225; matched rare-gene
+  families 0.144; housekeeping families 0.43 (reference, 70 genera). The paired median difference
+  (IRG − null) is +0.013, with p = 0.79 for "IRG lower".
+- *Asp-type:* +0.069 (10 genera), p = 0.97.
+- *Glu-type:* too few genera (9).
+- *Caveat:* the scored IRG families are the more widespread ones, which may also be the less
+  mobile ones. Matched families were chosen on the same prevalence.
+
+**2B (descriptive), strains within 13 species** (up to 50 NCBI genomes each, 319 downloaded).
+
+| Species | Strains | Share with IRG | Matched genes (median) | Housekeeping |
+|---|---|---|---|---|
+| 7 *Acidaminococcus* species | 9–50 each | 0.95–1.00 | 0.89–1.00 | 0.89–1.00 |
+| *Cyanobium* sp014191755 | 13 | 0.85 | 0.42 | 0.92 |
+| *Cyanobium* sp041181185 | 16 | 0.81 | 0.94 | 0.94 |
+| *Aeromonas popoffii* | 12 | 0.08 | 0.08 | 1.00 |
+| *Phascolarctobacterium_A succinatutens_B* | 50 | 0.08 | 0.26 | 0.92 |
+| *Paraburkholderia hospita* | 18 | 0.00 | 0.25 | 1.00 |
+| *Flavobacterium viscosum* | 49 | 0.00 | 0.00 | 0.92 |
+
+- *Patchier than matched genes:* in 3 of 13 species.
+- *Less conserved neighbourhood than matched genes:* in 6 of the 10 species where both could be scored.
+- *Pattern:* in four species from four genera the IRG is strain-specific, as in *V. parahaemolyticus*
+  (1 of 170 complete genomes). In *Acidaminococcus* it is nearly universal within each species.
+
+**Stage 2 verdict.** IRGs show no more neighbourhood turnover than equally rare genes, so the defense
+claim rests on Stage 1 alone. Stage 1 showed that IRGs sit near known defense genes about 3× more
+often than equally rare genes, but they do not move around more than such genes do.

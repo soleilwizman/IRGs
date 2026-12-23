@@ -4,7 +4,7 @@ import argparse, csv, glob, gzip, json, os, random
 from collections import Counter, defaultdict
 from pathlib import Path
 import numpy as np
-SEED = 20261223; NEIGH = 2; R = Path('results/defense5'); R.mkdir(parents=True, exist_ok=True)
+SEED = 20261223; NEIGH = 10; R = Path('results/defense5'); R.mkdir(parents=True, exist_ok=True)
 
 
 def main():

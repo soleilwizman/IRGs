@@ -30,3 +30,4 @@ data/defense2/stage2b_dl/
 data/defense3/*.domtbl
 data/defense3/global_cluster.tsv.gz
 data/defense3/pfam_sel/*.hmm
+data/defense5/chimera/

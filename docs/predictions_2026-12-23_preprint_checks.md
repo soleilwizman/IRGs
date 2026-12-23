@@ -102,3 +102,38 @@ the bacterial protein's length.
 
 Predicting the IRG–partner complex (AlphaFold-Multimer or AlphaFold 3) needs GPU time beyond the cap,
 or a web service.
+
+---
+
+# Results (2026-12-23)
+
+## H. Held-out replication: does not replicate (the test had little power)
+
+**Runs.**
+- 28 genomes; pyrodigal found all 29 held-out IRGs (100,561 genes).
+- DefenseFinder and PADLOC finished on all 28 genomes: 876 primary defense genes, in 25 of the 28 genomes.
+- Gene families were built for all 24 genera, 14 of them new to this project.
+
+**Primary test** (28 loci in 23 genera; 1 locus dropped for having fewer than 3 matched genes):
+
+| | IRG loci | Matched genes | R | p | Verdict |
+|---|---|---|---|---|---|
+| All loci | 0 of 28 with a defense gene | 1.6% | 0 | 1.0 | **Does not replicate** |
+| Genera with ≥ 5 representatives | 0 of 18 | 1.3% | 0 | 1.0 | Does not replicate |
+
+- No held-out IRG has a known defense gene anywhere on its contig, not only within 10 genes.
+
+**How much power the test had** (descriptive, not pre-registered; `results/defense5/power.txt`).
+- The held-out contigs are short:
+  - median 4 neighbours available per IRG, against 20 in Stage 1;
+  - 133 neighbours in total across the 29 loci.
+- *Expected count if the link holds:* Stage 1 IRGs have a 1.0% chance per neighbouring gene of that gene being defense. At that rate the held-out loci would show about 1.3 hits. Seeing none would happen 26% of the time.
+- *Expected count if there is no link:* at their matched genes' rate the loci would show 0.4 hits, and seeing none would happen 66% of the time.
+- So the held-out data favour "no link" by a likelihood ratio of about 2.6. That is a mild blow, not a refutation. The held-out set cannot confirm the Stage 1 result.
+
+**A bug found and fixed before this readout.**
+- The first run of `defense5_analyze.py` used a ±2-gene window instead of Stage 1's ±10.
+- I had misread "available neighbours within ±2" as the window. It is the matching tolerance.
+- Rerun with ±10, as pre-registered. Neither the IRG count (0) nor the verdict changed.
+
+**One detail settled while coding.** "Not in an IRG family" excludes families holding a held-out IRG or a Stage 1 IRG of the same genus.

@@ -1,0 +1,38 @@
+{
+ "tool_runs": {
+  "genomes": 28,
+  "df_done": 28,
+  "padloc_done": 28,
+  "genera_clustered": 24,
+  "irg_loci": 29
+ },
+ "dropped": {
+  "fewer than 3 matched genes": 1
+ },
+ "all_loci_with_defense": 0,
+ "n_rows": 29,
+ "primary": {
+  "n_loci": 28,
+  "n_genera": 23,
+  "irg_rate": 0.0,
+  "null_rate": 0.0163,
+  "R": 0.0,
+  "p": 1.0,
+  "verdict": "DOES NOT REPLICATE",
+  "n_matched": 508,
+  "loci_with_defense": 0
+ },
+ "genera_ge5": {
+  "n_loci": 18,
+  "n_genera": 14,
+  "irg_rate": 0.0,
+  "null_rate": 0.0125,
+  "R": 0.0,
+  "p": 1.0,
+  "verdict": "DOES NOT REPLICATE",
+  "n_matched": 308,
+  "loci_with_defense": 0
+ },
+ "median_neighbours_available": 4.0,
+ "defense_types_near_irgs": {}
+}

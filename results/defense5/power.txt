@@ -1,0 +1,5 @@
+Stage 1 IRGs: per-neighbour chance of a defense gene q = 0.0102 (fit on 226 loci, logistic-free model 1-(1-q)^avail)
+held-out: 29 loci, 133 neighbours in total (Stage 1 median 20 per locus, held-out median 4)
+expected held-out loci with a defense gene if they behave like Stage 1 IRGs: 1.32; P(none) = 0.257
+expected if they behave like their matched genes: 0.40; P(none) = 0.663
+likelihood ratio for "like matched genes" over "like Stage 1 IRGs": 2.6

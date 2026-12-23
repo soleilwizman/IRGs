@@ -1,0 +1,54 @@
+{
+ "euk_irg": {
+  "entries": 3324,
+  "clusters50": 613,
+  "kept": 80
+ },
+ "aig1": {
+  "entries": 50,
+  "clusters50": 20,
+  "kept": 20
+ },
+ "gbp": {
+  "entries": 37,
+  "clusters50": 5,
+  "kept": 5
+ },
+ "dynamin": {
+  "entries": 141,
+  "clusters50": 45,
+  "kept": 20
+ },
+ "septin": {
+  "entries": 98,
+  "clusters50": 25,
+  "kept": 20
+ },
+ "eftu": {
+  "entries": 4168,
+  "clusters50": 158,
+  "kept": 20
+ },
+ "mmrhsr1": {
+  "entries": 3103,
+  "clusters50": 322,
+  "kept": 20
+ },
+ "n_by_label": {
+  "BIRG": 255,
+  "PARTNER": 34,
+  "ELEOS": 12,
+  "BDLP": 30,
+  "EUK_IRG": 80,
+  "AIG1": 20,
+  "GBP": 5,
+  "DYNAMIN": 20,
+  "SEPTIN": 20,
+  "EFTU": 20,
+  "MMR_HSR1": 20
+ },
+ "no_gtpase_domain": {
+  "PARTNER": 1,
+  "ELEOS": 5
+ }
+}

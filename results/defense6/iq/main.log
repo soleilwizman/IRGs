@@ -1,0 +1,764 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    GPU7220 (AVX512, FMA3, 1007 GB RAM)
+Command: /scratch/goodarzilab/soleilwizman-arc/tools/iqtree-3.1.4-Linux-intel/bin/iqtree3 -s /home/soleilwizman-arc/irg-evo2/data/defense6/gdom.trim.afa -m LG+R7 -B 1000 -alrt 1000 -T 8 -seed 20261223 -pre /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main -redo -quiet
+Seed:    20261223 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Dec 23 08:05:42 2026
+Kernel:  AVX+FMA - 8 threads (16 CPU cores detected)
+
+Reading alignment file /home/soleilwizman-arc/irg-evo2/data/defense6/gdom.trim.afa ... Fasta format detected
+Reading fasta file: done in 0.000597 secs using 97.82% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000547171 secs using 655.9% CPU
+Alignment has 516 sequences with 106 columns, 106 distinct patterns
+106 parsimony-informative, 0 singleton sites, 0 constant sites
+       Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 5.6982e-05 secs using 735.3% CPU
+   1  s0000    3.77%    failed      1.76%
+   2  s0001    3.77%    passed     86.82%
+   3  s0002    6.60%    passed      8.02%
+   4  s0003    0.00%    passed     62.45%
+   5  s0004    5.66%    passed     12.21%
+   6  s0005    0.00%    passed     24.39%
+   7  s0006    3.77%    passed     25.17%
+   8  s0007    0.00%    passed      7.96%
+   9  s0008    4.72%    passed     93.81%
+  10  s0009    0.00%    passed     80.45%
+  11  s0010    0.94%    passed     23.90%
+  12  s0011    3.77%    passed     71.00%
+  13  s0012    0.00%    passed     58.31%
+  14  s0013    0.00%    passed     71.56%
+  15  s0014    0.00%    passed     44.87%
+  16  s0015    0.00%    passed     75.17%
+  17  s0016    0.00%    passed     10.33%
+  18  s0017   52.83%    failed      2.38%
+  19  s0018    0.00%    passed     25.49%
+  20  s0019    0.00%    passed     40.76%
+  21  s0020   12.26%    passed     22.35%
+  22  s0021   17.92%    passed     39.20%
+  23  s0022   18.87%    passed     89.68%
+  24  s0023    0.94%    passed     67.71%
+  25  s0024    5.66%    passed     53.53%
+  26  s0025    3.77%    passed     70.43%
+  27  s0026    5.66%    passed     24.48%
+  28  s0027    3.77%    passed     26.86%
+  29  s0028    5.66%    passed     53.70%
+  30  s0029    6.60%    passed     91.01%
+  31  s0030    3.77%    failed      3.21%
+  32  s0031    5.66%    passed     28.94%
+  33  s0032    5.66%    passed     60.05%
+  34  s0033    3.77%    passed     52.58%
+  35  s0034    3.77%    passed     24.24%
+  36  s0035    3.77%    passed     78.44%
+  37  s0036    7.55%    failed      4.46%
+  38  s0037   41.51%    passed     40.06%
+  39  s0038    1.89%    passed     80.25%
+  40  s0039    7.55%    passed     23.31%
+  41  s0040   50.00%    passed     53.58%
+  42  s0041    3.77%    failed      2.22%
+  43  s0042    9.43%    passed     26.53%
+  44  s0043   10.38%    passed     59.32%
+  45  s0044    3.77%    failed      2.22%
+  46  s0045    3.77%    passed     12.88%
+  47  s0046    4.72%    passed     52.12%
+  48  s0047    3.77%    passed      6.75%
+  49  s0048    7.55%    passed     71.65%
+  50  s0049    1.89%    passed     27.08%
+  51  s0050    0.00%    passed     92.51%
+  52  s0051    0.00%    passed     74.97%
+  53  s0052    0.00%    passed     19.08%
+  54  s0053    0.00%    passed     61.12%
+  55  s0054    0.00%    passed     89.45%
+  56  s0055    0.00%    passed     90.20%
+  57  s0056    0.00%    passed     47.49%
+  58  s0057    0.00%    passed     95.88%
+  59  s0058    0.00%    passed     91.41%
+  60  s0059    0.00%    passed     81.97%
+  61  s0060    0.00%    passed     32.65%
+  62  s0061    0.00%    passed     60.79%
+  63  s0062    0.00%    passed     64.85%
+  64  s0063    0.00%    passed     84.67%
+  65  s0064    0.00%    passed     41.37%
+  66  s0065    0.00%    passed     76.36%
+  67  s0066    1.89%    passed     41.22%
+  68  s0067    0.00%    passed     82.48%
+  69  s0068    0.00%    passed     91.14%
+  70  s0069    0.00%    passed     43.95%
+  71  s0070    0.00%    passed     88.71%
+  72  s0071    0.00%    passed     95.49%
+  73  s0072    0.00%    passed     94.46%
+  74  s0073    0.00%    passed     29.88%
+  75  s0074    0.00%    passed     98.20%
+  76  s0075    0.00%    passed     46.99%
+  77  s0076    0.00%    passed     20.52%
+  78  s0077    0.00%    passed     11.18%
+  79  s0078    0.00%    passed     99.15%
+  80  s0079    0.00%    passed     43.56%
+  81  s0080    0.00%    passed     98.90%
+  82  s0081    0.00%    passed     99.12%
+  83  s0082    0.00%    passed     95.74%
+  84  s0083    0.00%    passed     77.98%
+  85  s0084    0.00%    passed     92.26%
+  86  s0085    0.00%    passed      9.70%
+  87  s0086    0.00%    passed     98.37%
+  88  s0087    0.00%    passed     87.62%
+  89  s0088    0.00%    passed     20.65%
+  90  s0089    0.00%    passed     70.40%
+  91  s0090    0.00%    passed     99.52%
+  92  s0091   25.47%    passed     27.37%
+  93  s0092    0.00%    passed     22.05%
+  94  s0093    0.00%    passed     54.15%
+  95  s0094    0.00%    passed     98.63%
+  96  s0095    0.00%    passed     98.42%
+  97  s0096    0.00%    passed     14.57%
+  98  s0097    0.00%    passed     84.90%
+  99  s0098    0.00%    passed     99.82%
+ 100  s0099    0.00%    passed     82.99%
+ 101  s0100    0.00%    passed     95.96%
+ 102  s0101    0.00%    passed     76.61%
+ 103  s0102    0.00%    passed     16.50%
+ 104  s0103    0.00%    passed     89.62%
+ 105  s0104    0.00%    passed     30.77%
+ 106  s0105    0.00%    passed     34.97%
+ 107  s0106    0.00%    passed     35.70%
+ 108  s0107    0.00%    passed     70.01%
+ 109  s0108    0.00%    passed     87.44%
+ 110  s0109    0.00%    passed     73.07%
+ 111  s0110    0.00%    passed     76.11%
+ 112  s0111    0.00%    passed     77.51%
+ 113  s0112    0.00%    passed     75.59%
+ 114  s0113    0.00%    passed     81.30%
+ 115  s0114    0.00%    passed     98.64%
+ 116  s0115    0.00%    passed     83.06%
+ 117  s0116    0.00%    passed     87.81%
+ 118  s0117    0.00%    passed     88.50%
+ 119  s0118    0.00%    passed     70.95%
+ 120  s0119    0.00%    passed     96.41%
+ 121  s0120    0.00%    passed     98.21%
+ 122  s0121    0.00%    passed     82.98%
+ 123  s0122    0.00%    passed     36.75%
+ 124  s0123    0.00%    passed     98.51%
+ 125  s0124    0.00%    passed     79.37%
+ 126  s0125    0.00%    passed     68.11%
+ 127  s0126    0.00%    passed     98.44%
+ 128  s0127    0.00%    passed     75.29%
+ 129  s0128    0.00%    passed     95.83%
+ 130  s0129    0.00%    passed     77.93%
+ 131  s0130    0.00%    passed     90.68%
+ 132  s0131    0.00%    passed     99.95%
+ 133  s0132    0.00%    passed     75.18%
+ 134  s0133    0.00%    passed     96.24%
+ 135  s0134    0.00%    passed     90.12%
+ 136  s0135    0.00%    passed     89.23%
+ 137  s0136    0.00%    passed     85.80%
+ 138  s0137    0.00%    passed     84.23%
+ 139  s0138    0.00%    passed     83.61%
+ 140  s0139    0.00%    passed     80.42%
+ 141  s0140    0.00%    passed     86.61%
+ 142  s0141    0.00%    passed     65.69%
+ 143  s0142    0.00%    passed     92.21%
+ 144  s0143    0.00%    passed     99.47%
+ 145  s0144    0.00%    passed     84.83%
+ 146  s0145    0.00%    passed     50.92%
+ 147  s0146    0.00%    passed     93.31%
+ 148  s0147    0.00%    passed     98.23%
+ 149  s0148    0.00%    passed     98.96%
+ 150  s0149    0.00%    passed     76.74%
+ 151  s0150    0.00%    passed     61.58%
+ 152  s0151    0.00%    passed     80.33%
+ 153  s0152    0.00%    passed     83.27%
+ 154  s0153    0.00%    passed     67.22%
+ 155  s0154    0.00%    passed     98.60%
+ 156  s0155    0.00%    passed     95.29%
+ 157  s0156    0.00%    passed     73.74%
+ 158  s0157    0.00%    passed     90.13%
+ 159  s0158    0.00%    passed     90.01%
+ 160  s0159    0.00%    passed     87.95%
+ 161  s0160    0.00%    passed     95.61%
+ 162  s0161    0.00%    passed     74.22%
+ 163  s0162    0.00%    passed     96.88%
+ 164  s0163    0.00%    passed     99.73%
+ 165  s0164    0.00%    passed     96.61%
+ 166  s0165    0.00%    passed     91.07%
+ 167  s0166    0.00%    passed     67.12%
+ 168  s0167    0.00%    passed     97.37%
+ 169  s0168    0.00%    passed     86.37%
+ 170  s0169    0.00%    passed     42.65%
+ 171  s0170    0.00%    passed     50.87%
+ 172  s0171    0.00%    passed     87.66%
+ 173  s0172    0.00%    passed     91.87%
+ 174  s0173    0.00%    passed     21.00%
+ 175  s0174    0.00%    passed     63.55%
+ 176  s0175    0.00%    passed     58.37%
+ 177  s0176    0.00%    passed     87.95%
+ 178  s0177    0.00%    passed     95.77%
+ 179  s0178    0.00%    passed     62.44%
+ 180  s0179    0.00%    passed     95.11%
+ 181  s0180    0.00%    passed     24.21%
+ 182  s0181    0.00%    passed     65.88%
+ 183  s0182    0.00%    passed     89.43%
+ 184  s0183    0.00%    passed     42.13%
+ 185  s0184    0.00%    passed     60.44%
+ 186  s0185    0.00%    passed     12.92%
+ 187  s0186    0.00%    passed     47.43%
+ 188  s0187    0.00%    passed     74.43%
+ 189  s0188    0.00%    passed     95.63%
+ 190  s0189    0.00%    passed     60.81%
+ 191  s0190    0.00%    passed     71.88%
+ 192  s0191    0.00%    passed     96.12%
+ 193  s0192    0.00%    passed     69.26%
+ 194  s0193    0.00%    passed     95.68%
+ 195  s0194    0.00%    passed     98.83%
+ 196  s0195    0.00%    passed     73.41%
+ 197  s0196    0.00%    passed     94.67%
+ 198  s0197    0.00%    passed     59.28%
+ 199  s0198    0.00%    passed     97.30%
+ 200  s0199    0.00%    passed     80.58%
+ 201  s0200    0.00%    passed     82.68%
+ 202  s0201    0.00%    passed     87.23%
+ 203  s0202    0.00%    passed     72.69%
+ 204  s0203    0.00%    passed     98.31%
+ 205  s0204    0.00%    passed     90.51%
+ 206  s0205    0.00%    passed     82.29%
+ 207  s0206    0.00%    passed     63.85%
+ 208  s0207    0.00%    passed     78.99%
+ 209  s0208    0.00%    passed     86.23%
+ 210  s0209    0.00%    passed     88.88%
+ 211  s0210    0.00%    passed     35.64%
+ 212  s0211    0.00%    passed     95.06%
+ 213  s0212    0.00%    passed     89.29%
+ 214  s0213    0.00%    passed     82.26%
+ 215  s0214    0.00%    passed     36.66%
+ 216  s0215    0.00%    passed     90.60%
+ 217  s0216    0.00%    passed     14.08%
+ 218  s0217    0.00%    passed     76.68%
+ 219  s0218    0.00%    passed     53.89%
+ 220  s0219    0.00%    passed     90.50%
+ 221  s0220    0.00%    passed     58.92%
+ 222  s0221    0.00%    passed     71.51%
+ 223  s0222    0.00%    passed     79.81%
+ 224  s0223    0.00%    passed     93.72%
+ 225  s0224    0.00%    passed     31.80%
+ 226  s0225    0.00%    passed     89.54%
+ 227  s0226    0.00%    passed     41.84%
+ 228  s0227    0.00%    passed     59.90%
+ 229  s0228    0.00%    passed     57.08%
+ 230  s0229    0.00%    passed     48.94%
+ 231  s0230    0.00%    passed     79.32%
+ 232  s0231    0.00%    passed     87.56%
+ 233  s0232    0.00%    passed     97.02%
+ 234  s0233    0.00%    passed     66.68%
+ 235  s0234    0.00%    passed     66.23%
+ 236  s0235    0.00%    passed     78.20%
+ 237  s0236    0.00%    passed     15.41%
+ 238  s0237    0.00%    passed     70.36%
+ 239  s0238    0.00%    passed     78.59%
+ 240  s0239    0.00%    passed     63.20%
+ 241  s0240    0.00%    passed     96.04%
+ 242  s0241    0.00%    passed     39.06%
+ 243  s0242    0.00%    passed     84.91%
+ 244  s0243    0.00%    passed     81.71%
+ 245  s0244    0.00%    passed     86.73%
+ 246  s0245    0.00%    passed     77.35%
+ 247  s0246    0.00%    passed     94.63%
+ 248  s0247    0.00%    passed     83.13%
+ 249  s0248    0.00%    passed     66.92%
+ 250  s0249    0.00%    passed     64.93%
+ 251  s0250    0.00%    passed     77.03%
+ 252  s0251    0.00%    passed     58.29%
+ 253  s0252    0.00%    passed     15.88%
+ 254  s0253    0.00%    passed     90.66%
+ 255  s0254    0.00%    passed     96.86%
+ 256  s0255    0.00%    passed     67.52%
+ 257  s0256    0.00%    passed     29.37%
+ 258  s0257    0.00%    passed     89.69%
+ 259  s0258    0.00%    passed     93.19%
+ 260  s0259    0.00%    passed     36.44%
+ 261  s0260    0.00%    passed     88.26%
+ 262  s0261    0.00%    passed     95.59%
+ 263  s0262    0.00%    passed     96.00%
+ 264  s0263    0.00%    passed     64.97%
+ 265  s0264    0.00%    passed     43.87%
+ 266  s0265    0.00%    passed     92.00%
+ 267  s0266    0.00%    passed     44.53%
+ 268  s0267    0.00%    passed     93.85%
+ 269  s0268    0.00%    passed     94.93%
+ 270  s0269    0.00%    passed     83.47%
+ 271  s0270    0.00%    passed     89.64%
+ 272  s0271    0.00%    passed     84.07%
+ 273  s0272    0.00%    passed     94.10%
+ 274  s0273    0.00%    passed     56.28%
+ 275  s0274    0.00%    passed     90.59%
+ 276  s0275    0.00%    passed     94.13%
+ 277  s0276    8.49%    passed     69.59%
+ 278  s0277    0.00%    passed     92.53%
+ 279  s0278    0.00%    passed     91.60%
+ 280  s0279    0.00%    passed     54.57%
+ 281  s0280    0.00%    passed     90.23%
+ 282  s0281    0.00%    passed     93.08%
+ 283  s0282    0.00%    passed     73.81%
+ 284  s0283    0.00%    passed     40.11%
+ 285  s0284    0.00%    passed     83.61%
+ 286  s0285    0.00%    passed     90.50%
+ 287  s0286    1.89%    passed     22.46%
+ 288  s0287    0.00%    passed     85.78%
+ 289  s0288    0.00%    passed     98.73%
+ 290  s0289    0.00%    passed     83.00%
+ 291  s0290    0.00%    passed     73.69%
+ 292  s0291    0.00%    passed     53.08%
+ 293  s0292    0.00%    passed     75.31%
+ 294  s0293    0.00%    passed     48.75%
+ 295  s0294    0.00%    passed     98.01%
+ 296  s0295    0.00%    passed     90.34%
+ 297  s0296    0.00%    passed     83.23%
+ 298  s0297    0.00%    passed     92.18%
+ 299  s0298    0.00%    passed     93.71%
+ 300  s0299    0.00%    passed     92.04%
+ 301  s0300    0.00%    passed     73.54%
+ 302  s0301    0.00%    passed     85.75%
+ 303  s0302    0.00%    passed     85.98%
+ 304  s0303    0.00%    passed     62.09%
+ 305  s0304    0.00%    passed     41.83%
+ 306  s0305    7.55%    passed     57.24%
+ 307  s0306    5.66%    passed     43.83%
+ 308  s0307    4.72%    passed      9.76%
+ 309  s0308    5.66%    passed     25.03%
+ 310  s0309    4.72%    passed     50.74%
+ 311  s0310    3.77%    passed     17.09%
+ 312  s0311   16.04%    passed     25.94%
+ 313  s0312    5.66%    passed      9.05%
+ 314  s0313    5.66%    passed     34.06%
+ 315  s0314    5.66%    passed     59.98%
+ 316  s0315    4.72%    passed     33.84%
+ 317  s0316    5.66%    passed     40.36%
+ 318  s0317    7.55%    passed     92.84%
+ 319  s0318    4.72%    passed     32.57%
+ 320  s0319    8.49%    passed     43.43%
+ 321  s0320   10.38%    passed     29.03%
+ 322  s0321    4.72%    passed      8.30%
+ 323  s0322    4.72%    passed     10.94%
+ 324  s0323    4.72%    passed     60.23%
+ 325  s0324    5.66%    passed     28.57%
+ 326  s0325    8.49%    failed      4.07%
+ 327  s0326    8.49%    failed      2.56%
+ 328  s0327    9.43%    failed      0.62%
+ 329  s0328    8.49%    passed     43.81%
+ 330  s0329    8.49%    passed     88.84%
+ 331  s0330    9.43%    failed      1.09%
+ 332  s0331    8.49%    passed     29.32%
+ 333  s0332    8.49%    passed     34.03%
+ 334  s0333    8.49%    passed      6.57%
+ 335  s0334    8.49%    passed     46.58%
+ 336  s0335   63.21%    failed      4.08%
+ 337  s0336    9.43%    failed      0.64%
+ 338  s0337   11.32%    passed     22.38%
+ 339  s0338    9.43%    failed      1.47%
+ 340  s0339    9.43%    failed      0.07%
+ 341  s0340    8.49%    passed     77.47%
+ 342  s0341    9.43%    failed      0.95%
+ 343  s0342    8.49%    passed     50.91%
+ 344  s0343    9.43%    failed      1.33%
+ 345  s0344    9.43%    failed      0.35%
+ 346  s0345    2.83%    passed     26.22%
+ 347  s0346    2.83%    passed     75.02%
+ 348  s0348    1.89%    passed     34.48%
+ 349  s0349    2.83%    passed     61.77%
+ 350  s0351    5.66%    passed     45.64%
+ 351  s0352   29.25%    passed      8.47%
+ 352  s0353   17.92%    passed     28.41%
+ 353  s0357   24.53%    passed     25.40%
+ 354  s0358    3.77%    passed     94.74%
+ 355  s0359    3.77%    passed     48.52%
+ 356  s0360    3.77%    passed     35.96%
+ 357  s0361    3.77%    passed     17.47%
+ 358  s0362    0.94%    passed     45.04%
+ 359  s0363    0.94%    passed     74.17%
+ 360  s0364    0.94%    passed     74.23%
+ 361  s0365    0.00%    passed     87.44%
+ 362  s0366    0.94%    passed     62.14%
+ 363  s0367    0.94%    passed     79.53%
+ 364  s0368    0.00%    passed     13.68%
+ 365  s0369    2.83%    passed     89.06%
+ 366  s0370    0.94%    passed     62.69%
+ 367  s0371    0.94%    passed     69.41%
+ 368  s0372    0.94%    passed     85.19%
+ 369  s0373    0.00%    passed     10.45%
+ 370  s0374    0.94%    passed     80.70%
+ 371  s0375    0.94%    passed     64.77%
+ 372  s0376    0.00%    passed     94.45%
+ 373  s0377    0.00%    passed     69.98%
+ 374  s0378    0.00%    passed     49.31%
+ 375  s0379    0.00%    failed      0.00%
+ 376  s0380    0.00%    failed      1.78%
+ 377  s0381    0.94%    passed     81.94%
+ 378  s0382    0.00%    passed     71.06%
+ 379  s0383   95.28%    passed     58.22%
+ 380  s0384    2.83%    passed     68.09%
+ 381  s0385   45.28%    passed     83.00%
+ 382  s0386    0.00%    passed     99.04%
+ 383  s0387    0.00%    passed     51.74%
+ 384  s0388   34.91%    passed     21.09%
+ 385  s0389    0.00%    passed     86.63%
+ 386  s0390    0.00%    passed     12.70%
+ 387  s0391    0.00%    passed     45.98%
+ 388  s0392    0.00%    passed     94.74%
+ 389  s0393    0.00%    passed     41.73%
+ 390  s0394   12.26%    passed     26.73%
+ 391  s0395    0.00%    passed     92.69%
+ 392  s0396    1.89%    passed     45.22%
+ 393  s0397    8.49%    passed     30.73%
+ 394  s0398    0.00%    passed     36.91%
+ 395  s0399   26.42%    passed     74.03%
+ 396  s0400    0.00%    passed     71.50%
+ 397  s0401    1.89%    failed      1.18%
+ 398  s0402    0.94%    passed     68.87%
+ 399  s0403    0.00%    passed     28.13%
+ 400  s0404    0.00%    passed     44.22%
+ 401  s0405    0.00%    passed     64.84%
+ 402  s0406    0.00%    passed     92.61%
+ 403  s0407    0.94%    passed     37.62%
+ 404  s0408    0.00%    passed     31.01%
+ 405  s0409   70.75%    passed      9.46%
+ 406  s0410    0.00%    passed     76.58%
+ 407  s0411    0.94%    passed     53.12%
+ 408  s0412    0.00%    passed     76.01%
+ 409  s0413    1.89%    passed     54.21%
+ 410  s0414    0.00%    passed     51.24%
+ 411  s0415    0.00%    passed      8.54%
+ 412  s0416    0.00%    passed     30.87%
+ 413  s0417    0.94%    passed     83.55%
+ 414  s0418    0.94%    passed     69.02%
+ 415  s0419    0.94%    passed     37.29%
+ 416  s0420    0.94%    passed     76.97%
+ 417  s0421    3.77%    passed     65.34%
+ 418  s0422    0.94%    passed     94.84%
+ 419  s0423    0.00%    passed     73.96%
+ 420  s0424   59.43%    passed      8.45%
+ 421  s0425    0.00%    passed     74.12%
+ 422  s0426    0.00%    passed     76.55%
+ 423  s0427    0.00%    passed     10.16%
+ 424  s0428   18.87%    passed     71.12%
+ 425  s0429    4.72%    passed     26.08%
+ 426  s0430   37.74%    passed     40.85%
+ 427  s0431    0.94%    passed     24.21%
+ 428  s0432    0.94%    passed     69.09%
+ 429  s0433    0.94%    passed     26.19%
+ 430  s0434    0.94%    passed     39.45%
+ 431  s0435    0.94%    passed     73.35%
+ 432  s0436    0.94%    passed     72.80%
+ 433  s0437    0.00%    passed     58.88%
+ 434  s0438   33.02%    passed     38.92%
+ 435  s0439   88.68%    passed     62.39%
+ 436  s0440    0.94%    passed     30.12%
+ 437  s0441   53.77%    passed     43.70%
+ 438  s0442    6.60%    passed     11.75%
+ 439  s0443    6.60%    passed     48.27%
+ 440  s0444   10.38%    passed     70.79%
+ 441  s0445    6.60%    passed     77.81%
+ 442  s0446    7.55%    passed     70.20%
+ 443  s0447    3.77%    failed      0.01%
+ 444  s0448    0.94%    failed      4.73%
+ 445  s0449    0.94%    passed     61.11%
+ 446  s0450    0.94%    passed     27.52%
+ 447  s0451    5.66%    failed      0.04%
+ 448  s0452    7.55%    passed     13.03%
+ 449  s0453   15.09%    passed     24.11%
+ 450  s0454    0.94%    passed     18.04%
+ 451  s0455    0.94%    passed     31.31%
+ 452  s0456    3.77%    passed      5.20%
+ 453  s0457    0.94%    passed     99.19%
+ 454  s0458    0.94%    passed     56.66%
+ 455  s0459    0.94%    passed     32.05%
+ 456  s0460    7.55%    failed      0.16%
+ 457  s0461   27.36%    failed      3.38%
+ 458  s0462    0.94%    passed     67.26%
+ 459  s0463   27.36%    passed     15.83%
+ 460  s0464   69.81%    passed     68.21%
+ 461  s0465   34.91%    passed     93.87%
+ 462  s0466   19.81%    passed     79.74%
+ 463  s0467    0.00%    passed     69.07%
+ 464  s0468    1.89%    failed      3.75%
+ 465  s0469    1.89%    passed      9.55%
+ 466  s0470    0.94%    passed     90.32%
+ 467  s0471    2.83%    passed     51.49%
+ 468  s0472    1.89%    failed      2.73%
+ 469  s0473    1.89%    passed     19.92%
+ 470  s0474    2.83%    failed      4.47%
+ 471  s0475    0.94%    passed     73.72%
+ 472  s0476    2.83%    passed     75.60%
+ 473  s0477    1.89%    passed     36.43%
+ 474  s0478    1.89%    passed     11.24%
+ 475  s0479    1.89%    passed     16.54%
+ 476  s0480    1.89%    failed      0.61%
+ 477  s0481    1.89%    passed     21.31%
+ 478  s0482    1.89%    passed     74.65%
+ 479  s0483    2.83%    failed      0.89%
+ 480  s0484    3.77%    failed      0.43%
+ 481  s0486    2.83%    passed     81.02%
+ 482  s0487    0.94%    passed     92.72%
+ 483  s0488    0.00%    passed     15.66%
+ 484  s0489    2.83%    passed     12.68%
+ 485  s0490    1.89%    failed      1.98%
+ 486  s0491    0.94%    passed     35.52%
+ 487  s0492    0.94%    failed      3.72%
+ 488  s0493    2.83%    passed     46.92%
+ 489  s0494    1.89%    passed     11.89%
+ 490  s0495    1.89%    passed     17.82%
+ 491  s0496    2.83%    passed     24.97%
+ 492  s0497    1.89%    passed     63.22%
+ 493  s0498    1.89%    passed     10.12%
+ 494  s0499    1.89%    passed     16.79%
+ 495  s0500    1.89%    passed     43.59%
+ 496  s0501    1.89%    failed      2.38%
+ 497  s0502    7.55%    passed     99.63%
+ 498  s0503    7.55%    passed     99.56%
+ 499  s0504    7.55%    passed     80.13%
+ 500  s0505    7.55%    passed     23.16%
+ 501  s0506    7.55%    passed     72.65%
+ 502  s0507    7.55%    passed     84.92%
+ 503  s0508    7.55%    passed     49.41%
+ 504  s0509    7.55%    passed     83.83%
+ 505  s0510    9.43%    passed     79.89%
+ 506  s0511    6.60%    passed     24.25%
+ 507  s0512   35.85%    passed     77.27%
+ 508  s0513    6.60%    passed     53.08%
+ 509  s0514    5.66%    passed     24.18%
+ 510  s0515    7.55%    passed     99.93%
+ 511  s0516    8.49%    passed     96.89%
+ 512  s0517    6.60%    passed      7.18%
+ 513  s0518   13.21%    passed     49.40%
+ 514  s0519    7.55%    passed     59.85%
+ 515  s0520    7.55%    passed     74.62%
+ 516  s0521    7.55%    passed     94.60%
+WARNING: 8 sequences contain more than 50% gaps/ambiguity
+****  TOTAL    3.87%  34 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: s0044 is identical to s0041 but kept for subsequent analysis
+NOTE: s0176 is identical to s0159 but kept for subsequent analysis
+NOTE: s0285 is identical to s0219 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.00938106 secs using 588.6% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.110 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 20261223)...
+
+NOTE: 71 MB RAM (0 GB) is required!
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -60198.430
+2. Current log-likelihood: -59351.950
+3. Current log-likelihood: -59346.091
+4. Current log-likelihood: -59345.719
+5. Current log-likelihood: -59345.585
+Optimal log-likelihood: -59345.526
+Site proportion and rates:  (0.048,0.055) (0.054,0.179) (0.120,0.359) (0.211,0.588) (0.218,0.868) (0.127,1.291) (0.223,2.097)
+Parameters optimization took 5 rounds (7.311 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 7.51595 secs using 799.6% CPU
+Computing ML distances took 7.517474 sec (of wall-clock time) 60.110173 sec (of CPU time)
+WARNING: Some pairwise ML distances are too long (saturated)
+Setting up auxiliary I and S matrices: done in 0.00120187 secs using 692.3% CPU
+Constructing RapidNJ tree: done in 0.0378499 secs using 796.9% CPU
+Computing RapidNJ tree took 0.039521 sec (of wall-clock time) 0.314282 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -59348.677
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 8.988 second
+Computing log-likelihood of 98 initial trees ... 16.062 seconds
+Current best score: -59345.526
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -58948.766
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -58796.253
+Iteration 10 / LogL: -58857.527 / Time: 0h:2m:11s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 16: -58717.944
+Iteration 20 / LogL: -58898.217 / Time: 0h:3m:25s
+Finish initializing candidate tree set (20)
+Current best tree score: -58717.944 / CPU time: 186.269
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 24: -58676.881
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 28: -58666.951
+Iteration 30 / LogL: -58667.793 / Time: 0h:4m:29s (0h:15m:11s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 31: -58652.257
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 33: -58642.862
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 34: -58636.420
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 36: -58628.309
+Iteration 40 / LogL: -58660.183 / Time: 0h:5m:37s (0h:13m:49s left)
+Iteration 50 / LogL: -58642.383 / Time: 0h:6m:32s (0h:11m:29s left)
+Log-likelihood cutoff on original alignment: -58812.565
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 51: -58622.777
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 56: -58621.580
+Iteration 60 / LogL: -58627.656 / Time: 0h:7m:31s (0h:12m:14s left)
+Iteration 70 / LogL: -58640.252 / Time: 0h:8m:24s (0h:10m:29s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 72: -58616.254
+Iteration 80 / LogL: -58624.957 / Time: 0h:9m:20s (0h:10m:52s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 82: -58613.004
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 88: -58596.853
+Iteration 90 / LogL: -58702.490 / Time: 0h:10m:12s (0h:11m:13s left)
+Iteration 100 / LogL: -58607.677 / Time: 0h:11m:1s (0h:9m:47s left)
+Log-likelihood cutoff on original alignment: -58812.565
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.954
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 109: -58593.984
+Iteration 110 / LogL: -58596.148 / Time: 0h:11m:57s (0h:10m:51s left)
+Iteration 120 / LogL: -58620.108 / Time: 0h:12m:48s (0h:9m:34s left)
+Iteration 130 / LogL: -58626.266 / Time: 0h:13m:36s (0h:8m:19s left)
+Iteration 140 / LogL: -58613.856 / Time: 0h:14m:25s (0h:7m:9s left)
+Iteration 150 / LogL: -58647.434 / Time: 0h:15m:14s (0h:6m:2s left)
+Log-likelihood cutoff on original alignment: -58771.419
+Iteration 160 / LogL: -58619.099 / Time: 0h:16m:6s (0h:4m:57s left)
+Iteration 170 / LogL: -58670.223 / Time: 0h:16m:59s (0h:3m:55s left)
+Iteration 180 / LogL: -58614.703 / Time: 0h:17m:50s (0h:2m:53s left)
+Iteration 190 / LogL: -58642.885 / Time: 0h:18m:41s (0h:1m:52s left)
+Iteration 200 / LogL: -58607.632 / Time: 0h:19m:32s (0h:0m:53s left)
+Log-likelihood cutoff on original alignment: -58771.419
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.985
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 210 / LogL: -58603.478 / Time: 0h:20m:24s (0h:8m:47s left)
+Iteration 220 / LogL: -58607.145 / Time: 0h:21m:14s (0h:7m:45s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 226: -58593.123
+Iteration 230 / LogL: -58658.065 / Time: 0h:22m:8s (0h:9m:16s left)
+Iteration 240 / LogL: -58638.932 / Time: 0h:22m:57s (0h:8m:15s left)
+Iteration 250 / LogL: -58637.083 / Time: 0h:23m:48s (0h:7m:16s left)
+Log-likelihood cutoff on original alignment: -58771.419
+Iteration 260 / LogL: -58617.244 / Time: 0h:24m:41s (0h:6m:17s left)
+Iteration 270 / LogL: -58629.819 / Time: 0h:25m:32s (0h:5m:18s left)
+Iteration 280 / LogL: -58610.136 / Time: 0h:26m:22s (0h:4m:20s left)
+Iteration 290 / LogL: -58596.032 / Time: 0h:27m:14s (0h:3m:23s left)
+Iteration 300 / LogL: -58612.012 / Time: 0h:28m:4s (0h:2m:26s left)
+Log-likelihood cutoff on original alignment: -58771.419
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.995
+Iteration 310 / LogL: -58595.213 / Time: 0h:28m:59s (0h:8m:26s left)
+Iteration 320 / LogL: -58624.818 / Time: 0h:29m:49s (0h:7m:28s left)
+TREE SEARCH COMPLETED AFTER 327 ITERATIONS / Time: 0h:30m:27s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -58593.123
+2. Current log-likelihood: -58593.096
+3. Current log-likelihood: -58593.047
+4. Current log-likelihood: -58593.006
+5. Current log-likelihood: -58592.961
+6. Current log-likelihood: -58592.923
+7. Current log-likelihood: -58592.881
+8. Current log-likelihood: -58592.845
+9. Current log-likelihood: -58592.805
+10. Current log-likelihood: -58592.772
+11. Current log-likelihood: -58592.740
+12. Current log-likelihood: -58592.709
+13. Current log-likelihood: -58592.679
+14. Current log-likelihood: -58592.651
+15. Current log-likelihood: -58592.622
+16. Current log-likelihood: -58592.594
+17. Current log-likelihood: -58592.567
+18. Current log-likelihood: -58592.540
+19. Current log-likelihood: -58592.513
+20. Current log-likelihood: -58592.492
+21. Current log-likelihood: -58592.465
+22. Current log-likelihood: -58592.445
+23. Current log-likelihood: -58592.419
+24. Current log-likelihood: -58592.399
+25. Current log-likelihood: -58592.374
+26. Current log-likelihood: -58592.355
+27. Current log-likelihood: -58592.331
+28. Current log-likelihood: -58592.313
+29. Current log-likelihood: -58592.289
+30. Current log-likelihood: -58592.272
+31. Current log-likelihood: -58592.254
+32. Current log-likelihood: -58592.232
+33. Current log-likelihood: -58592.215
+34. Current log-likelihood: -58592.198
+35. Current log-likelihood: -58592.180
+36. Current log-likelihood: -58592.163
+37. Current log-likelihood: -58592.147
+38. Current log-likelihood: -58592.131
+39. Current log-likelihood: -58592.115
+40. Current log-likelihood: -58592.099
+41. Current log-likelihood: -58592.083
+42. Current log-likelihood: -58592.068
+43. Current log-likelihood: -58592.054
+44. Current log-likelihood: -58592.039
+45. Current log-likelihood: -58592.025
+46. Current log-likelihood: -58592.011
+47. Current log-likelihood: -58591.998
+48. Current log-likelihood: -58591.985
+49. Current log-likelihood: -58591.971
+50. Current log-likelihood: -58591.959
+51. Current log-likelihood: -58591.946
+52. Current log-likelihood: -58591.933
+53. Current log-likelihood: -58591.921
+54. Current log-likelihood: -58591.909
+55. Current log-likelihood: -58591.897
+56. Current log-likelihood: -58591.885
+57. Current log-likelihood: -58591.874
+58. Current log-likelihood: -58591.863
+59. Current log-likelihood: -58591.851
+60. Current log-likelihood: -58591.841
+61. Current log-likelihood: -58591.830
+62. Current log-likelihood: -58591.819
+63. Current log-likelihood: -58591.809
+64. Current log-likelihood: -58591.798
+65. Current log-likelihood: -58591.788
+Optimal log-likelihood: -58591.773
+Site proportion and rates:  (0.047,0.046) (0.029,0.138) (0.128,0.325) (0.208,0.571) (0.246,0.856) (0.135,1.360) (0.206,2.129)
+Parameters optimization took 65 rounds (44.779 sec)
+BEST SCORE FOUND : -58591.773
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+Alternative NNI shows better log-likelihood -58591.771 > -58591.773
+Alternative NNI shows better log-likelihood -58591.712 > -58591.773
+Alternative NNI shows better log-likelihood -58591.663 > -58591.773
+0.755 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.splits.nex
+Total tree length: 230.641
+
+Total number of iterations: 327
+CPU time used for tree search: 14174.974 sec (3h:56m:14s)
+Wall-clock time used for tree search: 1809.112 sec (0h:30m:9s)
+Total CPU time used: 14678.831 sec (4h:4m:38s)
+Total wall-clock time used: 1876.718 sec (0h:31m:16s)
+
+Computing bootstrap consensus tree...
+Reading input file /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.splits.nex...
+516 taxa and 3236 splits.
+Consensus tree written to /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.contree
+Reading input trees file /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.contree
+Log-likelihood of consensus tree: -58592.838
+
+Analysis results written to: 
+  IQ-TREE report:                /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.iqtree
+  Maximum-likelihood tree:       /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.treefile
+  Likelihood distances:          /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.splits.nex
+  Consensus tree:                /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.contree
+  Screen log file:               /home/soleilwizman-arc/irg-evo2/results/defense6/iq/main.log
+
+Date and Time: Wed Dec 23 08:37:05 2026

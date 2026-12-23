@@ -1,0 +1,190 @@
+{
+ "rooting": "EFTU clade",
+ "best_model": "LG+R7",
+ "n_tips": {
+  "AIG1": 20,
+  "SEPTIN": 20,
+  "BDLP": 30,
+  "BIRG": 255,
+  "EUK_IRG": 80,
+  "PARTNER": 34,
+  "MMR_HSR1": 20,
+  "GBP": 5,
+  "ELEOS": 12,
+  "DYNAMIN": 20,
+  "EFTU": 20
+ },
+ "P1": {
+  "clade_size": 496,
+  "other_families_inside": {
+   "ELEOS": 12,
+   "GBP": 5,
+   "PARTNER": 34,
+   "AIG1": 20,
+   "SEPTIN": 20,
+   "DYNAMIN": 20,
+   "MMR_HSR1": 20,
+   "BDLP": 30
+  },
+  "partners_inside": 34,
+  "sh_alrt": 74.8,
+  "ufboot": 17.0,
+  "verdict": "NOT MONOPHYLETIC",
+  "core": {
+   "clade_size": 368,
+   "other_families_inside": {
+    "MMR_HSR1": 1
+   },
+   "sh_alrt": 84.0,
+   "ufboot": 85.0,
+   "euk_left_out": [
+    "s0383",
+    "s0385",
+    "s0397",
+    "s0398",
+    "s0400",
+    "s0409"
+   ],
+   "bac_left_out": [],
+   "verdict": "NOT MONOPHYLETIC"
+  }
+ },
+ "P2": {
+  "au_table": [
+   {
+    "tree": 1,
+    "logL": -58595.24472,
+    "deltaL": 0.0,
+    "p_AU": 1.0,
+    "raw": "1 -58595.24472       0   0.623 +  0.627 +      1 +     0.622 +        1 +"
+   },
+   {
+    "tree": 2,
+    "logL": -58614.4915,
+    "deltaL": 19.247,
+    "p_AU": 0.384,
+    "raw": "2  -58614.4915  19.247   0.377 +  0.373 +  0.373 +     0.378 +    0.384 +"
+   }
+  ],
+  "au_p_constraint": 0.384,
+  "verdict": "UNRESOLVED",
+  "core": {
+   "direction": "NESTED-IN-ML-TREE",
+   "euk_core_size": 77,
+   "euk_core_composition": {
+    "BIRG": 2,
+    "EUK_IRG": 74,
+    "MMR_HSR1": 1
+   },
+   "euk_left_out": [
+    "s0383",
+    "s0385",
+    "s0397",
+    "s0398",
+    "s0400",
+    "s0409"
+   ],
+   "euk_core_support": [
+    11.8,
+    31.0
+   ],
+   "bac_core_size": 368,
+   "bac_core_composition": {
+    "BIRG": 255,
+    "EUK_IRG": 78,
+    "PARTNER": 34,
+    "MMR_HSR1": 1
+   },
+   "bac_left_out": [],
+   "bac_core_support": [
+    84.0,
+    85.0
+   ],
+   "sister_of_euk_core": {
+    "EUK_IRG": 2
+   },
+   "sister_n": 2,
+   "parent_support": [
+    99.0,
+    100.0
+   ],
+   "irg_core_union_clade": {
+    "size": 368,
+    "other_families": {
+     "MMR_HSR1": 1
+    },
+    "support": [
+     84.0,
+     85.0
+    ]
+   },
+   "verdict": "UNRESOLVED",
+   "sister_genomes": {
+    "EUK_IRG": 2
+   }
+  },
+  "fasttree_untrimmed": {
+   "strict": "OTHER",
+   "core": "OUTSIDE-ALL-BACTERIAL",
+   "core_sister": {
+    "BIRG": 253,
+    "PARTNER": 34
+   },
+   "core_sister_n": 287
+  },
+  "sister_scored_with_defense": "0/0",
+  "ml": {
+   "direction": "OTHER",
+   "top_children_bacterial": [
+    289,
+    0
+   ],
+   "top_children_eukaryotic": [
+    79,
+    1
+   ],
+   "euk_irg_monophyletic": false,
+   "euk_irg_clade_intruders": {
+    "BIRG": 255,
+    "PARTNER": 34,
+    "GBP": 5,
+    "SEPTIN": 20,
+    "ELEOS": 12,
+    "MMR_HSR1": 20,
+    "DYNAMIN": 20,
+    "BDLP": 30,
+    "AIG1": 20
+   },
+   "euk_irg_clade_support": [
+    74.8,
+    17.0
+   ],
+   "sister_of_euk_clade": {
+    "EFTU": 20
+   },
+   "sister_n": 20,
+   "sister_support": [
+    [
+     79.6,
+     57.0
+    ],
+    [
+     84.0,
+     70.0
+    ]
+   ],
+   "parent_support": [
+    94.6,
+    100.0
+   ]
+  }
+ },
+ "P3": {
+  "tips": 222,
+  "with_def": 34,
+  "observed_steps": 29,
+  "null_median": 32.0,
+  "p": 0.037,
+  "verdict": "CLADE-ASSOCIATED"
+ }
+}

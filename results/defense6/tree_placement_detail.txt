@@ -1,0 +1,15 @@
+== ML tree (trimmed alignment, IQ-TREE)
+eukaryotic IRGs inside the bacterial-IRG group: 78 of 80
+eukaryotic IRGs outside it: ['EUK_IRG EUK_IRG|A0A3Q2FCL7 len=318', 'EUK_IRG EUK_IRG|A0A409W6K7 len=629']
+non-IRG proteins inside it: ['MMR_HSR1 MMR_HSR1|Q8W4I6 len=660']
+bacterial IRGs inside the eukaryotic group: ['BIRG GCA_023248655.1|JAHFEE010000027.1_1 JAHFEE01 (Myxococcota) type=? defense=held-out', 'BIRG GCF_039540975.1|NZ_BAABFL010000242.1_1 Kistimonas (Pseudomonadota) type=? defense=held-out']
+  up 1: sister {'EUK_IRG': 2}; support of the joining node (99.0, 100.0)
+  up 2: sister {'BIRG': 7}; support of the joining node (64.2, 97.0)
+    closest bacterial group: {'Bacteroidota': 7} {'Flavobacterium': 6, 'Lacinutrix': 1} defense {'False': 6, 'True': 1} type {'E': 7}
+== FastTree (untrimmed alignment)
+eukaryotic IRGs inside the bacterial-IRG group: 0 of 80
+eukaryotic IRGs outside it: 80 (all but 0)
+non-IRG proteins inside it: []
+bacterial IRGs inside the eukaryotic group: ['BIRG GCA_023248655.1|JAHFEE010000027.1_1 JAHFEE01 (Myxococcota) type=? defense=held-out', 'BIRG GCF_039540975.1|NZ_BAABFL010000242.1_1 Kistimonas (Pseudomonadota) type=? defense=held-out']
+  up 1: sister {'BIRG': 253, 'PARTNER': 34}; support of the joining node 0.987
+    closest bacterial group: {'Bdellovibrionota_B': 14, 'Chloroflexota': 1, 'Pseudomonadota': 31, 'Acidobacteriota': 1, 'Bacillota': 78, 'Bacteroidota': 45, 'Desulfobacterota': 6, 'Spirochaetota': 2, 'Myxococcota_A': 9, 'Campylobacterota': 2, 'Deinococcota': 2, 'Planctomycetota': 20, 'Verrucomicrobiota': 12, 'Cyanobacteriota': 29, 'Nitrospirota': 1} {'Cyanobium': 23, 'Acidaminococcus': 22, 'RFOM01': 11, 'Gelidibacter': 11, 'Flavobacterium': 8, 'DASUME01': 7, 'Cohnella': 6, 'Brumimicrobium': 6} defense {'False': 188, 'held-out': 31, 'True': 34} type {'E': 100, '?': 31, 'D': 116, 'Q': 1, 'T': 5}

@@ -213,3 +213,53 @@ or a web service.
 - ESMFold works from a protein language model. Its predictions for proteins of the same Pfam family may agree partly because the model recognises the family, so this is not independent of sequence similarity.
 - TM-scores are normalised by the bacterial protein's length. Longer references (IRGC, 463 aa) can score a little higher for that reason alone.
 - Even so, the result is strong and specific. Bacterial IRGs are predicted with high confidence to have the full IRG architecture, not just a GTPase domain, and to be closer to animal IRGs than to GIMAPs, GBPs, dynamins or septins.
+
+## P. Phylogeny: one IRG group; where animal IRGs sit is unresolved
+
+**Runs (with A18a).**
+- Sequences: 516 proteins cut to their G domain and aligned with MAFFT L-INS-i (1,223 columns). trimAl `-gappyout` keeps only **106 columns**: the families are distant and most columns are gappy, so the trimmed alignment carries little signal.
+- IQ-TREE 3.1.4 on Chimera: ModelFinder chose LG+R7 (BIC). ML tree: UFBoot 1,000 and SH-aLRT 1,000; it ran past the default because UFBoot had not converged. Constrained tree run in parallel.
+- Log-likelihoods: ML tree −58,595.2; constrained tree −58,614.5.
+- *One fix:* the AU step first failed because IQ-TREE writes its own `PREFIX.trees` and so overwrote my input file of that name. It was rerun locally (same version, model and seed) with the input renamed.
+
+**P1. Do all IRGs form one group?**
+- *Strict: not monophyletic.* One eukaryotic IRG sits outside next to the root, so the smallest group holding every IRG is almost the whole tree (UFBoot 17).
+- *Core reading (A18a):*
+  - all 255 bacterial IRGs, all 34 partners and 78 of the 80 eukaryotic IRGs form one clade (UFBoot 85, SH-aLRT 84);
+  - one non-IRG protein sits inside it: Q8W4I6, a 660-aa MMR_HSR1 protein;
+  - outside it are 2 eukaryotic IRGs: A0A3Q2FCL7 (318 aa) and A0A409W6K7 (629 aa).
+- So by the rule even the core reading is "not monophyletic", but only because of that one protein, and support is below 95 anyway.
+
+**P2. Where do eukaryotic IRGs sit?**
+- *AU test:* the best tree with bacterial IRGs and partners forced into one group is 19.2 log-likelihood units worse, p_AU = 0.38. **Not rejected.**
+- *Strict:* **Unresolved.** The one stray eukaryotic IRG means "all eukaryotic IRGs" have no single position.
+- *Core:* **Unresolved.**
+  - The ML tree puts the eukaryotic IRG group inside the bacterial IRGs. Its closest bacterial group is 7 Glu-type IRGs from Bacteroidota: 6 *Flavobacterium*, 1 *Lacinutrix*, 1 of them defense-linked. The node joining them has UFBoot 97.
+  - But the AU test does not reject the alternative, so the rule gives Unresolved.
+- *Sensitivity, untrimmed FastTree (descriptive):* the eukaryotic IRG group is **sister** to all other bacterial IRGs (253 plus 34 partners; local support 0.99), not inside them.
+- *Placement is unstable across methods.* A16's FastTree tree put eukaryotic IRGs next to Glu-type Bdellovibrionota_B IRGs. This ML tree puts them next to Glu-type *Flavobacterium* IRGs, and the untrimmed tree outside all bacterial IRGs. One consistent point: the nearest bacterial IRGs in the two "nested" trees are Glu-type.
+
+**Two bacterial IRGs inside the eukaryotic IRG group (descriptive, both trees).**
+- *Which:* both are held-out IRGs on short contigs:
+  - JAHFEE01 sp. (Myxococcota, an environmental genome);
+  - *Kistimonas scapharcae* (305 aa; the gene starts 8 nt into its contig, so it is probably cut short).
+- *Identity:* each is closer to eukaryotic IRGs than to any bacterial IRG.
+  - JAHFEE01: 37% to a bdelloid rotifer protein (*Adineta ricciae*, A0A815TGB9), against at most 34% to bacterial IRGs.
+  - *Kistimonas*: 36% to a milkfish protein (A0A6J2URP7), against at most 31%.
+- *Reading:* that is far from the near-identity expected from contamination by a sequenced organism. Possible explanations:
+  - contamination by an unsequenced eukaryote in the sample;
+  - transfer from eukaryotes back into bacteria.
+- Short contigs cannot settle it. Neither is used in any defense test.
+
+**P3. Defense status follows lineages: clade-associated.** On the 222 scored bacterial IRGs in this tree:
+- 29 parsimony steps against a null median of 32;
+- p = 0.037;
+- weaker than in A16 (p = 0.003).
+
+**Reading.**
+- *Solid:* bacterial and eukaryotic IRGs belong to one family, apart from GIMAPs, GBPs, dynamins, septins and translation factors. That agrees with the structures (S).
+- *Not settled:* whether animal IRGs arose from within bacterial IRGs (the conjecture's strong form) or are a sister lineage. The data here cannot decide it.
+- A better test needs more alignable sites:
+  - longer, IRG-only alignments;
+  - structure-guided alignment;
+  - an outgroup closer than translation factors.

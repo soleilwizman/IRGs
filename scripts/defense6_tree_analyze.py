@@ -151,7 +151,7 @@ def main():
     st = {k: s1[src[k]]['irg_def'] == 'True' for k in keep}
     obs = fitch(sub, st); rng = random.Random(SEED); names = sorted(keep); vals = [st[n] for n in names]; le = 0; null = []
     for _ in range(1000):
-        v2 = vals[:]; rng.shuffle(v2); c = fitch(sub, dict(zip(names, v2))); null.append(c); le += c <= obs
+        v2 = vals[:]; rng.shuffle(v2); cc = fitch(sub, dict(zip(names, v2))); null.append(cc); le += cc <= obs
     p = (1 + le) / 1001
     out['P3'] = dict(tips=len(keep), with_def=sum(vals), observed_steps=obs, null_median=float(np.median(null)), p=round(p, 4),
                      verdict='CLADE-ASSOCIATED' if p < 0.05 else 'NOT CLADE-ASSOCIATED')

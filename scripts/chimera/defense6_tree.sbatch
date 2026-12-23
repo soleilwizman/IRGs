@@ -17,7 +17,7 @@ echo "== $(date) main + constrained"
 $I -s $A -m $M -B 1000 -alrt 1000 -T 8 -seed 20261223 -pre $O/main -redo -quiet &
 $I -s $A -m $M -g $O/constraint.tre -T 8 -seed 20261223 -pre $O/constr -redo -quiet &
 wait
-cat $O/main.treefile $O/constr.treefile > $O/au.trees
+cat $O/main.treefile $O/constr.treefile > $O/user_trees.nwk  # not au.trees: IQ-TREE writes PREFIX.trees itself
 echo "== $(date) AU"
-$I -s $A -m $M -z $O/au.trees -te $O/main.treefile -n 0 -zb 10000 -au -T 16 -seed 20261223 -pre $O/au -redo -quiet
+$I -s $A -m $M -z $O/user_trees.nwk -te $O/main.treefile -n 0 -zb 10000 -au -T 16 -seed 20261223 -pre $O/au -redo -quiet
 echo "== $(date) TREE_DONE"

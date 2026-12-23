@@ -5,7 +5,7 @@
 #SBATCH --partition=cpu
 #SBATCH --cpus-per-task=48
 #SBATCH --mem=180G
-#SBATCH --time=24:00:00
+#SBATCH --time=10:00:00
 #SBATCH --output=/home/soleilwizman-arc/irg-evo2/logs/%x-%j.log
 set -uo pipefail
 S=/scratch/goodarzilab/soleilwizman-arc; W=$HOME/irg-evo2; O=$S/irg/defense7; R=$O/r2b; mkdir -p $R/minced $R/db

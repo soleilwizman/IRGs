@@ -238,3 +238,27 @@ label.
 loci it cannot settle the question. It neither replicates nor fails. The defense strand does not stop. No
 independent, powered replication can be built from GTDB r232: Stage 1 and the held-out set already hold
 nearly every IRG-carrying species.
+
+## R2b result (run 2026-12-23, `scripts/chimera/defense7_r2b.sbatch`, `scripts/defense7_r2b_analyze.py`, `results/defense7/r2b_readout.json`)
+
+**Pool.** 274 genomes (11 IRG, 263 non-IRG) in 6 genera.
+
+**Tools and database.**
+- MinCED 0.4.2 found 7,144 distinct spacers.
+- Phage database: NCBI Virus complete Caudoviricetes, downloaded 2026-12-23, 27,551 genomes. 674 are jumbo
+  (≥ 200 kb).
+- Search: BLAST+ 2.17.0 blastn-short, with hits kept at ≥ 95% identity over ≥ 95% of the spacer.
+
+**Result.**
+- *Informative genomes* (≥ 1 phage-matching spacer): 1 IRG genome and 18 non-IRG genomes. Only one genus has
+  both kinds.
+- **Verdict: Underpowered**, as the R1 power note foresaw (1 < 15).
+- *Jumbo-phage spacers:* no genome in the pool has a spacer matching a jumbo phage, so the CMH odds ratio
+  cannot be estimated.
+- *Any CRISPR array:* 27% of IRG genomes against 41% of non-IRG genomes (CMH OR 0.60, p = 0.80).
+
+**Fix before scoring.** A parsing bug (BLAST subject ids end in `|`) was fixed before the first readout was
+read.
+
+**Plain reading.** This test cannot be done with public data at this scale. Too few spacers match any known
+phage, and none matches a jumbo phage.

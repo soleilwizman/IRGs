@@ -1,0 +1,57 @@
+{
+ "pool": 274,
+ "irg_genomes": 11,
+ "genera": 6,
+ "minced_done": 274,
+ "spacers_total": 7144,
+ "phages": 27551,
+ "jumbo_phages": 674,
+ "informative": {
+  "irg": 1,
+  "non_irg": 18
+ },
+ "primary": {
+  "D": 0.0,
+  "genera": 1,
+  "p": 1.0,
+  "verdict": "Underpowered"
+ },
+ "reported": {
+  "any_array": {
+   "irg": {
+    "n": 11,
+    "share": 0.2727
+   },
+   "non_irg": {
+    "n": 263,
+    "share": 0.4106
+   },
+   "cmh": {
+    "OR_MH": 0.598,
+    "cmh_chi2": 0.062,
+    "p_two_sided": 0.8034736363505908
+   }
+  },
+  "any_jumbo_spacer": {
+   "irg": {
+    "n": 11,
+    "share": 0.0
+   },
+   "non_irg": {
+    "n": 263,
+    "share": 0.0
+   },
+   "cmh": {
+    "OR_MH": Infinity,
+    "cmh_chi2": null,
+    "p_two_sided": NaN
+   }
+  },
+  "nonjumbo_control": {
+   "D": 0.0,
+   "genera": 1,
+   "p": 1.0
+  },
+  "jumbo_hosts": []
+ }
+}

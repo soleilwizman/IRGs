@@ -47,7 +47,7 @@ def main():
     for l in open(D / 'hits.tsv'):
         f = l.rstrip('\n').split('\t')
         q, sid, pid, qs, qe, qlen = f[0], f[1], float(f[2]), int(f[6]), int(f[7]), int(f[12])
-        if pid >= 95 and (abs(qe - qs) + 1) / qlen >= 0.95: match[q].add(sid.split('|')[-1] if '|' in sid else sid)
+        if pid >= 95 and (abs(qe - qs) + 1) / qlen >= 0.95: match[q].add([x for x in sid.split('|') if x][-1])
     def is_jumbo(p): return plen.get(p, plen.get(p.split('.')[0], 0)) >= JUMBO
     per = {}
     for g in pool:

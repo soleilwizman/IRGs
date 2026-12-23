@@ -1,0 +1,147 @@
+{
+ "tool_runs": {
+  "genomes": 217,
+  "df_done": 217,
+  "padloc_done": 217,
+  "genera_clustered": 105,
+  "irg_loci": 226
+ },
+ "dropped": {
+  "genus < 5 species reps": 44,
+  "fewer than 3 matched genes": 4
+ },
+ "irgs_called_defense": 0,
+ "bar1": {
+  "n_loci": 178,
+  "n_genera": 70,
+  "irg_rate": 0.2654,
+  "null_rate": 0.0926,
+  "R": 2.866,
+  "p": 9.999000099990002e-05,
+  "verdict": "PASS",
+  "n_matched": 3386
+ },
+ "bar2": {
+  "genera": 30,
+  "phyla": 9,
+  "phyla_list": [
+   "Bacillota",
+   "Bacteroidota",
+   "Cyanobacteriota",
+   "Deinococcota",
+   "Myxococcota_A",
+   "Nitrospirota",
+   "Planctomycetota",
+   "Pseudomonadota",
+   "Verrucomicrobiota"
+  ],
+  "verdict": "PASS"
+ },
+ "bar3a": {
+  "M": 7,
+  "type": "DF:RM_Type_I",
+  "null_q95": 5.0,
+  "null_median": 3.0,
+  "verdict": "PASS",
+  "top_types": [
+   [
+    "DF:RM_Type_I",
+    7
+   ],
+   [
+    "PL:RM_type_I",
+    6
+   ],
+   [
+    "DF:McrBC",
+    2
+   ],
+   [
+    "PL:PD-T4-6",
+    2
+   ],
+   [
+    "DF:Dag",
+    2
+   ],
+   [
+    "DF:Viperin",
+    2
+   ],
+   [
+    "PL:viperin_solo",
+    2
+   ],
+   [
+    "PL:AbiL",
+    2
+   ],
+   [
+    "PL:HEC-06",
+    2
+   ],
+   [
+    "PL:SoFic",
+    2
+   ]
+  ]
+ },
+ "bar3b": {
+  "M": 21,
+  "family_rep": "GCF_900108945.1|NZ_FNYE01000023.1_72 (209 aa)",
+  "null_q95": 7.0,
+  "null_median": 4.0,
+  "verdict": "PASS",
+  "n_partner_proteins": 18668,
+  "top_families_genera": [
+   21,
+   3,
+   2,
+   2,
+   2
+  ]
+ },
+ "stage1_verdict": "behaves like a defense gene (pending Stage 2)",
+ "reported": {
+  "secondary_definition": {
+   "n_loci": 178,
+   "n_genera": 70,
+   "irg_rate": 0.2958,
+   "null_rate": 0.1294,
+   "R": 2.286,
+   "p": 0.00019998000199980003,
+   "verdict": "PASS",
+   "n_matched": 3386
+  },
+  "glu_type": {
+   "n_loci": 90,
+   "n_genera": 32,
+   "irg_rate": 0.1837,
+   "null_rate": 0.1141,
+   "R": 1.61,
+   "p": 0.09495252373813093,
+   "verdict": "INCONCLUSIVE",
+   "n_matched": 1671
+  },
+  "asp_type": {
+   "n_loci": 82,
+   "n_genera": 38,
+   "irg_rate": 0.3342,
+   "null_rate": 0.0736,
+   "R": 4.54,
+   "p": 0.0004997501249375312,
+   "verdict": "PASS",
+   "n_matched": 1602
+  },
+  "small_genera": {
+   "n_loci": 44,
+   "n_genera": 34,
+   "irg_rate": 0.1765,
+   "null_rate": 0.0493,
+   "R": 3.582,
+   "p": 0.005497251374312844,
+   "verdict": "PASS",
+   "n_matched": 880
+  }
+ }
+}

@@ -96,3 +96,56 @@ least 3 phyla. This uses all 105 genera.
 - Loci from genera with fewer than 5 species representatives.
 - How many IRGs are themselves called part of a defense system.
 - How many loci were dropped, and why.
+
+## Results (added 2026-12-23, after the readout)
+
+**Runs** (results/defense2/stdout.txt).
+- *Genomes and tools:* 217 genomes; DefenseFinder 3.0.0 (models 3.1.0) and PADLOC 2.0.0 finished on all 217.
+- *Families:* all 105 genera clustered (4,342 species representatives).
+- *Loci:* all 226 IRG loci matched to a called gene. For Bar 1, 44 loci were dropped because their
+  genus has fewer than 5 species representatives, and 4 because they had fewer than 3 matched
+  genes. 178 loci in 70 genera remain, with 3,386 matched genes.
+- *IRGs called defense:* no IRG is itself called part of a defense system.
+
+**Deviation.** DefenseFinder ran with `--db-type gembase`, so that systems cannot span contigs in a
+whole-genome protein file. 2a's windows were single contig pieces and did not need it. The protein
+ids (contig_index) are already in that format.
+
+| Bar | Result | Verdict |
+|---|---|---|
+| 1, fair comparison | 26.5% of IRG loci have a known defense gene within 10 genes, against 9.3% of matched rare genes. R = 2.87, p = 1 × 10⁻⁴ (the smallest possible with 10,000 permutations) | **PASS** |
+| 2, independent lineages | 30 genera in 9 phyla | **PASS** |
+| 3a, recurrent system | Type I restriction–modification in 7 genera; null 95th percentile 5 | **PASS** (narrow) |
+| 3b, recurrent partner | One partner family in 21 genera; null 95th percentile 7 | PASS as computed; see below |
+
+**Stage 1 verdict: behaves like a defense gene (pending Stage 2).**
+
+**Reported with it.**
+- *Secondary definition (PADLOC candidates counted):* R = 2.29, p = 2 × 10⁻⁴, PASS.
+- *Asp-type IRGs:* R = 4.54 (33% vs 7%, 38 genera), p = 5 × 10⁻⁴.
+- *Glu-type IRGs:* R = 1.61 (18% vs 11%, 32 genera), p = 0.09, inconclusive.
+- *Small genera (fewer than 5 representatives):* R = 3.58, p = 0.005.
+
+**What the 3b partner is (descriptive, added after the readout).** The partner family is a short
+GTPase:
+- *Size and motif:* 35 genes, median 216 aa. All carry a P-loop (GxxxxGK[ST]).
+- *Homology:* all match the scored IRGs (33–37% identity over 130–180 aa). In the PDB, its best hits
+  are a mouse IRG (TGTP2) and EngB.
+- *Position:* in all 35 it sits directly next to the IRG, on the same strand, and every one of these
+  IRGs is Asp-type.
+- *Link to defense:* only 8 of these 35 loci have a known defense gene nearby.
+
+So the partner is an IRG-like paralog that the IRG-family exclusion missed, because at about 216 aa
+it fails the 80% coverage rule against full IRGs (about 350 aa). It is therefore not an independent
+defense signature. On the intent of the rule, Bar 3 rests on 3a alone, which passes narrowly. The
+pairing itself is a new descriptive observation: Asp-type bacterial IRGs often come as a two-gene
+unit with a short IRG-like GTPase. Animal IRGs also work in pairs of types, but that parallel is
+speculation.
+
+**Reading.**
+- Against genes that are just as rare in their genus, IRG neighbourhoods still hold about 3× more
+  known defense genes. They do so across 30 genera and 9 phyla. The 2a enrichment is therefore not
+  explained by IRGs being rare genes.
+- The signal comes from Asp-type IRGs. For Glu-type IRGs the result is inconclusive.
+- The specific-system evidence is thin: Type I restriction–modification in 7 genera.
+- Stage 2 (within-species patchiness) is still to run.

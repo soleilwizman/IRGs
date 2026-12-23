@@ -1,0 +1,53 @@
+IRGs in alignment: 226 | sequence mismatches vs prot.fa: 0
+{
+ "B1": {
+  "n_genes": 226,
+  "median_gene": 0.514,
+  "iqr": [
+   0.472,
+   0.55
+  ],
+  "n_genera": 105,
+  "median_of_genus_medians": 0.505,
+  "verdict": "partial agreement"
+ },
+ "B2": {
+  "P3": {
+   "n_genera": 105,
+   "frac": 1.0,
+   "verdict": "PASS",
+   "evo2": "PASS (105/105)"
+  },
+  "P6_analogue": {
+   "n_genera": 105,
+   "frac": 1.0,
+   "verdict": "PASS",
+   "evo2": "PASS narrow (72%, missense cost); 65% in the close-relatives check"
+  },
+  "P4b_conservation": {
+   "irg_genera": 105,
+   "ctrl_genera": 50,
+   "irg_median": 81.6,
+   "ctrl_median": 31.3,
+   "p_one_sided": 2.8516136953128108e-05,
+   "verdict": "PASS",
+   "n_ctrl": 132,
+   "families": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F06"
+   ]
+  },
+  "P4b_evo2_same_controls": {
+   "irg_genera": 105,
+   "ctrl_genera": 50,
+   "irg_median": 65.9,
+   "ctrl_median": 34.7,
+   "p_one_sided": 0.0005147526762149089,
+   "verdict": "PASS",
+   "n_ctrl": 132
+  }
+ }
+}

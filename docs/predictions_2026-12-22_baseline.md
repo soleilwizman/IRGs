@@ -55,3 +55,40 @@ residue counts already known: 220 of 226 IRGs have Asp or Glu at 106.
 **Limitation, stated in advance.** IRG conservation comes from one diverse alignment of 226 genes.
 Control conservation comes from smaller, more uniform family alignments (EF-Tu members are often
 more than 80% identical). Within-gene percentiles reduce this difference but do not remove it.
+
+## Results (added 2026-12-22, after computing)
+
+**B1. Per-residue agreement: partial.** Spearman ρ between Evo 2 certainty and conservation:
+- median of genus medians 0.505 (105 genera);
+- median per gene 0.514, IQR 0.47–0.55 (226 IRGs).
+
+**B2. Key-residue claims: the alignment gives the same verdicts as Evo 2.**
+
+| Claim | Conservation | Evo 2 |
+|---|---|---|
+| P3, GTP-binding motifs ≥ 90th percentile | PASS, 105/105 genera | PASS, 105/105 |
+| P4b, 106 vs controls' Thr + 4 (same 132 controls, 50 genera, F01–F04 and F06) | PASS: IRG 82nd vs controls 31st, p = 2.9 × 10⁻⁵ | PASS: 66th vs 35th, p = 5.1 × 10⁻⁴ |
+| Residue 159 above a typical residue | PASS, 100% of genera (conservation percentile) | PASS narrow, 72% (missense cost); 65% in the close-relatives check |
+
+**Genus medians at the key residues (descriptive).**
+
+| Residue | Evo 2 percentile | Conservation percentile |
+|---|---|---|
+| P-loop K82 | 99.7 | 97.0 |
+| G3 D126 | 98.8 | 99.1 |
+| G3 G129 | 99.2 | 99.1 |
+| T102 column | 86.7 | 78.4 |
+| 106 | 65.9 | 81.6 |
+| 159 | 56.5 | 87.1 |
+
+**Reading.** On every residue claim, the plain alignment reaches the same verdict as Evo 2. At
+106 and 159 it gives the stronger signal. The plan's risk table covers this case: "Evo 2 matches
+the alignment baseline in Experiment 1: a modest result; say so plainly and put the weight on
+Experiment 2." Experiment 1 therefore confirms the conjecture's residue claims by a second
+method. It adds little beyond the alignment.
+
+Per residue, the two methods agree only partly (ρ ≈ 0.5). Without a ground truth, such as a
+mutational scan, the remaining difference cannot be called signal or noise.
+
+The P4b check without EF-Tu and CysN cannot be run on conservation: F03, F04 and F06 together hold
+fewer than 30 genera.

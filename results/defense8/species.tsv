@@ -1,0 +1,12 @@
+species	genus	status	genomes	irg_pos	core_families	irg_spot_support	irg_spot_informative	irg_spot_d	control_d_median	u	n_controls	widened	irg_pos_spot_defense_other_than_irg
+s__Acinetobacter baumannii	g__Acinetobacter	qualifies	309	9	2899	6/9 IRG+ genomes	274	0.0109	0.0	0.9963	2733	False	1.0
+s__Acinetobacter oleivorans	g__Acinetobacter	qualifies	40	1	3174	1/1 IRG+ genomes	38	0.0263	0.0	0.8438	16	False	1.0
+s__Acinetobacter pittii	g__Acinetobacter	no IRG spot defined (IRG not flanked by core genes)	303	3	2852								
+s__Aeromonas dhakensis	g__Aeromonas	qualifies	240	1	3760	1/1 IRG+ genomes	216	0.1343	0.1001	0.5625	16	False	0.0
+s__Aeromonas hydrophila	g__Aeromonas	qualifies	302	2	3645	2/2 IRG+ genomes	281	0.2491	0.0	0.7941	34	False	0.0
+s__Aeromonas rivipollensis	g__Aeromonas	qualifies	51	1	3479	1/1 IRG+ genomes	43	0.3488	0.0	0.8966	29	False	0.0
+s__Aeromonas veronii	g__Aeromonas	qualifies	301	1	3341	1/1 IRG+ genomes	271	0.3284	0.0	0.9167	60	False	0.0
+s__Capnocytophaga gingivalis	g__Capnocytophaga	qualifies	14	1	1607	1/1 IRG+ genomes	13	0.1538	0.0	0.9062	16	False	0.0
+s__Comamonas acidovorans	g__Comamonas	qualifies	45	1	4351	1/1 IRG+ genomes	39	0.1282	0.0	0.957	93	False	0.0
+s__Phascolarctobacterium_A succinatutens_B	g__Phascolarctobacterium_A	qualifies	44	4	1570	2/4 IRG+ genomes	35	0.0286	0.0	0.9937	1419	False	0.0
+s__Sutcliffiella_A horikoshii_C	g__Sutcliffiella_A	no IRG spot defined (IRG not flanked by core genes)	12	2	3495								

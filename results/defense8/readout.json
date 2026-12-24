@@ -1,0 +1,622 @@
+{
+ "species_total": 11,
+ "qualifying": 9,
+ "dropped": {
+  "s__Acinetobacter pittii": "no IRG spot defined (IRG not flanked by core genes)",
+  "s__Sutcliffiella_A horikoshii_C": "no IRG spot defined (IRG not flanked by core genes)"
+ },
+ "U": 0.8741,
+ "p": 9.999000099990002e-05,
+ "verdict": "Hotspot supported",
+ "ratio_d": 2.634,
+ "leave_one_genus_out_U": {
+  "g__Acinetobacter": 0.861,
+  "g__Aeromonas": 0.9394,
+  "g__Capnocytophaga": 0.8701,
+  "g__Comamonas": 0.8637,
+  "g__Phascolarctobacterium_A": 0.8591
+ },
+ "species": [
+  {
+   "species": "s__Acinetobacter baumannii",
+   "genomes": 309,
+   "irg_pos": 9,
+   "core_families": 2899,
+   "spots": 5182,
+   "irg_spot_support": "6/9 IRG+ genomes",
+   "other_irg_spots": [
+    1
+   ],
+   "irg_spot_informative": 274,
+   "irg_spot_d": 0.0109,
+   "irg_spot_a": 0.073,
+   "irg_spot_m": 0.45,
+   "n_controls": 2733,
+   "widened": false,
+   "eligible_spots": 2881,
+   "status": "qualifies",
+   "u": 0.9963,
+   "control_d_median": 0.0,
+   "control_d_mean": 0.0001,
+   "irg_pos_spot_defense_other_than_irg": 1.0,
+   "irg_pos_with_spot": 6,
+   "systems_at_irg_spot_in_irg_neg": [
+    [
+     "DF:McrBC",
+     2
+    ],
+    [
+     "DF:Septu",
+     1
+    ],
+    [
+     "PL:septu_type_I",
+     1
+    ],
+    [
+     "PL:RM_type_II",
+     1
+    ]
+   ],
+   "systems_near_irg_in_irg_pos": [
+    [
+     "DF:McrBC",
+     14
+    ],
+    [
+     "PL:RM_type_II",
+     9
+    ],
+    [
+     "DF:RM_Type_II",
+     8
+    ],
+    [
+     "DF:RM_Type_IIG",
+     6
+    ],
+    [
+     "DF:CoCoNut",
+     4
+    ],
+    [
+     "PL:RM_type_IIG",
+     3
+    ],
+    [
+     "DF:dGTPase",
+     2
+    ],
+    [
+     "PL:dXTPase",
+     2
+    ],
+    [
+     "DF:GmrSD_RM_Type_IV",
+     2
+    ]
+   ],
+   "shared_systems": [
+    "DF:McrBC",
+    "PL:RM_type_II"
+   ],
+   "genus": "g__Acinetobacter"
+  },
+  {
+   "species": "s__Acinetobacter oleivorans",
+   "genomes": 40,
+   "irg_pos": 1,
+   "core_families": 3174,
+   "spots": 3353,
+   "irg_spot_support": "1/1 IRG+ genomes",
+   "other_irg_spots": [],
+   "irg_spot_informative": 38,
+   "irg_spot_d": 0.0263,
+   "irg_spot_a": 0.6053,
+   "irg_spot_m": 1.53,
+   "n_controls": 16,
+   "widened": false,
+   "eligible_spots": 3164,
+   "status": "qualifies",
+   "u": 0.8438,
+   "control_d_median": 0.0,
+   "control_d_mean": 0.0114,
+   "irg_pos_spot_defense_other_than_irg": 1.0,
+   "irg_pos_with_spot": 1,
+   "systems_at_irg_spot_in_irg_neg": [
+    [
+     "DF:Septu",
+     1
+    ],
+    [
+     "PL:septu_type_I",
+     1
+    ]
+   ],
+   "systems_near_irg_in_irg_pos": [
+    [
+     "DF:RM_Type_II",
+     2
+    ]
+   ],
+   "shared_systems": [],
+   "genus": "g__Acinetobacter"
+  },
+  {
+   "species": "s__Acinetobacter pittii",
+   "genomes": 303,
+   "irg_pos": 3,
+   "core_families": 2852,
+   "spots": 5046,
+   "status": "no IRG spot defined (IRG not flanked by core genes)",
+   "genus": "g__Acinetobacter"
+  },
+  {
+   "species": "s__Aeromonas dhakensis",
+   "genomes": 240,
+   "irg_pos": 1,
+   "core_families": 3760,
+   "spots": 5725,
+   "irg_spot_support": "1/1 IRG+ genomes",
+   "other_irg_spots": [],
+   "irg_spot_informative": 216,
+   "irg_spot_d": 0.1343,
+   "irg_spot_a": 1.0,
+   "irg_spot_m": 4.25,
+   "n_controls": 16,
+   "widened": false,
+   "eligible_spots": 3746,
+   "status": "qualifies",
+   "u": 0.5625,
+   "control_d_median": 0.1001,
+   "control_d_mean": 0.1576,
+   "irg_pos_spot_defense_other_than_irg": 0.0,
+   "irg_pos_with_spot": 1,
+   "systems_at_irg_spot_in_irg_neg": [
+    [
+     "DF:Rugutis",
+     7
+    ],
+    [
+     "DF:DS-12B",
+     5
+    ],
+    [
+     "PL:PD-T4-6",
+     4
+    ],
+    [
+     "DF:Gabija",
+     4
+    ],
+    [
+     "PL:gabija",
+     4
+    ],
+    [
+     "DF:PD-T7-1",
+     2
+    ],
+    [
+     "PL:PD-T7-1or5",
+     2
+    ],
+    [
+     "PL:hachiman_type_I",
+     2
+    ],
+    [
+     "PL:dsr1",
+     2
+    ],
+    [
+     "DF:Dsr",
+     2
+    ],
+    [
+     "DF:AbiO",
+     1
+    ],
+    [
+     "PL:AbiO-Nhi_family",
+     1
+    ]
+   ],
+   "systems_near_irg_in_irg_pos": [
+    [
+     "DF:Belisama",
+     1
+    ]
+   ],
+   "shared_systems": [],
+   "genus": "g__Aeromonas"
+  },
+  {
+   "species": "s__Aeromonas hydrophila",
+   "genomes": 302,
+   "irg_pos": 2,
+   "core_families": 3645,
+   "spots": 7036,
+   "irg_spot_support": "2/2 IRG+ genomes",
+   "other_irg_spots": [],
+   "irg_spot_informative": 281,
+   "irg_spot_d": 0.2491,
+   "irg_spot_a": 1.0,
+   "irg_spot_m": 3.41,
+   "n_controls": 34,
+   "widened": false,
+   "eligible_spots": 3633,
+   "status": "qualifies",
+   "u": 0.7941,
+   "control_d_median": 0.0,
+   "control_d_mean": 0.1083,
+   "irg_pos_spot_defense_other_than_irg": 0.0,
+   "irg_pos_with_spot": 2,
+   "systems_at_irg_spot_in_irg_neg": [
+    [
+     "DF:Other_Type_IV",
+     13
+    ],
+    [
+     "DF:Paris",
+     13
+    ],
+    [
+     "PL:shedu",
+     12
+    ],
+    [
+     "DF:Shedu",
+     12
+    ],
+    [
+     "PL:Paris_fused",
+     8
+    ],
+    [
+     "PL:dsr1",
+     6
+    ],
+    [
+     "DF:Dsr",
+     6
+    ],
+    [
+     "DF:AbiU",
+     4
+    ],
+    [
+     "DF:Rugutis",
+     4
+    ],
+    [
+     "DF:DS-12B",
+     3
+    ],
+    [
+     "DF:Septu",
+     3
+    ],
+    [
+     "PL:septu_type_I",
+     3
+    ]
+   ],
+   "systems_near_irg_in_irg_pos": [
+    [
+     "DF:Belisama",
+     2
+    ]
+   ],
+   "shared_systems": [],
+   "genus": "g__Aeromonas"
+  },
+  {
+   "species": "s__Aeromonas rivipollensis",
+   "genomes": 51,
+   "irg_pos": 1,
+   "core_families": 3479,
+   "spots": 4411,
+   "irg_spot_support": "1/1 IRG+ genomes",
+   "other_irg_spots": [],
+   "irg_spot_informative": 43,
+   "irg_spot_d": 0.3488,
+   "irg_spot_a": 1.0,
+   "irg_spot_m": 3.93,
+   "n_controls": 29,
+   "widened": false,
+   "eligible_spots": 3465,
+   "status": "qualifies",
+   "u": 0.8966,
+   "control_d_median": 0.0,
+   "control_d_mean": 0.1225,
+   "irg_pos_spot_defense_other_than_irg": 0.0,
+   "irg_pos_with_spot": 1,
+   "systems_at_irg_spot_in_irg_neg": [
+    [
+     "DF:NLR",
+     3
+    ],
+    [
+     "DF:Paris",
+     3
+    ],
+    [
+     "PL:DRT_class_I",
+     2
+    ],
+    [
+     "DF:AbiP2",
+     2
+    ],
+    [
+     "DF:Lamassu-Fam",
+     2
+    ],
+    [
+     "DF:Hailong",
+     2
+    ],
+    [
+     "DF:DRT-like_UG",
+     1
+    ],
+    [
+     "PL:Paris",
+     1
+    ],
+    [
+     "DF:Detocs",
+     1
+    ],
+    [
+     "PL:Lamassu_Family",
+     1
+    ],
+    [
+     "DF:Septu",
+     1
+    ],
+    [
+     "PL:septu_type_I",
+     1
+    ]
+   ],
+   "systems_near_irg_in_irg_pos": [],
+   "shared_systems": [],
+   "genus": "g__Aeromonas"
+  },
+  {
+   "species": "s__Aeromonas veronii",
+   "genomes": 301,
+   "irg_pos": 1,
+   "core_families": 3341,
+   "spots": 6860,
+   "irg_spot_support": "1/1 IRG+ genomes",
+   "other_irg_spots": [],
+   "irg_spot_informative": 271,
+   "irg_spot_d": 0.3284,
+   "irg_spot_a": 0.9963,
+   "irg_spot_m": 2.2,
+   "n_controls": 60,
+   "widened": false,
+   "eligible_spots": 3324,
+   "status": "qualifies",
+   "u": 0.9167,
+   "control_d_median": 0.0,
+   "control_d_mean": 0.0817,
+   "irg_pos_spot_defense_other_than_irg": 0.0,
+   "irg_pos_with_spot": 1,
+   "systems_at_irg_spot_in_irg_neg": [
+    [
+     "DF:Paris",
+     14
+    ],
+    [
+     "PL:hachiman_type_I",
+     9
+    ],
+    [
+     "DF:Retron",
+     8
+    ],
+    [
+     "DF:Lamassu-Fam",
+     8
+    ],
+    [
+     "DF:Hachiman",
+     8
+    ],
+    [
+     "PL:Lamassu_Family",
+     7
+    ],
+    [
+     "PL:septu_type_I",
+     6
+    ],
+    [
+     "DF:Septu",
+     5
+    ],
+    [
+     "PL:DRT_class_I",
+     4
+    ],
+    [
+     "DF:AbiP2",
+     4
+    ],
+    [
+     "PL:retron_III-A",
+     4
+    ],
+    [
+     "PL:AbiU",
+     4
+    ]
+   ],
+   "systems_near_irg_in_irg_pos": [],
+   "shared_systems": [],
+   "genus": "g__Aeromonas"
+  },
+  {
+   "species": "s__Capnocytophaga gingivalis",
+   "genomes": 14,
+   "irg_pos": 1,
+   "core_families": 1607,
+   "spots": 1676,
+   "irg_spot_support": "1/1 IRG+ genomes",
+   "other_irg_spots": [],
+   "irg_spot_informative": 13,
+   "irg_spot_d": 0.1538,
+   "irg_spot_a": 0.3846,
+   "irg_spot_m": 1.38,
+   "n_controls": 16,
+   "widened": false,
+   "eligible_spots": 1581,
+   "status": "qualifies",
+   "u": 0.9062,
+   "control_d_median": 0.0,
+   "control_d_mean": 0.0315,
+   "irg_pos_spot_defense_other_than_irg": 0.0,
+   "irg_pos_with_spot": 1,
+   "systems_at_irg_spot_in_irg_neg": [
+    [
+     "DF:RM_Type_IIG",
+     1
+    ],
+    [
+     "PL:RM_type_IIG",
+     1
+    ],
+    [
+     "DF:Eleos",
+     1
+    ],
+    [
+     "PL:Dynamins",
+     1
+    ]
+   ],
+   "systems_near_irg_in_irg_pos": [],
+   "shared_systems": [],
+   "genus": "g__Capnocytophaga"
+  },
+  {
+   "species": "s__Comamonas acidovorans",
+   "genomes": 45,
+   "irg_pos": 1,
+   "core_families": 4351,
+   "spots": 5059,
+   "irg_spot_support": "1/1 IRG+ genomes",
+   "other_irg_spots": [],
+   "irg_spot_informative": 39,
+   "irg_spot_d": 0.1282,
+   "irg_spot_a": 1.0,
+   "irg_spot_m": 4.38,
+   "n_controls": 93,
+   "widened": false,
+   "eligible_spots": 4348,
+   "status": "qualifies",
+   "u": 0.957,
+   "control_d_median": 0.0,
+   "control_d_mean": 0.0209,
+   "irg_pos_spot_defense_other_than_irg": 0.0,
+   "irg_pos_with_spot": 1,
+   "systems_at_irg_spot_in_irg_neg": [
+    [
+     "DF:CBASS",
+     2
+    ],
+    [
+     "DF:Septu",
+     1
+    ],
+    [
+     "PL:septu_type_I",
+     1
+    ],
+    [
+     "DF:GAPS1",
+     1
+    ],
+    [
+     "PL:cbass_type_I",
+     1
+    ],
+    [
+     "PL:cbass_other",
+     1
+    ],
+    [
+     "DF:DS-20",
+     1
+    ]
+   ],
+   "systems_near_irg_in_irg_pos": [],
+   "shared_systems": [],
+   "genus": "g__Comamonas"
+  },
+  {
+   "species": "s__Phascolarctobacterium_A succinatutens_B",
+   "genomes": 44,
+   "irg_pos": 4,
+   "core_families": 1570,
+   "spots": 1676,
+   "irg_spot_support": "2/4 IRG+ genomes",
+   "other_irg_spots": [
+    1
+   ],
+   "irg_spot_informative": 35,
+   "irg_spot_d": 0.0286,
+   "irg_spot_a": 0.1429,
+   "irg_spot_m": 0.74,
+   "n_controls": 1419,
+   "widened": false,
+   "eligible_spots": 1556,
+   "status": "qualifies",
+   "u": 0.9937,
+   "control_d_median": 0.0,
+   "control_d_mean": 0.0006,
+   "irg_pos_spot_defense_other_than_irg": 0.0,
+   "irg_pos_with_spot": 2,
+   "systems_at_irg_spot_in_irg_neg": [
+    [
+     "DF:Cas",
+     1
+    ],
+    [
+     "PL:cas_type_other",
+     1
+    ],
+    [
+     "PL:cas_adaptation",
+     1
+    ]
+   ],
+   "systems_near_irg_in_irg_pos": [
+    [
+     "PL:AbiD",
+     2
+    ],
+    [
+     "DF:AbiD",
+     2
+    ]
+   ],
+   "shared_systems": [],
+   "genus": "g__Phascolarctobacterium_A"
+  },
+  {
+   "species": "s__Sutcliffiella_A horikoshii_C",
+   "genomes": 12,
+   "irg_pos": 2,
+   "core_families": 3495,
+   "spots": 3710,
+   "status": "no IRG spot defined (IRG not flanked by core genes)",
+   "genus": "g__Sutcliffiella_A"
+  }
+ ]
+}

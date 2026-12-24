@@ -209,3 +209,19 @@ not several.
 - The verdict thresholds are unchanged, applied to U_units, with **Underpowered** if fewer than 5 units.
 
 **Reported with it.** The identity between the IRGs of linked species.
+
+### A20b result (run 2026-12-24, `scripts/defense8_locus.py`, `results/defense8/locus.json`)
+
+**Links.** Two pairs of species share an IRG locus, both in *Aeromonas*:
+- *A. dhakensis* with *A. hydrophila*: their IRGs are 99.1% identical.
+- *A. rivipollensis* with *A. veronii*: 84.6% identical.
+
+That gives **7 units**.
+
+**Re-score.** U_units = **0.897**, p = **0.0001**. **Verdict: Hotspot supported** (unchanged).
+
+**Reported with it.**
+- The *Acinetobacter baumannii* and *A. oleivorans* IRGs are 95.5% identical but sit at different loci.
+- The *A. hydrophila* and *Comamonas acidovorans* IRGs are 77.7% identical, although the species are in
+  different classes (Gamma- and Betaproteobacteria).
+- Near-identical IRGs at different loci and in distant hosts point to recent horizontal transfer.

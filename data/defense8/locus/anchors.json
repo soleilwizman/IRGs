@@ -1,0 +1,81 @@
+{
+ "anchors": {
+  "s__Acinetobacter baumannii": [
+   "GCF_018863375.1|NZ_JAHKRZ010000004.1_55",
+   "GCF_039568565.1|NZ_JAYDQP010000004.1_131"
+  ],
+  "s__Acinetobacter oleivorans": [
+   "GCF_051989105.1|NZ_CP196971.1_3547",
+   "GCF_051989105.1|NZ_CP196971.1_3549"
+  ],
+  "s__Aeromonas dhakensis": [
+   "GCF_051920285.1|NZ_JBQBDC010000001.1_3572",
+   "GCF_963892265.1|NZ_CAWPXL010000015.1_60"
+  ],
+  "s__Aeromonas hydrophila": [
+   "GCA_019742455.1|VHIX01000003.1_1166",
+   "GCF_035202155.1|NZ_JAPECL010000016.1_44"
+  ],
+  "s__Aeromonas rivipollensis": [
+   "GCF_003015165.1|NZ_CP027856.1_1975",
+   "GCF_963888535.1|NZ_CAWPJG010000001.1_3047"
+  ],
+  "s__Aeromonas veronii": [
+   "GCA_016902715.1|CP070206.1_3074",
+   "GCF_050431805.1|NZ_JBMKBR010000004.1_256"
+  ],
+  "s__Capnocytophaga gingivalis": [
+   "GCF_965246285.1|NZ_CBDFDI010000004.1_62",
+   "GCF_965246285.1|NZ_CBDFDI010000004.1_67"
+  ],
+  "s__Comamonas acidovorans": [
+   "GCA_013423845.1|CP058970.1_2866",
+   "GCF_020523835.1|NZ_JAJALJ010000001.1_2043"
+  ],
+  "s__Phascolarctobacterium_A succinatutens_B": [
+   "GCF_037230145.1|NZ_JAXUWF010000007.1_3",
+   "GCF_958367505.1|NZ_CATXFH010000016.1_36"
+  ]
+ },
+ "irg_pos": {
+  "s__Acinetobacter baumannii": [
+   "GCF_001721705.1",
+   "GCF_002573725.1",
+   "GCF_027257515.1",
+   "GCF_029847955.1",
+   "GCF_040444485.1",
+   "GCF_045065395.1",
+   "GCF_045790385.1",
+   "GCF_048147165.1",
+   "GCF_048150425.1"
+  ],
+  "s__Acinetobacter oleivorans": [
+   "GCF_003053305.1"
+  ],
+  "s__Aeromonas dhakensis": [
+   "GCF_040670745.1"
+  ],
+  "s__Aeromonas hydrophila": [
+   "GCF_035202515.1",
+   "GCF_046089125.1"
+  ],
+  "s__Aeromonas rivipollensis": [
+   "GCF_046079545.1"
+  ],
+  "s__Aeromonas veronii": [
+   "GCF_021608665.1"
+  ],
+  "s__Capnocytophaga gingivalis": [
+   "GCA_050232755.1"
+  ],
+  "s__Comamonas acidovorans": [
+   "GCF_022117555.1"
+  ],
+  "s__Phascolarctobacterium_A succinatutens_B": [
+   "GCF_048510675.1",
+   "GCF_958452485.1",
+   "GCF_958453765.1",
+   "GCF_959018965.1"
+  ]
+ }
+}

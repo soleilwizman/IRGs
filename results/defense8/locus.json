@@ -1,0 +1,106 @@
+{
+ "units": [
+  [
+   "s__Aeromonas dhakensis",
+   "s__Aeromonas hydrophila"
+  ],
+  [
+   "s__Aeromonas rivipollensis",
+   "s__Aeromonas veronii"
+  ],
+  [
+   "s__Acinetobacter baumannii"
+  ],
+  [
+   "s__Acinetobacter oleivorans"
+  ],
+  [
+   "s__Capnocytophaga gingivalis"
+  ],
+  [
+   "s__Comamonas acidovorans"
+  ],
+  [
+   "s__Phascolarctobacterium_A succinatutens_B"
+  ]
+ ],
+ "n_units": 7,
+ "links": [
+  [
+   "s__Aeromonas dhakensis",
+   "s__Aeromonas hydrophila"
+  ],
+  [
+   "s__Aeromonas rivipollensis",
+   "s__Aeromonas veronii"
+  ]
+ ],
+ "link_genomes": [
+  [
+   "s__Aeromonas hydrophila",
+   "s__Aeromonas dhakensis",
+   "GCF_040670745.1"
+  ],
+  [
+   "s__Aeromonas rivipollensis",
+   "s__Aeromonas veronii",
+   "GCF_021608665.1"
+  ]
+ ],
+ "U_units": 0.8974,
+ "p": 9.999000099990002e-05,
+ "verdict": "Hotspot supported",
+ "u_by_species": {
+  "s__Acinetobacter baumannii": 0.9963,
+  "s__Acinetobacter oleivorans": 0.8438,
+  "s__Aeromonas dhakensis": 0.5625,
+  "s__Aeromonas hydrophila": 0.7941,
+  "s__Aeromonas rivipollensis": 0.8966,
+  "s__Aeromonas veronii": 0.9167,
+  "s__Capnocytophaga gingivalis": 0.9062,
+  "s__Comamonas acidovorans": 0.957,
+  "s__Phascolarctobacterium_A succinatutens_B": 0.9937
+ },
+ "irg_identity_linked": {
+  "s__Aeromonas dhakensis / s__Aeromonas hydrophila": 0.991,
+  "s__Aeromonas rivipollensis / s__Aeromonas veronii": 0.846
+ },
+ "irg_identity_all_pairs": {
+  "s__Aeromonas dhakensis / s__Aeromonas hydrophila": 0.991,
+  "s__Acinetobacter baumannii / s__Acinetobacter oleivorans": 0.955,
+  "s__Aeromonas rivipollensis / s__Aeromonas veronii": 0.846,
+  "s__Aeromonas hydrophila / s__Comamonas acidovorans": 0.777,
+  "s__Aeromonas dhakensis / s__Comamonas acidovorans": 0.777,
+  "s__Aeromonas veronii / s__Capnocytophaga gingivalis": 0.462,
+  "s__Aeromonas rivipollensis / s__Capnocytophaga gingivalis": 0.46,
+  "s__Aeromonas hydrophila / s__Phascolarctobacterium_A succinatutens_B": 0.42,
+  "s__Acinetobacter baumannii / s__Aeromonas rivipollensis": 0.42,
+  "s__Aeromonas dhakensis / s__Phascolarctobacterium_A succinatutens_B": 0.42,
+  "s__Acinetobacter baumannii / s__Capnocytophaga gingivalis": 0.419,
+  "s__Comamonas acidovorans / s__Phascolarctobacterium_A succinatutens_B": 0.417,
+  "s__Acinetobacter oleivorans / s__Aeromonas rivipollensis": 0.415,
+  "s__Acinetobacter oleivorans / s__Capnocytophaga gingivalis": 0.41,
+  "s__Acinetobacter baumannii / s__Aeromonas veronii": 0.402,
+  "s__Acinetobacter oleivorans / s__Aeromonas veronii": 0.396,
+  "s__Aeromonas hydrophila / s__Capnocytophaga gingivalis": 0.372,
+  "s__Aeromonas dhakensis / s__Capnocytophaga gingivalis": 0.372,
+  "s__Aeromonas rivipollensis / s__Comamonas acidovorans": 0.367,
+  "s__Aeromonas veronii / s__Comamonas acidovorans": 0.364,
+  "s__Acinetobacter baumannii / s__Comamonas acidovorans": 0.364,
+  "s__Capnocytophaga gingivalis / s__Comamonas acidovorans": 0.361,
+  "s__Aeromonas hydrophila / s__Aeromonas veronii": 0.349,
+  "s__Aeromonas dhakensis / s__Aeromonas veronii": 0.349,
+  "s__Acinetobacter oleivorans / s__Comamonas acidovorans": 0.349,
+  "s__Acinetobacter baumannii / s__Aeromonas hydrophila": 0.344,
+  "s__Aeromonas veronii / s__Phascolarctobacterium_A succinatutens_B": 0.344,
+  "s__Acinetobacter baumannii / s__Aeromonas dhakensis": 0.344,
+  "s__Acinetobacter oleivorans / s__Aeromonas hydrophila": 0.338,
+  "s__Acinetobacter oleivorans / s__Aeromonas dhakensis": 0.338,
+  "s__Aeromonas rivipollensis / s__Phascolarctobacterium_A succinatutens_B": 0.335,
+  "s__Aeromonas dhakensis / s__Aeromonas rivipollensis": 0.334,
+  "s__Capnocytophaga gingivalis / s__Phascolarctobacterium_A succinatutens_B": 0.333,
+  "s__Aeromonas hydrophila / s__Aeromonas rivipollensis": 0.331,
+  "s__Acinetobacter baumannii / s__Phascolarctobacterium_A succinatutens_B": 0.327,
+  "s__Acinetobacter oleivorans / s__Phascolarctobacterium_A succinatutens_B": 0.327
+ }
+}

@@ -189,3 +189,23 @@ genomes, and at least 10 matched control spots.
 systems instead. Known defense genes show this pattern and ordinary rare genes mostly do not. This is the
 strongest evidence in this project that bacterial IRGs belong to the defense-gene repertoire. It is still
 computational: it shows where IRGs live, not what they do.
+
+## A20b. Are the IRG spots of different species the same locus? (written 2026-12-24, before computing)
+
+**Why.** If several species' IRG spots descend from one ancestral locus, those species count as one hotspot,
+not several.
+
+**Rule.**
+- *Same locus:* species A and B (any genera) share a locus if both of A's IRG-spot anchor proteins have their
+  best hit in one of B's IRG+ genomes within 30 genes of an IRG of B, or the same with A and B swapped.
+  - The anchor proteins are the representative sequences of A's two anchor families.
+  - A best hit must have ≥ 40% identity over ≥ 80% of the anchor (MMseqs2 easy-search, default sensitivity).
+- *Units:* species linked this way form connected groups. Each group is one unit.
+
+**Re-scored statistic.**
+- U_units = the mean over units of the mean u of the unit's species.
+- The null is the same as before: one pseudo-focal draw per species, averaged within a unit and then across
+  units, over 10,000 draws.
+- The verdict thresholds are unchanged, applied to U_units, with **Underpowered** if fewer than 5 units.
+
+**Reported with it.** The identity between the IRGs of linked species.

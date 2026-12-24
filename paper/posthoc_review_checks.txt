@@ -1,0 +1,17 @@
+pooled all: 0.152 vs 0.074, ratio 2.04, loci 178
+pooled Asp: 0.220 vs 0.061, ratio 3.59, loci 82
+pooled Glu: 0.100 vs 0.087, ratio 1.15, loci 90
+window a±0.15 m×2: species 9, U 0.850, p 0.0001, occupancy ratio 2.54, fewest controls 16
+window a±0.15 m×1.5: species 9, U 0.844, p 0.0002, occupancy ratio 2.54, fewest controls 8
+window a±0.15 m×1.25: species 9, U 0.809, p 0.0008, occupancy ratio 2.11, fewest controls 5
+window a±0.1 m×2: species 9, U 0.845, p 0.0001, occupancy ratio 2.47, fewest controls 11
+window a±0.1 m×1.5: species 9, U 0.829, p 0.0002, occupancy ratio 2.37, fewest controls 8
+window a±0.1 m×1.25: species 9, U 0.784, p 0.0020, occupancy ratio 2.02, fewest controls 3
+window a±0.05 m×2: species 9, U 0.826, p 0.0005, occupancy ratio 2.30, fewest controls 5
+window a±0.05 m×1.5: species 9, U 0.789, p 0.0011, occupancy ratio 2.09, fewest controls 3
+window a±0.05 m×1.25: species 8, U 0.714, p 0.0245, occupancy ratio 1.66, fewest controls 4
+nearest 10 controls: species 9, U 0.822, p 0.0007, occupancy ratio 2.14, fewest controls 10
+nearest 20 controls: species 9, U 0.829, p 0.0002, occupancy ratio 2.01, fewest controls 16
+nearest 50 controls: species 9, U 0.847, p 0.0001, occupancy ratio 2.46, fewest controls 16
+hotspot mean u, Asp-type species: 0.83 (4 species)
+hotspot mean u, Glu-type species: 0.91 (5 species)

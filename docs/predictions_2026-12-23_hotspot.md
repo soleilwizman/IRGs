@@ -114,3 +114,78 @@ genomes, and at least 10 matched control spots.
   - Restriction–modification type II/IIG genes sit within 10 genes of the IRG in 3 *Acinetobacter* species.
   - Belisama sits next to the IRG in 2 *Aeromonas* species.
   - Those are IRG+ genomes; this test scores only IRG− genomes.
+
+---
+
+## Result (run 2026-12-23, `scripts/defense8_analyze.py`, `results/defense8/readout.json`, `species.tsv`)
+
+**Runs.**
+- *Downloads:* 8,545 of 8,546 genomes. *Gene calls:* all 8,545.
+- *Working set:* 1,661 genomes in 11 species, with DefenseFinder, PADLOC and the pangenome done for all.
+- *Out before scoring:* the 3 *Acidaminococcus* species, where every genome carries an IRG.
+- *Out by the rules:* 2 species whose IRG is not flanked by core genes within 30 genes (*A. pittii*,
+  *Sutcliffiella_A horikoshii_C*).
+- **9 species qualify.**
+
+| Species | Genomes (IRG+) | Informative IRG− | d at IRG spot | Control d (median) | Controls | u |
+|---|---|---|---|---|---|---|
+| *Acinetobacter baumannii* | 309 (9) | 274 | 0.011 | 0.000 | 2,733 | 0.996 |
+| *Acinetobacter oleivorans* | 40 (1) | 38 | 0.026 | 0.000 | 16 | 0.844 |
+| *Aeromonas dhakensis* | 240 (1) | 216 | 0.134 | 0.100 | 16 | 0.563 |
+| *Aeromonas hydrophila* | 302 (2) | 281 | 0.249 | 0.000 | 34 | 0.794 |
+| *Aeromonas rivipollensis* | 51 (1) | 43 | 0.349 | 0.000 | 29 | 0.897 |
+| *Aeromonas veronii* | 301 (1) | 271 | 0.328 | 0.000 | 60 | 0.917 |
+| *Capnocytophaga gingivalis* | 14 (1) | 13 | 0.154 | 0.000 | 16 | 0.906 |
+| *Comamonas acidovorans* | 45 (1) | 39 | 0.128 | 0.000 | 93 | 0.957 |
+| *Phascolarctobacterium_A succinatutens_B* | 44 (4) | 35 | 0.029 | 0.000 | 1,419 | 0.994 |
+
+**Primary:** U = **0.874**, p = **0.0001** (10,000 draws), 9 species. **Verdict: Hotspot supported.**
+
+**Reported with it.**
+- *Effect size:* the mean d at the IRG spot is 2.6 times the mean d of the matched controls.
+- *Leave one genus out:* U ranges from 0.859 (without *Phascolarctobacterium_A*) to 0.939 (without
+  *Aeromonas*).
+- *Defense systems at the IRG spot in IRG− genomes:*
+  - *Aeromonas*: Paris, Shedu, Hachiman, Lamassu, Retron, Septu, Gabija, Rugutis, Dsr, NLR and type IV
+    restriction.
+  - *A. baumannii*: McrBC, Septu and RM type II.
+  - *Comamonas*: CBASS and Septu.
+  - *Capnocytophaga*: one genome with RM type IIG and Eleos, a dynamin-family defense protein.
+  - *Phascolarctobacterium_A*: one genome with CRISPR-Cas.
+- *Shared with the IRG's own neighbours:* only in *A. baumannii*.
+  - In all 6 IRG+ genomes with the spot, the IRG sits there with McrBC and RM type II, so it rides in a
+    restriction cassette.
+  - Two of the 3 IRG− genomes with defense at the spot carry McrBC.
+  - In the other species the IRG+ genomes have no other defense gene at the spot: the IRG fills the slot that
+    other strains fill with other systems.
+
+**Caveats.**
+- *Species are not independent:* 6 of the 9 are in *Acinetobacter* or *Aeromonas*.
+- *Thin definitions:* in 6 species the IRG spot rests on one IRG+ genome.
+- *Rank, not size:* u ranks without regard to how big the effect is. In *A. baumannii* and
+  *Phascolarctobacterium_A* the spot is almost always empty. Their u near 1 rests on 3 and 1 IRG− genomes with
+  defense there, against controls that almost never have any.
+
+## Checks (post hoc, not pre-registered; `scripts/defense8_checks.py`, `results/defense8/checks.json`)
+
+**A. Misclassified IRG−?**
+- In none of the 215 IRG− genomes with defense at the IRG spot does the spot hold an IRG fragment: no IIGP
+  hit ≥ 20 bits and no member of an IRG's pangenome family.
+- U is unchanged (0.874).
+
+**B. Is any rare gene's spot like this?**
+- *Comparison set:* the spots of other accessory families in the same prevalence band as the IRG, which
+  exclude defense genes, the IRG family and anything at the IRG spot. Up to 200 per species; 47–98 were
+  scorable.
+- *How they score:* the same way as the IRG spot, with d taken in genomes lacking the family and the same
+  matched controls.
+- *Rare non-defense genes:* mean u 0.53–0.66 per species. Spots of rare genes are only mildly defense-rich.
+- *The IRG spot:* at the 81st percentile of those spots on average (V = 0.81, p = 0.0007 by the same
+  pseudo-focal draws).
+- *Positive control, rare defense-gene families:* mean u 0.71–0.85 per species. The IRG (U 0.874) scores like
+  a defense gene, not like an ordinary rare gene.
+
+**Plain reading.** Within a species, when a strain lacks the IRG, the IRG's spot often holds other defense
+systems instead. Known defense genes show this pattern and ordinary rare genes mostly do not. This is the
+strongest evidence in this project that bacterial IRGs belong to the defense-gene repertoire. It is still
+computational: it shows where IRGs live, not what they do.

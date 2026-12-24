@@ -1,0 +1,818 @@
+{
+ "summary": {
+  "note": "post hoc checks, not pre-registered",
+  "A_U_without_fragment_genomes": 0.8740915341842089,
+  "A_species_with_fragments": {
+   "s__Acinetobacter baumannii": 0,
+   "s__Acinetobacter oleivorans": 0,
+   "s__Aeromonas dhakensis": 0,
+   "s__Aeromonas hydrophila": 0,
+   "s__Aeromonas rivipollensis": 0,
+   "s__Aeromonas veronii": 0,
+   "s__Capnocytophaga gingivalis": 0,
+   "s__Comamonas acidovorans": 0,
+   "s__Phascolarctobacterium_A succinatutens_B": 0
+  },
+  "B_V_irg_percentile_among_rare_gene_spots": 0.8085133150115208,
+  "B_p": 0.0006999300069993001,
+  "B_species": 9,
+  "rare_nondefense_u_mean_by_species": {
+   "s__Acinetobacter baumannii": 0.5696169171333443,
+   "s__Acinetobacter oleivorans": 0.6593243155899431,
+   "s__Aeromonas dhakensis": 0.6341377849975194,
+   "s__Aeromonas hydrophila": 0.5769470788231484,
+   "s__Aeromonas rivipollensis": 0.5485265214967205,
+   "s__Aeromonas veronii": 0.5771986760845399,
+   "s__Capnocytophaga gingivalis": 0.5285410849179504,
+   "s__Comamonas acidovorans": 0.5436307516149713,
+   "s__Phascolarctobacterium_A succinatutens_B": 0.5888660182885505
+  },
+  "positive_control_rare_defense_u_mean": {
+   "s__Acinetobacter baumannii": 0.853608456732167,
+   "s__Acinetobacter oleivorans": 0.840656597249391,
+   "s__Aeromonas dhakensis": 0.7971327337699481,
+   "s__Aeromonas hydrophila": 0.8801058857306521,
+   "s__Aeromonas rivipollensis": 0.7846163026829155,
+   "s__Aeromonas veronii": 0.8459053261431139,
+   "s__Capnocytophaga gingivalis": 0.7057792342399616,
+   "s__Comamonas acidovorans": 0.8644704482965142,
+   "s__Phascolarctobacterium_A succinatutens_B": 0.7984630047741847
+  }
+ },
+ "species": {
+  "s__Acinetobacter baumannii": {
+   "genus": "g__Acinetobacter",
+   "irg_u": 0.9963410171972191,
+   "irg_d": 0.010948905109489052,
+   "informative": 274,
+   "A": {
+    "defense_genomes": 3,
+    "with_irg_fragment": 0,
+    "u_without": 0.9963410171972191,
+    "rows": [
+     {
+      "genome": "GCF_001007705.1",
+      "n_genes": 14,
+      "defense": [
+       "DF:Septu",
+       "PL:septu_type_I"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_031157795.1",
+      "n_genes": 10,
+      "defense": [
+       "DF:McrBC"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_900476825.2",
+      "n_genes": 11,
+      "defense": [
+       "DF:McrBC",
+       "PL:RM_type_II"
+      ],
+      "irg_fragment": []
+     }
+    ]
+   },
+   "B": {
+    "band": [
+     5,
+     18
+    ],
+    "rare_nondefense_scored": 69,
+    "irg_percentile_among_rare": 0.9130434782608695,
+    "rare_u_median": 0.4968761484748254,
+    "rare_u_mean": 0.5696169171333443,
+    "rare_u_ge_irg": 0.08695652173913043
+   },
+   "positive_control": {
+    "rare_defense_scored": 86,
+    "u_median": 0.9333333333333333,
+    "u_mean": 0.853608456732167
+   }
+  },
+  "s__Acinetobacter oleivorans": {
+   "genus": "g__Acinetobacter",
+   "irg_u": 0.84375,
+   "irg_d": 0.02631578947368421,
+   "informative": 38,
+   "A": {
+    "defense_genomes": 1,
+    "with_irg_fragment": 0,
+    "u_without": 0.84375,
+    "rows": [
+     {
+      "genome": "GCF_016106645.1",
+      "n_genes": 21,
+      "defense": [
+       "DF:Septu",
+       "PL:septu_type_I"
+      ],
+      "irg_fragment": []
+     }
+    ]
+   },
+   "B": {
+    "band": [
+     1,
+     2
+    ],
+    "rare_nondefense_scored": 75,
+    "irg_percentile_among_rare": 0.6133333333333333,
+    "rare_u_median": 0.6470588235294118,
+    "rare_u_mean": 0.6593243155899431,
+    "rare_u_ge_irg": 0.38666666666666666
+   },
+   "positive_control": {
+    "rare_defense_scored": 124,
+    "u_median": 0.9556097560975609,
+    "u_mean": 0.840656597249391
+   }
+  },
+  "s__Aeromonas dhakensis": {
+   "genus": "g__Aeromonas",
+   "irg_u": 0.5625,
+   "irg_d": 0.13425925925925927,
+   "informative": 216,
+   "A": {
+    "defense_genomes": 29,
+    "with_irg_fragment": 0,
+    "u_without": 0.5625,
+    "rows": [
+     {
+      "genome": "GCF_000298055.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:PD-T7-1",
+       "PL:PD-T7-1or5"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_000354675.1",
+      "n_genes": 3,
+      "defense": [
+       "DF:Rugutis"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_000354715.1",
+      "n_genes": 2,
+      "defense": [
+       "PL:hachiman_type_I"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_015666195.1",
+      "n_genes": 4,
+      "defense": [
+       "PL:PD-T4-6"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_017582505.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Gabija",
+       "PL:gabija"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_018094765.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Gabija",
+       "PL:gabija"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_018682365.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:Rugutis"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_026651345.1",
+      "n_genes": 1,
+      "defense": [
+       "DF:Dsr",
+       "PL:dsr1"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_026651365.1",
+      "n_genes": 5,
+      "defense": [
+       "DF:DS-12B"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_028764875.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:AbiO",
+       "PL:AbiO-Nhi_family"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_035204625.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:Rugutis"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_035204785.1",
+      "n_genes": 6,
+      "defense": [
+       "DF:DS-20"
+      ],
+      "irg_fragment": []
+     }
+    ]
+   },
+   "B": {
+    "band": [
+     1,
+     2
+    ],
+    "rare_nondefense_scored": 54,
+    "irg_percentile_among_rare": 0.49074074074074076,
+    "rare_u_median": 0.5753676470588236,
+    "rare_u_mean": 0.6341377849975194,
+    "rare_u_ge_irg": 0.5185185185185185
+   },
+   "positive_control": {
+    "rare_defense_scored": 117,
+    "u_median": 0.84375,
+    "u_mean": 0.7971327337699481
+   }
+  },
+  "s__Aeromonas hydrophila": {
+   "genus": "g__Aeromonas",
+   "irg_u": 0.7941176470588235,
+   "irg_d": 0.2491103202846975,
+   "informative": 281,
+   "A": {
+    "defense_genomes": 70,
+    "with_irg_fragment": 0,
+    "u_without": 0.7941176470588235,
+    "rows": [
+     {
+      "genome": "GCA_051661445.1",
+      "n_genes": 4,
+      "defense": [
+       "PL:HEC-06"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCA_051661865.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:DS-12B"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCA_051661985.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Borvo",
+       "PL:Borvo"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCA_051662005.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Borvo",
+       "PL:Borvo"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_001535585.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:DRT",
+       "PL:DRT_class_II"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_001895965.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:Other_Type_IV",
+       "DF:Shedu",
+       "PL:shedu"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_002850695.3",
+      "n_genes": 4,
+      "defense": [
+       "DF:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_003323285.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Mokosh",
+       "PL:Mokosh_TypeI"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_009791455.1",
+      "n_genes": 6,
+      "defense": [
+       "DF:AbiU"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_012843275.1",
+      "n_genes": 1,
+      "defense": [
+       "DF:Dsr",
+       "PL:dsr1"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_014161955.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:Other_Type_IV",
+       "DF:Shedu",
+       "PL:shedu"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_014396945.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Mokosh",
+       "PL:Mokosh_TypeI"
+      ],
+      "irg_fragment": []
+     }
+    ]
+   },
+   "B": {
+    "band": [
+     1,
+     4
+    ],
+    "rare_nondefense_scored": 58,
+    "irg_percentile_among_rare": 0.7931034482758621,
+    "rare_u_median": 0.49287199287199285,
+    "rare_u_mean": 0.5769470788231484,
+    "rare_u_ge_irg": 0.20689655172413793
+   },
+   "positive_control": {
+    "rare_defense_scored": 126,
+    "u_median": 0.9125,
+    "u_mean": 0.8801058857306521
+   }
+  },
+  "s__Aeromonas rivipollensis": {
+   "genus": "g__Aeromonas",
+   "irg_u": 0.896551724137931,
+   "irg_d": 0.3488372093023256,
+   "informative": 43,
+   "A": {
+    "defense_genomes": 15,
+    "with_irg_fragment": 0,
+    "u_without": 0.896551724137931,
+    "rows": [
+     {
+      "genome": "GCA_050430105.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:DRT-like_UG"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_003015165.1",
+      "n_genes": 3,
+      "defense": [
+       "DF:NLR"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_010974825.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:AbiP2",
+       "PL:DRT_class_I"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_010974915.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_010974925.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:AbiP2",
+       "PL:DRT_class_I"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_043359495.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:Paris",
+       "PL:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_043359635.1",
+      "n_genes": 5,
+      "defense": [
+       "DF:Detocs"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_045012235.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:Lamassu-Fam"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_046078545.1",
+      "n_genes": 3,
+      "defense": [
+       "DF:NLR"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_046079305.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:Lamassu-Fam",
+       "PL:Lamassu_Family"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_046082865.1",
+      "n_genes": 3,
+      "defense": [
+       "DF:NLR"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_050432385.1",
+      "n_genes": 3,
+      "defense": [
+       "DF:Septu",
+       "PL:septu_type_I"
+      ],
+      "irg_fragment": []
+     }
+    ]
+   },
+   "B": {
+    "band": [
+     1,
+     2
+    ],
+    "rare_nondefense_scored": 52,
+    "irg_percentile_among_rare": 0.8653846153846154,
+    "rare_u_median": 0.4975868332795216,
+    "rare_u_mean": 0.5485265214967205,
+    "rare_u_ge_irg": 0.1346153846153846
+   },
+   "positive_control": {
+    "rare_defense_scored": 110,
+    "u_median": 0.8412298387096775,
+    "u_mean": 0.7846163026829155
+   }
+  },
+  "s__Aeromonas veronii": {
+   "genus": "g__Aeromonas",
+   "irg_u": 0.9166666666666666,
+   "irg_d": 0.3284132841328413,
+   "informative": 271,
+   "A": {
+    "defense_genomes": 89,
+    "with_irg_fragment": 0,
+    "u_without": 0.9166666666666666,
+    "rows": [
+     {
+      "genome": "GCA_016902735.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:AbiP2",
+       "PL:DRT_class_I"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_001446675.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_001446735.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_001446755.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_001446795.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_001446815.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_001446855.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_001446875.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Paris"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_002214865.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Retron",
+       "PL:retron_III-A"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_003265545.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:Lamassu-Fam",
+       "PL:Lamassu_Family"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_004803495.1",
+      "n_genes": 2,
+      "defense": [
+       "PL:AbiU"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_009765645.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:VcaM4I"
+      ],
+      "irg_fragment": []
+     }
+    ]
+   },
+   "B": {
+    "band": [
+     1,
+     2
+    ],
+    "rare_nondefense_scored": 51,
+    "irg_percentile_among_rare": 0.8823529411764706,
+    "rare_u_median": 0.49442988204456095,
+    "rare_u_mean": 0.5771986760845399,
+    "rare_u_ge_irg": 0.11764705882352941
+   },
+   "positive_control": {
+    "rare_defense_scored": 134,
+    "u_median": 0.9016393442622951,
+    "u_mean": 0.8459053261431139
+   }
+  },
+  "s__Capnocytophaga gingivalis": {
+   "genus": "g__Capnocytophaga",
+   "irg_u": 0.90625,
+   "irg_d": 0.15384615384615385,
+   "informative": 13,
+   "A": {
+    "defense_genomes": 2,
+    "with_irg_fragment": 0,
+    "u_without": 0.90625,
+    "rows": [
+     {
+      "genome": "GCF_002302415.1",
+      "n_genes": 2,
+      "defense": [
+       "DF:RM_Type_IIG",
+       "PL:RM_type_IIG"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_035282545.1",
+      "n_genes": 5,
+      "defense": [
+       "DF:Eleos",
+       "PL:Dynamins"
+      ],
+      "irg_fragment": []
+     }
+    ]
+   },
+   "B": {
+    "band": [
+     1,
+     2
+    ],
+    "rare_nondefense_scored": 91,
+    "irg_percentile_among_rare": 0.8241758241758241,
+    "rare_u_median": 0.43846153846153846,
+    "rare_u_mean": 0.5285410849179504,
+    "rare_u_ge_irg": 0.17582417582417584
+   },
+   "positive_control": {
+    "rare_defense_scored": 83,
+    "u_median": 0.872093023255814,
+    "u_mean": 0.7057792342399616
+   }
+  },
+  "s__Comamonas acidovorans": {
+   "genus": "g__Comamonas",
+   "irg_u": 0.956989247311828,
+   "irg_d": 0.1282051282051282,
+   "informative": 39,
+   "A": {
+    "defense_genomes": 5,
+    "with_irg_fragment": 0,
+    "u_without": 0.956989247311828,
+    "rows": [
+     {
+      "genome": "GCF_003752215.1",
+      "n_genes": 4,
+      "defense": [
+       "DF:Septu",
+       "PL:septu_type_I"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_014852125.1",
+      "n_genes": 5,
+      "defense": [
+       "DF:GAPS1"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_018887285.2",
+      "n_genes": 4,
+      "defense": [
+       "DF:CBASS",
+       "PL:cbass_type_I"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_022393415.1",
+      "n_genes": 6,
+      "defense": [
+       "DF:CBASS",
+       "PL:cbass_other"
+      ],
+      "irg_fragment": []
+     },
+     {
+      "genome": "GCF_900215545.1",
+      "n_genes": 3,
+      "defense": [
+       "DF:DS-20"
+      ],
+      "irg_fragment": []
+     }
+    ]
+   },
+   "B": {
+    "band": [
+     1,
+     2
+    ],
+    "rare_nondefense_scored": 47,
+    "irg_percentile_among_rare": 0.9148936170212766,
+    "rare_u_median": 0.4722222222222222,
+    "rare_u_mean": 0.5436307516149713,
+    "rare_u_ge_irg": 0.0851063829787234
+   },
+   "positive_control": {
+    "rare_defense_scored": 112,
+    "u_median": 0.9203477443609023,
+    "u_mean": 0.8644704482965142
+   }
+  },
+  "s__Phascolarctobacterium_A succinatutens_B": {
+   "genus": "g__Phascolarctobacterium_A",
+   "irg_u": 0.9936575052854123,
+   "irg_d": 0.02857142857142857,
+   "informative": 35,
+   "A": {
+    "defense_genomes": 1,
+    "with_irg_fragment": 0,
+    "u_without": 0.9936575052854123,
+    "rows": [
+     {
+      "genome": "GCF_037306245.1",
+      "n_genes": 6,
+      "defense": [
+       "DF:Cas",
+       "PL:cas_adaptation",
+       "PL:cas_type_other"
+      ],
+      "irg_fragment": []
+     }
+    ]
+   },
+   "B": {
+    "band": [
+     2,
+     8
+    ],
+    "rare_nondefense_scored": 98,
+    "irg_percentile_among_rare": 0.9795918367346939,
+    "rare_u_median": 0.4967753456114712,
+    "rare_u_mean": 0.5888660182885505,
+    "rare_u_ge_irg": 0.02040816326530612
+   },
+   "positive_control": {
+    "rare_defense_scored": 153,
+    "u_median": 0.9047619047619048,
+    "u_mean": 0.7984630047741847
+   }
+  }
+ }
+}

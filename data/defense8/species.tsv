@@ -1,0 +1,15 @@
+species	genus	genomes	irg_pos	irg_neg	goes_on	working
+s__Acidaminococcus fermentans	g__Acidaminococcus	18	18	0	0	0
+s__Acidaminococcus intestini	g__Acidaminococcus	76	76	0	0	0
+s__Acidaminococcus sp000437815	g__Acidaminococcus	13	13	0	0	0
+s__Acinetobacter baumannii	g__Acinetobacter	6504	9	6495	1	309
+s__Acinetobacter oleivorans	g__Acinetobacter	40	1	39	1	40
+s__Acinetobacter pittii	g__Acinetobacter	608	3	605	1	303
+s__Aeromonas dhakensis	g__Aeromonas	240	1	239	1	240
+s__Aeromonas hydrophila	g__Aeromonas	340	2	338	1	302
+s__Aeromonas rivipollensis	g__Aeromonas	51	1	50	1	51
+s__Aeromonas veronii	g__Aeromonas	540	1	539	1	301
+s__Capnocytophaga gingivalis	g__Capnocytophaga	14	1	13	1	14
+s__Comamonas acidovorans	g__Comamonas	45	1	44	1	45
+s__Phascolarctobacterium_A succinatutens_B	g__Phascolarctobacterium_A	44	4	40	1	44
+s__Sutcliffiella_A horikoshii_C	g__Sutcliffiella_A	12	2	10	1	12

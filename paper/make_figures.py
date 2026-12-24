@@ -135,6 +135,7 @@ def fig2():
     a.set_yticklabels([r[0] for r in rows], fontsize=7)
     a.tick_params(axis="y", length=0)
     a.set_xlim(0, 5.4)
+    a.spines["left"].set_visible(False)  # the "no enrichment" label would cross it
     a.set_ylim(-0.7, len(rows) + 0.4)
     a.set_xlabel("R, defense-linked IRG loci \u00f7 matched genes")
     a.set_title("IRG loci are defense-linked 2.9\u00d7 as often as matched genes", loc="left", fontsize=8.5, color=TEXT)
@@ -144,7 +145,7 @@ def fig2():
     for i, (lab, c) in enumerate(cls):
         lo, hi = c["ci95"]
         b.plot([lo, hi], [i, i], color=DARK, lw=1.2, solid_capstyle="butt")
-        b.plot(c["R"], i, "o", ms=5, color=DARK, mec="white", mew=0.6, zorder=3)
+        b.plot(c["R"], i, "o", ms=5, color=DARK, mec="white", mew=0.6, zorder=3, clip_on=False)
     b.axvline(1, color=MID, lw=0.7)
     b.set_yticks(range(len(cls)))
     b.set_yticklabels([f"{c[0]}\n{c[1]['irg_loci_with']} of 178 IRG loci" for c in cls], fontsize=7)
@@ -156,8 +157,9 @@ def fig2():
     b.set_xlabel("R with 95% genus-bootstrap interval")
     r2 = lambda x: f"{int(x * 100 + 0.5) / 100:.2f}"
     b.set_title("No preference for CRISPR or restriction", loc="left", fontsize=8.5, color=TEXT)
-    b.text(0.98, 0.03, f"ratio, CRISPR or restriction : other\n{r2(q['Q'])} (95% interval {r2(q['ci95'][0])}\u2013{r2(q['ci95'][1])})",
-           transform=b.transAxes, ha="right", va="bottom", fontsize=6.8, color=TEXT)
+    # Below the axis label, so no reference line runs through it.
+    b.text(0.0, -0.16, f"Ratio, CRISPR or restriction : other = {r2(q['Q'])}\n(95% interval {r2(q['ci95'][0])}\u2013{r2(q['ci95'][1])})",
+           transform=b.transAxes, ha="left", va="top", fontsize=6.8, color=TEXT)
     panel(b, "B")
     save(fig, "fig2")
 

@@ -182,7 +182,7 @@ genomes, and at least 10 matched control spots.
 - *Rare non-defense genes:* mean u 0.53–0.66 per species. Spots of rare genes are only mildly defense-rich.
 - *The IRG spot:* at the 81st percentile of those spots on average (V = 0.81, p = 0.0007 by the same
   pseudo-focal draws).
-- *Positive control, rare defense-gene families:* mean u 0.71–0.85 per species. The IRG (U 0.874) scores like
+- *Positive control, rare defense-gene families:* mean u 0.71–0.88 per species. The IRG (U 0.874) scores like
   a defense gene, not like an ordinary rare gene.
 
 **Plain reading.** Within a species, when a strain lacks the IRG, the IRG's spot often holds other defense

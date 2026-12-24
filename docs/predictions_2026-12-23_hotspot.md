@@ -225,3 +225,13 @@ That gives **7 units**.
 - The *A. hydrophila* and *Comamonas acidovorans* IRGs are 77.7% identical, although the species are in
   different classes (Gamma- and Betaproteobacteria).
 - Near-identical IRGs at different loci and in distant hosts point to recent horizontal transfer.
+
+## Corrections (2026-12-24, found while fact-checking the preprint draft against results/defense8)
+
+- *Capnocytophaga (result section):* the RM type IIG system and Eleos are in two different IRG− genomes, not one
+  (checks.json: GCF_002302415.1 has RM type IIG; GCF_035282545.1 has Eleos).
+- *A. oleivorans (result section):* its one IRG+ genome also has another defense gene at the IRG spot
+  (readout.json `irg_pos_spot_defense_other_than_irg` = 1.0). The only system within 10 genes of that IRG is RM
+  type II, so the IRG probably shares its spot with a restriction system there too. "In the other species the IRG+
+  genomes have no other defense gene at the spot" holds for the seven non-*Acinetobacter* species.
+- Neither changes any statistic or verdict.

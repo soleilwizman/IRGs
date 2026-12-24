@@ -137,7 +137,7 @@ def fig2():
     a.set_xlim(0, 5.4)
     a.set_ylim(-0.7, len(rows) + 0.4)
     a.set_xlabel("R, defense-linked IRG loci \u00f7 matched genes")
-    a.set_title("A defense gene lies near IRGs about 3\u00d7 as often", loc="left", fontsize=8.5, color=TEXT)
+    a.set_title("IRG loci are defense-linked 2.9\u00d7 as often as matched genes", loc="left", fontsize=8.5, color=TEXT)
     panel(a, "A")
 
     cls = [("CRISPR-Cas", part["CR"]), ("Restriction\u2013\nmodification", part["RM"]), ("Other defense", part["OTHER"])]
@@ -223,7 +223,7 @@ def fig3():
     labels = []
     for s in names:
         g, e = s[3:].split(" ", 1)
-        labels.append(f"{g[0]}. {e}{' ' + pairs[s] if s in pairs else ''}")
+        labels.append(f"{g[:2]}. {e}{' ' + pairs[s] if s in pairs else ''}")
     b.set_yticks(range(len(names)))
     b.set_yticklabels(labels, fontsize=7, style="italic")
     b.tick_params(axis="y", length=0)

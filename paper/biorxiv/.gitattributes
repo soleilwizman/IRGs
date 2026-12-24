@@ -1,0 +1,5 @@
+*.pdf binary
+*.zip binary
+code/** -text -whitespace
+source/*.csv -text -whitespace
+source/*.tsv -text -whitespace

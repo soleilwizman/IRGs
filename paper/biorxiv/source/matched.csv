@@ -1,0 +1,10 @@
+species,sites,pairs,hotspot,unmasked,masked
+s__Acinetobacter baumannii,4,23,0.5,0.0,0.5
+s__Acinetobacter oleivorans,11,205,0.5,0.1290633608815427,0.5306703397612488
+s__Aeromonas dhakensis,31,636,0.5,0.21744946097183349,0.5224779103811362
+s__Aeromonas hydrophila,50,637,0.5,0.20423938521876803,0.514737186071526
+s__Aeromonas rivipollensis,17,290,0.5,0.23340639451297707,0.46785509599872055
+s__Aeromonas veronii,52,603,0.5,0.23388883712429656,0.5139479805643599
+s__Capnocytophaga gingivalis,6,31,0.5,0.15277777777777776,0.5
+s__Comamonas acidovorans,13,243,0.5,0.2445296638845026,0.48863636363636365
+s__Phascolarctobacterium_A succinatutens_B,10,78,0.5,0.1,0.5

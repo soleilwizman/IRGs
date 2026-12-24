@@ -1,0 +1,3 @@
+Edit article.txt in a text editor. Run python3 render.py from this folder with ReportLab, Pillow and the standard macOS Georgia and Arial fonts. The output is Manuscript.pdf. Each paragraph takes one line. Three hyphens separate pages. The exclamation marks indicate figures and tables. Percent signs mark bibliography entries. The script prints the page number, type size and remaining bottom margin for layout checks.
+
+Figure 4 uses species.jsonl and matched.csv from the accompanying supplement. The script also produces Figure4.pdf. Tested with CPython 3.12 and ReportLab 4.4.9. Source figures 1–3 are supplied as rendered PNG files.

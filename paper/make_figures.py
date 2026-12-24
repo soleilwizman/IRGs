@@ -156,9 +156,9 @@ def fig2():
     q = part["Q"]
     b.set_xlabel("R with 95% genus-bootstrap interval")
     r2 = lambda x: f"{int(x * 100 + 0.5) / 100:.2f}"
-    b.set_title("No preference for CRISPR or restriction", loc="left", fontsize=8.5, color=TEXT)
+    b.set_title("No detectable preference for\nCRISPR or restriction", loc="left", fontsize=8.5, color=TEXT)
     # Below the axis label, so no reference line runs through it.
-    b.text(0.0, -0.16, f"Ratio, CRISPR or restriction : other = {r2(q['Q'])}\n(95% interval {r2(q['ci95'][0])}\u2013{r2(q['ci95'][1])})",
+    b.text(0.0, -0.16, f"Ratio, CRISPR or restriction : other = {r2(q['Q'])}\n(95% interval {q['ci95'][0]:.1f}\u2013{q['ci95'][1]:.1f})",
            transform=b.transAxes, ha="left", va="top", fontsize=6.8, color=TEXT)
     panel(b, "B")
     save(fig, "fig2")

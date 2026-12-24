@@ -235,3 +235,13 @@ That gives **7 units**.
   type II, so the IRG probably shares its spot with a restriction system there too. "In the other species the IRG+
   genomes have no other defense gene at the spot" holds for the seven non-*Acinetobacter* species.
 - Neither changes any statistic or verdict.
+
+## Corrections (2026-12-24, second fact-check of the preprint draft)
+
+- *Host taxonomy (A20b section):* "different classes (Gamma- and Betaproteobacteria)" uses NCBI taxonomy. In
+  GTDB r232, which the rest of this record uses, *A. hydrophila* (o__Enterobacterales) and *Comamonas acidovorans*
+  (o__Burkholderiales) are both in c__Gammaproteobacteria, so they differ in order, not class. The 77.7% identity
+  and the horizontal-transfer reading stand.
+- *What fills the spot:* the one IRG− *A. oleivorans* genome with defense at the spot carries Septu
+  (readout.json `systems_at_irg_spot_in_irg_neg`); the systems list above leaves it out.
+- Neither changes any statistic or verdict.

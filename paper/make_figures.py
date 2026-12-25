@@ -98,70 +98,12 @@ def fig1():
 
 # ---------- Figure 2: neighbour enrichment ----------
 def fig2():
-    s1 = json.load(open(ROOT / "results/defense2/readout.json"))
-    d3 = json.load(open(ROOT / "results/defense3/readout.json"))
-    part = json.load(open(ROOT / "results/defense7/partner.json"))["primary"]
-
-    # Values recorded in the pre-registration documents (A14, A16); read from readouts where keyed.
-    rows = [
-        ("All loci (primary)", s1["bar1"]["R"], part["ANY"]["ci95"], True),
-        ("Asp-type IRGs", s1["reported"]["asp_type"]["R"], None, False),
-        ("Glu-type IRGs", s1["reported"]["glu_type"]["R"], None, False),
-        ("PADLOC candidates counted", s1["reported"]["secondary_definition"]["R"], None, False),
-        ("Matched on accessory neighbours", 2.37, None, False),
-        ("Also matched on mobile elements", 2.15, None, False),
-        ("DefenseFinder only", 2.86, None, False),
-        ("PADLOC only", 3.19, None, False),
-        ("No restriction\u2013modification", 3.10, None, False),
-        ("No type I restriction\u2013modification", 2.77, None, False),
-        ("Loci with all 20 neighbours", 2.47, None, False),
-        ("Lowest leave-one-phylum-out", 2.12, None, False),
-        ("\u00b15-gene window", 3.09, None, False),
-        ("Against rare GTPases", 1.88, None, False),
-    ]
-    fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 3.9), gridspec_kw={"width_ratios": [1.5, 1], "wspace": 0.9})
-    y = list(range(len(rows)))[::-1]
-    for yi, (lab, r, ci, primary) in zip(y, rows):
-        if ci:
-            a.plot(ci, [yi, yi], color=ACCENT, lw=1.2, solid_capstyle="butt")
-        a.plot(r, yi, "o", ms=5.5 if primary else 4.2, color=ACCENT if primary else DARK,
-               mec="white", mew=0.6, zorder=3)
-        a.text(5.35, yi, f"{r:.2f}", va="center", ha="right", fontsize=7, color=TEXT)
-    a.axvline(1, color=MID, lw=0.7)
-    a.axvline(2, color=MID, lw=0.7, ls=(0, (3, 2)))
-    a.text(0.97, len(rows) - 0.35, "no enrichment", fontsize=6.5, color=DARK, ha="right")
-    a.text(2.03, len(rows) - 0.35, "pre-specified bar", fontsize=6.5, color=DARK)
-    a.set_yticks(y)
-    a.set_yticklabels([r[0] for r in rows], fontsize=7)
-    a.tick_params(axis="y", length=0)
-    a.set_xlim(0, 5.4)
-    a.spines["left"].set_visible(False)  # the "no enrichment" label would cross it
-    a.set_ylim(-0.7, len(rows) + 0.4)
-    a.set_xlabel("R, defense-linked IRG loci \u00f7 matched genes")
-    a.set_title("IRG loci are defense-linked 2.9\u00d7 as often as matched genes", loc="left", fontsize=8.5, color=TEXT)
-    panel(a, "A")
-
-    cls = [("CRISPR-Cas", part["CR"]), ("Restriction\u2013\nmodification", part["RM"]), ("Other defense", part["OTHER"])]
-    for i, (lab, c) in enumerate(cls):
-        lo, hi = c["ci95"]
-        b.plot([lo, hi], [i, i], color=DARK, lw=1.2, solid_capstyle="butt")
-        b.plot(c["R"], i, "o", ms=5, color=DARK, mec="white", mew=0.6, zorder=3, clip_on=False)
-    b.axvline(1, color=MID, lw=0.7)
-    b.set_yticks(range(len(cls)))
-    b.set_yticklabels([f"{c[0]}\n{c[1]['irg_loci_with']} of 178 IRG loci" for c in cls], fontsize=7)
-    b.tick_params(axis="y", length=0)
-    b.set_xlim(0, 7.3)
-    b.set_ylim(-0.5, len(cls) - 0.1)
-    b.invert_yaxis()
-    q = part["Q"]
-    b.set_xlabel("R with 95% genus-bootstrap interval")
-    r2 = lambda x: f"{int(x * 100 + 0.5) / 100:.2f}"
-    b.set_title("No detectable preference for\nCRISPR or restriction", loc="left", fontsize=8.5, color=TEXT)
-    # Below the axis label, so no reference line runs through it.
-    b.text(0.0, -0.16, f"Ratio, CRISPR or restriction : other = {r2(q['Q'])}\n(95% interval {q['ci95'][0]:.1f}\u2013{q['ci95'][1]:.1f})",
-           transform=b.transAxes, ha="left", va="top", fontsize=6.8, color=TEXT)
-    panel(b, "B")
-    save(fig, "fig2")
+    """Use the pooled release chart, whose input table is checked by check_release.py."""
+    import shutil
+    import subprocess
+    shutil.copyfile(ROOT / "paper/biorxiv/source/fig2.pdf", OUT / "fig2.pdf")
+    subprocess.run(["pdftoppm", "-singlefile", "-png", "-r", "300",
+                    str(OUT / "fig2.pdf"), str(OUT / "fig2")], check=True)
 
 
 # ---------- Figure 3: hotspot ----------

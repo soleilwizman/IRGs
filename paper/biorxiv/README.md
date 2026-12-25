@@ -2,13 +2,13 @@
 
 The pooled neighborhood analysis includes 261 of 266 IRG-like loci with at least three matched controls. Averaged across 72 bacterial families, the rates are 18.7% versus 6.3% (ratio 2.97). The pooled ratio without taxonomic weighting is 2.48.
 
-The main finding concerns genomic intervals. Among families occupying the same site in identical carrier genomes, the masked proximity score gave a mean paired win fraction of 0.504. These analyses cannot assign antiviral activity to an individual protein.
+Across nine species, IRG sites ranked at the 87th percentile on average for defense gene occupancy in strains lacking the IRG. Seven species belonged to Pseudomonadota. When annotated and unannotated protein clusters shared a site and carrier genomes, proximity scores usually tied (weighted tie rate 94.0%, mean paired score 0.504). IRGs may contribute to phage defense or travel with mobile elements that carry defense genes. Their antiviral activity remains untested here.
 
 ## Manuscript and reproduction
 
 - [Revised manuscript](IRG_preprint_revised.pdf) includes the shared-site comparison in Figure 4C.
 - [Editable LaTeX source](source/IRGs.tex) includes the manuscript and bibliography. Follow [source instructions](source/README.md).
-- [Data and analysis archive](IRG_data_revised.zip) includes the study tables, scripts, annotations used for reporting and full-precision partner interval. Extract into a new folder and run the following from inside it with NumPy installed.
+- [Data and analysis archive](IRG_data_revised.zip) includes the study tables, scripts, annotations used for reporting and full-precision defense-class interval. Extract into a new folder and run the following from inside it with NumPy installed.
 
 ```sh
 python3 audit.py

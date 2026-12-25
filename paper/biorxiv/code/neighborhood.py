@@ -1,4 +1,4 @@
-"""Recalculate the exploratory pooled analysis from the 266 locus records."""
+"""Recalculate the pooled neighborhood analysis from the 266 locus records."""
 import csv
 import numpy as np
 

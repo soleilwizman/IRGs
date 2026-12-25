@@ -39,3 +39,7 @@ bounds=json.load(open('results/defense7/partner_precision.json'))['primary']['Q'
 assert [f'{v:.2f}' for v in bounds]==['0.30','1.60']
 print('Catalogue, family mapping, pooled analyses, site ranks and secondary interval checked.')
 subprocess.run([sys.executable,"sensitivity.py"],check=True)
+subprocess.run([sys.executable, "check_evidence.py"], check=True)
+review = subprocess.check_output([sys.executable, "paper/posthoc_review_checks.py"], text=True)
+assert review.splitlines() == Path("paper/posthoc_review_checks.txt").read_text().splitlines()
+print("Alternative control sets and species ranks by IRG type checked.")

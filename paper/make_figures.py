@@ -236,7 +236,7 @@ def fig3():
     b.set_xlabel("u, percentile of defense occupancy among matched spots")
     U = readout.get("U", readout.get("primary", {}).get("U"))
     Uu = loc.get("U_units")
-    title = f"IRG spots rank like spots of rare defense genes (U = {U:.3f}, p = 0.0001)"
+    title = f"Defense occupancy at IRG sites (U = {U:.3f}, P ≤ 0.0001)"
     b.set_title(title, loc="left", fontsize=8.5, color=TEXT)
     h = [plt.Line2D([], [], ls="", marker="o", ms=6, color=ACCENT, mec="white", label="IRG spot"),
          plt.Line2D([], [], ls="", marker="D", ms=4, color=DARK, mec="white", label="Rare defense genes (mean)"),

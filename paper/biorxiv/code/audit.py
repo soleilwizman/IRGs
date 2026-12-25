@@ -38,3 +38,4 @@ assert round(json.load(open('results/defense8/readout.json'))['p'],4)==.0001
 bounds=json.load(open('results/defense7/partner_precision.json'))['primary']['Q']['ci95']
 assert [f'{v:.2f}' for v in bounds]==['0.30','1.60']
 print('Catalogue, family mapping, pooled analyses, site ranks and secondary interval checked.')
+subprocess.run([sys.executable,"sensitivity.py"],check=True)

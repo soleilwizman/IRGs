@@ -1,4 +1,4 @@
-# Bacterial IRG-like GTPases occupy antiphage defense hotspots
+# Antiphage defense genes are enriched in genomic regions containing bacterial IRG-like GTPases
 
 ## Checking the reported comparisons
 
@@ -29,3 +29,7 @@ Run python3 neighborhood.py to reproduce the 10,000 one-sided within-locus permu
 neighborhood.tsv contains 266 distinct locus IDs, the GTDB genus, family and phylum, available flanking genes, number of matched controls, focal defense linkage (0 or 1), and linked control count. The latter count is recovered by rounding the saved control fraction times its denominator (at most 20). Catalogue assembly IDs match data/full_sets/irg.tsv after stripping the RS_ or GB_ prefix. The other 11 loci each represent an additional species. All 261 loci with at least three controls enter Figure 2. The figure uses the same file bundled with the manuscript. The site analysis uses nine species from the strain search.
 
 The partner preference calculation retains a separate 178-locus subset. Use results/defense7/partner_precision.json for the two-decimal interval. To regenerate it from external annotation files, run python3 partner_precision.py --d /path/to/irg-evo2/data/defense2/chimera from this folder. Archive tables preserve the historical inputs for the secondary analyses. See taxonomy.json for the discordant assembly discussed in Methods.
+
+## Sensitivity analyses
+
+Run python3 sensitivity.py from the extracted archive. match0.json adds accessory content matching. match1.json also matches nearby mobile-element markers. Each record contains the genus, taxonomic family, focal linkage indicator f and control indicator vector mv. rare.json contains one row per genus with the genus, taxonomic family, IRG indicators and comparison GTPase indicators. The script permutes labels within loci for the matched tests and within genera for the GTPase test, then weights taxonomic families equally. It reruns 10,000 permutations per comparison using seed 20261223. These files support reanalysis from scored observations, not reconstruction of the genome annotations.

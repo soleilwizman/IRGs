@@ -1,4 +1,4 @@
-# Bacterial IRG-like GTPases occupy antiphage defense hotspots
+# Antiphage defense genes are enriched in genomic regions containing bacterial IRG-like GTPases
 
 The pooled neighborhood analysis includes 261 of 266 IRG-like loci with at least three matched controls. Averaged across 72 bacterial families, the rates are 18.7% versus 6.3% (ratio 2.97). The pooled ratio without taxonomic weighting is 2.48.
 

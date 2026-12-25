@@ -25,4 +25,4 @@ The check validates SHA-256 digests, compares the published scripts with the arc
 
 - [Analysis instructions](paper/biorxiv/code/README.md) describe the input files needed to regenerate protein cluster scores. Large intermediate Chimera annotations and pangenomes are external to this repository. The audit does not rerun genome annotation or establish antiviral function.
 - [Editable manuscript](paper/biorxiv/source) includes the LaTeX source and four figures. Compile with Tectonic or XeLaTeX.
-- [Study notes](docs) and [original analyses](scripts) preserve the exploratory record. Earlier drafts and rounded intermediate values are superseded by the [release](paper/biorxiv). Figure 4 is a retrospective annotation benchmark.
+- [Study notes](docs) and [original analyses](scripts) document earlier work. The [current release](paper/biorxiv) supersedes earlier drafts. Section 4.3 describes when the pooled analysis criteria were set. Figure 4 reports a separate retrospective annotation benchmark.

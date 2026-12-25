@@ -1,0 +1,355 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,textwidth=5.5in,textheight=9in,top=1in]{geometry}
+\usepackage{fontspec,graphicx,booktabs,hyperref}
+\hypersetup{pdftitle={Bacterial IRG-like GTPases occupy antiphage defense hotspots},pdfauthor={Soleil Wizman},linkbordercolor={0 1 0},pdfborder={0 0 0.45}}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.78}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{11pt}{5pt}{\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{7pt}{3pt}{\normalsize\bfseries}}
+\def\ps@preprint{\def\@oddfoot{\footnotesize Preprint.\hfil}\let\@evenfoot\@oddfoot}
+\makeatother
+\begin{document}
+\thispagestyle{preprint}
+\hrule height 3pt
+\vspace{12pt}
+{\centering\fontsize{17}{20}\selectfont\bfseries Bacterial IRG-like GTPases occupy\\antiphage defense hotspots\par}
+\vspace{9pt}\hrule height 1pt
+\vspace{17pt}
+{\centering\textbf{Soleil Wizman}\\Yale University \quad $\cdot$ \quad Arc Institute\par}
+\vspace{14pt}
+{\centering\large\bfseries Abstract\par}
+
+
+\begin{list}{}{\setlength{\leftmargin}{.48in}\setlength{\rightmargin}{.48in}}\item[]
+
+Bacterial homologs of mammalian immunity-related GTPases (IRGs) have been proposed to protect bacteria against phages. We asked whether these genes occur near known defense systems. We identified 255 IRG-like genes among 189,801 bacterial species representatives and 11 more in strains of species whose representatives lacked an IRG. Of these 266 loci, 261 had at least three suitable comparison genes in the same genome. A defense gene lay within ten genes of 41 of 261 IRGs (15.7\%) and 315 of 4,979 matched controls (6.3\%). When we gave each of 72 bacterial families equal weight, the corresponding frequencies were 18.7\% and 6.3\% (2.97-fold enrichment, P = 0.0001). Enrichment persisted after we excluded Pseudomonadota (2.37-fold, P = 0.003). We next examined strains that lacked the IRG but retained the genes flanking its insertion site. Across nine species, IRG sites ranked in the 87th percentile on average for the frequency of other defense genes relative to matched sites (P = 0.0001). Thus, bacterial IRGs occur in regions that frequently harbor defense genes. Whether the GTPases themselves protect bacteria against phages remains unknown.
+
+\end{list}
+
+\section{Introduction}
+
+Several proteins involved in animal innate immunity have bacterial relatives that protect against phages. Examples include components of the cGAS–STING pathway, viperins and gasdermins (\hyperlink{ref139}{Cohen et al. 2019}, \hyperlink{ref168}{Morehouse et al. 2020}, \hyperlink{ref133}{Bernheim et al. 2021}, \hyperlink{ref157}{Johnson AG et al. 2022}, \hyperlink{ref181}{Wein and Sorek 2022}). Other examples include TIR-domain proteins and NLR-like sensors (\hyperlink{ref169}{Ofir et al. 2021}, \hyperlink{ref146}{Gao LA et al. 2022}, \hyperlink{ref160}{Kibby et al. 2023}). The bacterial GTPases DynA and Eleos also protect against phages (\hyperlink{ref150}{Guo et al. 2022}, \hyperlink{ref141}{Cury et al. 2024}, \hyperlink{ref152}{Herrero del Valle et al. 2026}).
+
+In mice, interferon-induced IRGs target vacuoles containing intracellular pathogens (\hyperlink{ref179}{Taylor et al. 2004}, \hyperlink{ref155}{Hunn et al. 2011}). \hyperlink{ref132}{Bekpen et al. (2005)} reported bacterial proteins with sequence similarity to IRGs. \hyperlink{ref140}{Conjecture 279 (2026)} proposed both a bacterial origin for animal IRGs and an antiphage function for the bacterial proteins. Here we examined the evidence for an association between bacterial IRGs and phage defense.
+
+Defense systems often cluster on mobile elements that enter chromosomes at recurrent sites (\hyperlink{ref163}{Makarova et al. 2011}, \hyperlink{ref171}{Oliveira et al. 2017}, \hyperlink{ref176}{Rousset et al. 2022}, \hyperlink{ref154}{Hochhauser et al. 2023}, \hyperlink{ref158}{Johnson MC et al. 2023}). This distribution allowed us to ask two questions. In genomes that carry an IRG, how often does a defense gene occur nearby? In strains of the same species that lack the IRG, what occupies its place? Both comparisons could also implicate genes that travel with a defense system but play no part in defense. We therefore tested how well genomic position distinguished annotated defense genes from their neighbors.
+
+\section{Results}
+
+\subsection{Bacterial proteins resemble animal IRGs across their full length}
+
+We searched the Genome Taxonomy Database (GTDB, release 232) for proteins that matched the IRG sequence profile and length criteria (Methods). We found 255 such proteins in 245 of 189,801 species representatives, spanning 119 genera and 16 phyla (Figure 1). We refer to these bacterial IRG-like proteins as IRGs.
+
+Animal IRGs contain a GTPase domain and a helical domain (\hyperlink{ref147}{Ghosh et al. 2004}). All 255 bacterial models matched an animal IRG best among the 15 references tested. The median best TM-score was 0.85 for animal IRGs and 0.42 for other GTPases. The similarity extended beyond the GTPase domain. Because ESMFold predicts structure from sequence, the two comparisons are not independent.
+
+The GTPase domains did not form the exclusive group we had predicted. A broader clade identified on inspection of the tree contained all 255 bacterial IRGs, 78 of 80 eukaryotic IRGs, 34 short partners and one other GTPase (85\% ultrafast bootstrap support). The topology test did not resolve whether animal IRGs arose within the bacterial group (approximately unbiased test, P = 0.38).
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{fig1}\small\caption{Distribution and predicted structure of bacterial IRG-like proteins. A, Counts by GTDB phylum. B, Each bacterial model was compared with five animal IRGs and ten other GTPases. Scores are normalized by bacterial protein length. Dashed lines indicate medians.}\end{figure}
+
+\subsection{Defense genes occur near bacterial IRGs}
+
+A single representative genome can miss genes that vary among strains. We therefore searched 9,338 additional assemblies from 2,200 species whose representatives lacked an IRG. We found IRGs in 17 genomes and selected one carrier from each of the 11 species they represented. This brought the total to 266 loci.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{fig2}\small\caption{Defense annotations within ten genes of IRGs and matched controls. A, Rates averaged equally across bacterial families or genera, alongside pooled counts. Ratios use unrounded rates. B, Pooled rates within each phylum with at least ten loci. Smaller phyla are combined. The comparison without Pseudomonadota in A uses family weights.}\end{figure}
+
+For each IRG, we selected genes from the same genome that were similar in length, prevalence and number of observable neighbors. Five IRGs had fewer than three matches. Among the remaining 261 IRGs, 41 (15.7\%) had an annotated defense gene within ten genes on either side. The corresponding frequency among controls was 315 of 4,979 (6.3\%), a 2.48-fold difference (Figure 2).
+
+Some bacterial families contributed more loci than others. To give each family equal weight, we calculated the two frequencies separately in each of 72 families and averaged them across families. The mean frequencies were 18.7\% for IRGs and 6.3\% for controls (2.97-fold enrichment, one-sided permutation P = 0.0001). Giving each of 117 genera equal weight yielded a similar estimate (2.80-fold, P = 0.0001).
+
+Among phyla with at least ten loci, Pseudomonadota showed the largest pooled difference (15/39 versus 40/725). Excluding this phylum left 222 loci in 53 families. Family-averaged rates were 16.1\% versus 6.8\% (ratio 2.37, P = 0.0028).
+
+\subsection{Other defense genes occupy IRG sites in strains that lack the IRG}
+
+We located each IRG interval using its conserved flanking genes (Figure 3). In strains lacking the IRG, we measured how often the same interval contained an annotated defense. We matched comparison intervals for gene occupancy and size to account for their general tendency to acquire DNA.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{fig3}\small\caption{Defense occupancy at IRG sites. A, Conserved flanks identify the corresponding interval in strains without the focal gene. B, Blue points show the midrank percentile of defense occupancy among matched intervals. Gray symbols summarize the original post hoc samples of similarly rare families, before masking. Symbols † and ‡ denote pairs sharing a locus. The vertical line marks the null midpoint.}\end{figure}
+
+Of the 14 species we examined, three carried an IRG in every genome. In two others we could not identify conserved flanking genes. In the remaining nine species, defense genes occupied the IRG interval 2.6 times as often as matched intervals, giving each species equal weight. The mean percentile rank of the IRG interval was 87.4 (permutation P = 0.0001).
+
+Two pairs of Aeromonas species shared insertion sites. Averaging within each pair before averaging across the seven remaining units gave U = 0.897 (post hoc, P = 0.0001). Omitting one genus at a time gave U values of 0.86–0.94. Species with Glu-type and Asp-type IRGs both contributed to the signal (means 0.91 and 0.83, respectively).
+
+
+
+The frequency of defense genes at an IRG site varied considerably among species (Table 1). In \textit{Aeromonas veronii}, 89 of 271 strains lacking the IRG carried a defense gene at that site. In \textit{Acinetobacter baumannii}, only 3 of 274 did. Even so, the \textit{A. baumannii} site ranked above 99\% of matched sites because almost all of them lacked defense genes. Together, four \textit{Aeromonas} species accounted for 203 of the 215 genomes with a defense gene at the IRG site.
+
+\begin{table}[htbp]\small\centering
+\caption{Defense occupancy in noncarriers at the IRG interval.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+Species & Carriers & Defense / total & Controls & Rank (\%)\\\midrule
+
+\textit{Acinetobacter baumannii} & 9 & 3 / 274 & 2733 & 99.6\\
+
+\textit{Acinetobacter oleivorans} & 1 & 1 / 38 & 16 & 84.4\\
+
+\textit{Aeromonas dhakensis}† & 1 & 29 / 216 & 16 & 56.2\\
+
+\textit{Aeromonas hydrophila}† & 2 & 70 / 281 & 34 & 79.4\\
+
+\textit{Aeromonas rivipollensis}‡ & 1 & 15 / 43 & 29 & 89.7\\
+
+\textit{Aeromonas veronii}‡ & 1 & 89 / 271 & 60 & 91.7\\
+
+\textit{Capnocytophaga gingivalis} & 1 & 2 / 13 & 16 & 90.6\\
+
+\textit{Comamonas acidovorans} & 1 & 5 / 39 & 93 & 95.7\\
+
+\textit{Phascolarctobacterium\_A succinatutens\_B} & 4 & 1 / 35 & 1419 & 99.4\\
+
+\bottomrule\end{tabular*}\par\raggedright\footnotesize Carriers are counted in the working set. The fraction gives genomes with an annotated defense among noncarriers with both flanks scorable. Controls are matched intervals. Rank is the midrank percentile, with half credit for ties. Species follow GTDB. Species marked with the same symbol share a flanking locus.\end{table}
+
+
+
+In six species, a single genome carrying the IRG determined which interval we examined. We asked how much the results depended on the choice of comparison sites. Of 12 alternative matching rules, 11 gave mean ranks of 0.78–0.85 and occupancy ratios of 2.0–2.5. The tightest rule excluded one species and left as few as four controls in others (U = 0.714, ratio 1.66, P = 0.0245). The primary rule gave one of the largest estimates.
+
+Defense annotations at these intervals included restriction systems, CBASS, Septu and other systems. In both Acinetobacter species, the IRG and another defense gene occurred together in carriers with a scorable interval. In the other seven species, no additional defense was called in the carrier interval. None of the 215 defense-positive noncarriers had a detectable IRG fragment at that site.
+
+\subsection{How well does genomic position identify known defense genes?}
+
+To assess how informative these associations were, we treated 15 categories of known defense systems as if they were unknown. We removed their annotations from the data used to calculate both scores. For each rare gene family, we then measured how often another defense gene occurred nearby in strains carrying the family. In strains lacking the family, we measured how often another defense occupied its site. We asked how well each measure distinguished the withheld families from families with no defense annotation (Figure 4).
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{fig4}\small\caption{Defense annotations are easier to recover across sites than within them. A, Within-species AUROCs for 265 annotated and 423 comparison site groups, which can share intervals. B, Species means. The combined score sums proximity and hotspot rank. C, Separate control matching both site and carrier genomes. Each dot is a species mean. Vertical offsets separate points. We masked the paired system in both neighborhoods. Ties count as half. Chance is 0.5 in all panels.}\end{figure}
+
+The frequency of defense genes at the same site distinguished the two groups better than proximity did in eight of nine species. The mean area under the receiver operating characteristic curve (AUROC) was 0.686 for site rank and 0.600 for proximity. Adding the two scores gave an AUROC of 0.713. The gain over site rank alone ranged from 0.010 to 0.034 when we omitted one genus at a time.
+
+After masking, IRG sites had a mean rank of 0.803. The combined IRG score averaged the 82nd percentile among comparison sites and the 70th among annotated sites. These ranks measure genomic context, not the probability of protection.
+
+
+
+A hotspot rank of at least 0.75 identified 144 of 265 annotated site groups (54.3\%) and 92 of 423 comparison groups (21.7\%). Requiring a positive neighborhood score as well reduced these counts to 48 (18.1\%) and 27 (6.4\%). The ratio of pass rates rose only from 2.50 to 2.84. For the joint rule, leaving out one genus at a time gave ratios from 1.78 to 3.27. Unknown defenses in the comparison group would count as apparent false positives.
+
+\subsection{Genes that share a site and occur in the same strains}
+
+A gene that moves with a defense system may occupy exactly the same sites in exactly the same strains. Could we distinguish the two genes in this case? We paired annotated and unannotated families that shared both their insertion site and their set of carrier genomes (Figure 4C). This yielded 2,746 pairs at 194 sites. The two members of each pair necessarily had identical site ranks.
+
+A comparison gene can receive credit for proximity to the annotated system itself. We therefore removed that system’s calls from both neighborhoods. The annotated family then achieved a mean paired win fraction of 0.504, with half credit for ties. Some unannotated genes may contribute to the same system. This comparison measures whether proximity recovers annotations within a locus.
+
+
+
+\section{Discussion}
+
+Two observations link bacterial IRGs to regions involved in phage defense. In genomes carrying an IRG, defense genes occurred nearby more often than they did near matched genes. In strains lacking the IRG, other defense genes often occupied the same stretch of chromosome. The first association extended across bacterial families. The second rested on seven distinct sites in five genera.
+
+
+
+The distinction between a gene and its insertion site matters here. A mobile element carrying a defense system can also carry genes unrelated to defense. All of these genes will inherit the same association with the site. In our paired comparison, proximity to other defense systems gave almost no further information about which gene had a defense annotation. The same limitation applies to the IRGs.
+
+We selected species for this comparison because they carried IRGs. Many of the defense systems used in the comparison were originally discovered through defense clustering (\hyperlink{ref143}{Doron et al. 2018}, \hyperlink{ref145}{Gao et al. 2020}, \hyperlink{ref165}{Millman et al. 2022}). Masking prevents direct reuse of those labels, but cannot remove this ascertainment bias. Shared ancestry and linkage further limit the effective sample size. Nine species represent just five genera, and eight also contributed to the expanded strain search. The benchmark is retrospective throughout.
+
+
+
+The structural similarity between bacterial and animal IRGs raises a separate question about their ancestry. Our phylogeny did not resolve whether animal IRGs arose within the bacterial lineage. DynA and Eleos provide precedents for membrane-associated defense, while animal IRGs act on pathogen-containing vacuoles (\hyperlink{ref164}{Martens and Howard 2006}, \hyperlink{ref150}{Guo et al. 2022}, \hyperlink{ref152}{Herrero del Valle et al. 2026}). The present data cannot distinguish a membrane-related role from other functions.
+
+One hypothesis is that IRGs expose phage DNA to nucleases (\hyperlink{ref140}{Conjecture 279, 2026}). Among 178 loci with detailed annotations, we found no clear preference for CRISPR–Cas or restriction systems over other defenses (ratio 0.79, 95\% interval 0.30–1.60). No CRISPR–Cas neighbor was observed, but fewer than one was expected from pooled controls. 
+
+DefensePredictor classified none of the 226 IRGs tested as defense proteins, compared with 65\% of 17 Eleos proteins. Neighborhood turnover showed no excess over controls (19 genera, P = 0.79). Only 19 of 274 genomes in a spacer analysis had a spacer matching any phage, and none matched the 674 jumbo phages. This left that analysis underpowered.
+
+The genomic evidence identifies IRG-containing intervals as candidates for functional study. Establishing a role for the GTPase requires evidence that separates its effect from those of neighboring genes.
+
+
+\section{Methods}
+
+\subsection{Analysis history and scope}
+
+We prespecified the inclusion rule and family weighting for the pooled calculation after examining earlier results grouped by genus. We included every locus with at least three matched genes, regardless of genus size, and gave each bacterial family equal weight. The plan also specified the unweighted comparison and the analysis excluding Pseudomonadota. The permutation P values do not adjust for earlier analyses.
+
+\subsection{Catalogue and structural comparisons}
+
+We searched the predicted proteins of the 189,801 bacterial species representatives of GTDB release 232 (\hyperlink{ref172}{Parks et al. 2022}, \hyperlink{ref173}{2026}) with hmmsearch from HMMER (\hyperlink{ref144}{Eddy 2011}, -T 20 --domT 10). We used the Pfam profiles (\hyperlink{ref175}{Paysan-Lafosse et al. 2025}) for IIGP (PF05049.20) and MMR\_HSR1 (PF01926.31) and NCBIfam Era (TIGR00436), EngA (TIGR03594), EngB (TIGR03598) and YchF (TIGR00092). A bacterial IRG is a protein with an IIGP full-sequence score of at least 60 bits, a length of 300–450 residues, an IIGP match starting within its first 120 residues, and a complete gene. A subset of 226 catalogue proteins on contigs of at least 8,192 nt was available for additional sequence analyses (\hyperlink{ref135}{Brixi et al. 2026}). Contig length did not determine eligibility for the pooled neighborhood analysis.
+
+Types. The 226 long-contig IRGs and mouse Irga6 were aligned with MAFFT v7 (\hyperlink{ref159}{Katoh and Standley 2013}), and each IRG was typed by the residue in the Irga6 106 column. IRGs from later genome sets were added to that alignment with mafft --add --keeplength.
+
+Structures. Bacterial IRGs, their partners, Eleos proteins and 15 reference proteins (mouse Irga6, Irgb6, Irgm1, human IRGM, IRGC, GIMAP5, GBP1, MxA, dynamin-1, septin-2, atlastin-1, E. coli Era, EngA, EF-Tu, B. subtilis DynA) were predicted with ESMFold (\hyperlink{ref162}{Lin et al. 2023}, esmfold\_v1). Each bacterial IRG was compared with each reference by TM-align (\hyperlink{ref183}{Zhang and Skolnick 2005}, version 20240303), with the TM-score normalized by the bacterial protein’s length. The prespecified criteria were a best match to an animal IRG in at least 80\% of models and a median best animal IRG TM-score $\geq$0.5.
+
+Tree. Proteins were cut to their GTPase domain, using only P-loop GTPase domain profiles from Pfam, aligned with MAFFT L-INS-i, and trimmed with trimAl -gappyout (\hyperlink{ref137}{Capella-Gutiérrez et al. 2009}). The tree was built with IQ-TREE 3.1.4 (\hyperlink{ref182}{Wong et al. 2026}) under the BIC-selected model (LG+R7), with 1,000 ultrafast bootstraps (\hyperlink{ref153}{Hoang et al. 2018}) and 1,000 SH-aLRT replicates, rooted on translation factors. Placement of eukaryotic IRGs was tested with the approximately unbiased test (\hyperlink{ref177}{Shimodaira 2002}, 10,000 RELL replicates) against the best tree in which bacterial IRGs and partners form one group without eukaryotic IRGs. For 222 tips linked by gene identifier to neighborhood records, 34 had a defense neighbor. We compared the Fitch parsimony score for this binary trait with 1,000 permutations of tip labels.
+
+\subsection{Gene prediction and defense annotation}
+
+For every genome scored in the defense analyses, genes were called on its NCBI assembly with pyrodigal 3.7.1 (\hyperlink{ref156}{Hyatt et al. 2010}, \hyperlink{ref161}{Larralde 2022}) in single mode with translation table 11, trained per genome on contigs of at least 1,000 nt. Family prevalence and neighborhood turnover used GTDB’s own protein predictions for the other species representatives of each genus. Representative IRGs were matched to their pyrodigal genes by contig, strand and stop coordinate. In the expanded strain and hotspot genomes, IRGs were called on the pyrodigal proteins by the catalogue rule. Defense systems were called with DefenseFinder 3.0.0 with models 3.1.0 (\hyperlink{ref180}{Tesson et al. 2022}, --db-type gembase, so that systems cannot span contigs) and with PADLOC 2.0.0 (\hyperlink{ref174}{Payne et al. 2021}). An annotated defense gene is a gene in any DefenseFinder system or in any PADLOC system except DMS\_other and the unvalidated candidate systems (PDC-*). One assembly (GCF\_048549195.1) had a PADLOC completion marker without a calls table. It contributed no PADLOC hits. The masked benchmark uses only DefenseFinder for scoring.
+
+\subsection{Matched neighborhood analysis}
+
+We screened additional GTDB assemblies from the 119 IRG-containing genera. We considered species whose representative lacked an IRG. We required CheckM2 completeness of at least 90\% and contamination of at most 5\% (\hyperlink{ref138}{Chklovski et al. 2023}). We downloaded complete or chromosome-level assemblies and assemblies with at most 50 contigs using NCBI Datasets (\hyperlink{ref170}{O’Leary et al. 2024}). In each positive species we selected the IRG carrier with the fewest contigs.
+
+For each genus we clustered proteins with MMseqs2 (\hyperlink{ref178}{Steinegger and Söding 2017}, easy-cluster, 30\% identity, 80\% coverage, cov-mode 0). Prevalence is the number of genomes carrying a protein family in that genus’s clustering set. We used representatives for catalogue loci and included the additional genomes when matching the expanded sample. We matched each IRG to genes in the same genome. For an IRG family of prevalence n, we allowed a prevalence difference of at most max(1, 0.5n). We matched protein length within 30\% and the number of observable neighbors within two genes. We excluded annotated defense genes, IRG family members and genes within ten genes of any IRG. We sampled up to 20 eligible genes per locus at random.
+
+We defined a gene as defense-linked if an annotated defense gene lay within ten genes on either side on the same contig. We calculated the linked fraction separately for IRGs and matched control observations within each bacterial family. We divided the mean family rate for IRGs by the mean family rate for controls. We repeated this calculation by genus and after excluding Pseudomonadota. For the unweighted comparison we pooled all observations before calculating rates.
+
+In each of 10,000 permutations we reassigned the focal label uniformly within each locus and its controls, retaining the remaining observations as controls. For binary outcomes we sampled the focal indicator with probability equal to the linked fraction of the set (NumPy default\_rng, seed 20261223). The one-sided P value was (1 + number of permuted ratios at least as large as observed) / 10,001.
+
+\subsection{Secondary analyses}
+
+Scope. Defense-class comparisons use a previously analyzed subset of 178 representative loci on long contigs in genera with at least five representatives and at least three controls per locus. These estimates describe that subset only. Protein-based prediction uses the 226 long-contig proteins from 217 genomes.
+
+We classified DefenseFinder Cas and PADLOC cas\_ calls as CRISPR–Cas systems. We classified DefenseFinder RM\_Type and PADLOC RM\_type calls as restriction–modification systems. We grouped all remaining annotations together. We calculated enrichment separately for each class, giving genera equal weight. We divided enrichment for CRISPR–Cas or restriction–modification systems by enrichment for the remaining systems and resampled genera 10,000 times to obtain a 95\% interval.
+
+Neighborhood turnover. For each family, one copy per species of the genus was taken, and the mean pairwise Jaccard similarity of the families in its $\pm$10-gene neighborhood was compared between IRG families and matched-gene families by a paired one-sided Wilcoxon test across genera.
+
+Spacer analysis. CRISPR arrays were found with MinCED 0.4.2 (derived from CRT, \hyperlink{ref134}{Bland et al. 2007}) in one genome per species of the expanded strain search, in genera with species of both kinds. Spacers were searched with BLAST+ 2.17.0 (\hyperlink{ref136}{Camacho et al. 2009}) blastn-short against 27,551 complete Caudoviricetes genomes from NCBI Virus (\hyperlink{ref151}{Hatcher et al. 2017}), downloaded on 2026-12-23. A match needed at least 95\% identity over at least 95\% of the spacer, and a jumbo phage has a genome of at least 200 kb.
+
+\subsection{Species selection and conserved intervals}
+
+We considered 8,545 genomes across 14 species with an IRG carrier and at least ten eligible genomes. We required CheckM2 completeness $\geq$90\% and contamination $\leq$5\%, with complete or chromosome-level assemblies or at most 100 contigs. For each species we included all carriers and randomly sampled up to 300 other genomes. We required at least one carrier and five noncarriers.
+
+We clustered proteins within species with MMseqs2 at 80\% identity and 80\% coverage (cov-mode 0). We defined core families as those present in a single copy in at least 90\% of genomes. We identified sites by consecutive core genes on the same contig. Both genes had to occur once in that genome with at most 60 intervening genes. We searched up to 30 genes on each side of each IRG for core flanks. The most frequent flank pair across carriers defined the focal site.
+
+In noncarriers with both flanks, we recorded the fraction of intervals containing a defense gene (d). We also measured the fraction containing any gene (a) and the mean gene count (m).
+
+\subsection{Matched intervals and inference}
+
+We considered controls that never contained an IRG and were scorable in at least half as many noncarriers as the focal site. We matched a within 0.15 and m within a factor of two. For focal sites with m below one, we accepted controls with m up to two. If fewer than ten controls matched, we widened the tolerance to 0.25 and the factor to three. We excluded species with fewer than ten controls after widening. We ranked focal d among controls, counting ties as half, and averaged these ranks across species. In each of 10,000 null draws we randomly designated one site per species as focal and ranked it against the rest. We added one to both the exceedance count and the number of draws to calculate the one-sided P value.
+
+We compared both flanking proteins across species using MMseqs2 easy-search. We grouped species when both best matches lay within 30 genes of an IRG in the same carrier genome. We required at least 40\% identity across at least 80\% of each query. We averaged ranks within each group before averaging across groups and repeated the null calculation.
+
+We checked defense-positive noncarrier intervals for IIGP matches of at least 20 bits and members of IRG families. For the comparison in Figure 3, we sampled up to 200 accessory families per species in the IRG prevalence range. We excluded IRG families, families with defense annotations and the IRG site. We scored rare annotated families separately. We also varied the tolerance on a (0.15, 0.10 or 0.05) and the factor for m (2, 1.5 or 1.25). Three further comparisons used the 10, 20 or 50 most similar sites. These checks omitted the widening step and the exception for nearly empty sites.
+
+\subsection{Taxonomy and robustness}
+
+GTDB names are used throughout. NCBI flags GCA\_050232755.1 as an unverified source organism. Its submitted name is Fusobacterium nucleatum, but the NCBI assembly report identifies Capnocytophaga gingivalis as the closest type assembly (95.95\% average nucleotide identity, 82.67\% assembly coverage), consistent with the GTDB assignment. Omitting this species leaves a mean unmasked site rank of 0.870.
+
+\subsection{Protein-based prediction}
+
+DefensePredictor 1.1.2 (\hyperlink{ref142}{DeWeirdt et al. 2026}), with weights from Zenodo record 17258204, scored every protein of the 217 genomes from the pyrodigal calls, using each protein’s language-model embedding together with features of its two nearest genes on each side. A protein is called defensive at log-odds of at least 4, as the authors recommend. The readout required an AUROC of at least 0.80 for annotated defense genes against all other genes. The model achieved an AUROC of 0.951 for the annotation labels. Among 165 IRG loci without annotated defenses in the model’s two-gene window, none reached threshold, compared with 4.8\% of 3,073 matched controls.
+
+\subsection{Retrospective benchmark}
+
+Within a species with k IRG carriers, we considered noncore families found in at least max(1, ceiling(k/2)) and at most max(2, 2k) genomes. We excluded IRG families, the focal IRG site and families without a scorable interval. The most frequent pair of flanking core families defined each site, resolving ties lexicographically on the sorted pair. As for IRGs, site occupancy was measured only in genomes lacking the focal family.
+
+The benchmark used species selected for the hotspot analysis. Five entered the pilot and four were added later. IRG results were known throughout. The positive panel comprised families with at least one DefenseFinder call for Gabija, Septu, Thoeris, Zorya, Kiwa, Hachiman, Druantia, Shedu, CBASS, Retron, BREX, Cas or restriction–modification types I, II and III. Experimental precedent applies to representatives of these categories. Local homologs carry computational labels. We sampled up to 200 unannotated families per species before site filtering using the seed 20261223 joined by a colon to the GTDB species string.
+
+For masked scoring, we removed all panel calls and retained only other DefenseFinder evidence. The neighborhood score was the fraction of focal copies with a defense within ten genes on the same contig, excluding the focal family and annotations of types shared with it. Figure 2 compares rates across bacterial families. Here we calculated proximity within species. We averaged each score within species, flank pair and label. We compared the two scores and their unweighted sum without fitting a classifier. The 0.75 occupancy-rank cutoff and the requirement of a nonzero proximity score were descriptive choices for this retrospective analysis. We scored IRGs separately using the same mask.
+
+\subsection{Estimation and sensitivity}
+
+AUROC is the fraction of annotated versus comparison pairs in which the annotated score is higher, with half credit for ties. We averaged AUROCs across species. Threshold counts pool site groups. We repeated the analysis after omitting each genus in turn.
+
+At family resolution, the masked analysis included 1,541 annotated and 593 comparison families. Mean AUROCs were 0.564 for proximity, 0.703 for occupancy and 0.719 for the sum. At site resolution, excluding positive groups with Cas or restriction types I–III left 174 positive groups and gave 0.546, 0.739 and 0.727. In four species outside the initial pilot, the corresponding full-panel estimates were 0.647, 0.680 and 0.738. These four were Acinetobacter baumannii and Aeromonas dhakensis, hydrophila and veronii. The primary result includes all nine species.
+
+\subsection{Within-site comparison}
+
+For this separate control we enumerated all eligible rare families, requiring the most frequent DefenseFinder type to belong to the panel and to occur in at least half the family’s copies. Comparison families had no qualifying defense calls from either tool. We excluded the focal IRG site and applied the same prevalence and scorable-site filters as above, without the 200-family sampling cap. The two families in a pair had to share their modal flank pair and the exact set of carrier assemblies. We used the unmasked site definition and excluded copies of the focal family from neighborhood evidence.
+
+For each pair we removed the individual DefenseFinder and PADLOC system instances assigned to the annotated family from both neighborhood windows. This masks the focal system locally, whereas the main benchmark masks entire categories genome-wide. We scored each pair as a win, tie or loss (1, 0.5 or 0), averaged within sites, then within species and finally across species. Pairs sharing sites are correlated. The paired analysis cannot estimate how many comparison genes are true passengers.
+
+\section*{Data and code availability}
+
+The genome sources are GTDB release 232 and NCBI assemblies. The accompanying analysis archive includes the pooled neighborhood table and permutation script, benchmark scripts, family scores, species summaries and paired comparison results. Recomputing the scores from genome annotations requires the precomputed pangenome, gene and defense-call files described in the archive. The summary calculations can be checked from the supplied tables. We provide the analysis code at \url{https://github.com/soleilwizman/IRGs}.
+
+\section*{Use of AI tools}
+
+Claude (Anthropic) generated and ran analysis code and drafted test rules. ChatGPT and Codex (OpenAI) assisted with retrospective benchmarking, numerical checks, figure preparation and manuscript revision and LaTeX typesetting. We used PyPaper to check the bibliography against the in-text citations.
+
+\section*{Acknowledgments}
+
+Computing resources were provided by the Arc Institute Chimera cluster. Structural predictions, DefensePredictor embeddings and exploratory Evo 2 analyses used approximately 31 NVIDIA H100 GPU-hours in total.
+
+\section*{Competing interests}
+
+The author declares no competing interests.
+
+\section*{References}\small\setlength{\parskip}{4pt}\raggedright
+
+\hangindent=1em\hypertarget{ref132}{}Bekpen C, et al. 2005. The interferon-inducible p47 (IRG) GTPases in vertebrates: loss of the cell autonomous resistance mechanism in the human lineage. Genome Biol 6:R92. \href{https://doi.org/10.1186/gb-2005-6-11-r92}{doi:10.1186/gb-2005-6-11-r92}
+
+\hangindent=1em\hypertarget{ref133}{}Bernheim A, et al. 2021. Prokaryotic viperins produce diverse antiviral molecules. Nature 589:120–124. \href{https://doi.org/10.1038/s41586-020-2762-2}{doi:10.1038/s41586-020-2762-2}
+
+\hangindent=1em\hypertarget{ref134}{}Bland C, et al. 2007. CRISPR recognition tool (CRT): a tool for automatic detection of clustered regularly interspaced palindromic repeats. BMC Bioinformatics 8:209. \href{https://doi.org/10.1186/1471-2105-8-209}{doi:10.1186/1471-2105-8-209}
+
+\hangindent=1em\hypertarget{ref135}{}Brixi G, et al. 2026. Genome modelling and design across all domains of life with Evo 2. Nature 652:1349–1361. \href{https://doi.org/10.1038/s41586-026-10176-5}{doi:10.1038/s41586-026-10176-5}
+
+\hangindent=1em\hypertarget{ref136}{}Camacho C, et al. 2009. BLAST+: architecture and applications. BMC Bioinformatics 10:421. \href{https://doi.org/10.1186/1471-2105-10-421}{doi:10.1186/1471-2105-10-421}
+
+\hangindent=1em\hypertarget{ref137}{}Capella-Gutiérrez S, et al. 2009. trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses. Bioinformatics 25:1972–1973. \href{https://doi.org/10.1093/bioinformatics/btp348}{doi:10.1093/bioinformatics/btp348}
+
+\hangindent=1em\hypertarget{ref138}{}Chklovski A, et al. 2023. CheckM2: a rapid, scalable and accurate tool for assessing microbial genome quality using machine learning. Nat Methods 20:1203–1212. \href{https://doi.org/10.1038/s41592-023-01940-w}{doi:10.1038/s41592-023-01940-w}
+
+\hangindent=1em\hypertarget{ref139}{}Cohen D, et al. 2019. Cyclic GMP-AMP signalling protects bacteria against viral infection. Nature 574:691–695. \href{https://doi.org/10.1038/s41586-019-1605-5}{doi:10.1038/s41586-019-1605-5}
+
+\hangindent=1em\hypertarget{ref140}{}Conjecture 279. 2026. https://conjectures.claude.com/conjectures/279 (read 21–24 December 2026, the page shows no version or date).
+
+\hangindent=1em\hypertarget{ref141}{}Cury J, et al. 2024. Conservation of antiviral systems across domains of life reveals immune genes in humans. Cell Host Microbe 32:1594–1607.e5. \href{https://doi.org/10.1016/j.chom.2024.08.002}{doi:10.1016/j.chom.2024.08.002}
+
+\hangindent=1em\hypertarget{ref142}{}DeWeirdt PC, et al. 2026. DefensePredictor: a machine learning model to discover prokaryotic immune systems. Science 392:eadv7924. \href{https://doi.org/10.1126/science.adv7924}{doi:10.1126/science.adv7924}
+
+\hangindent=1em\hypertarget{ref143}{}Doron S, et al. 2018. Systematic discovery of antiphage defense systems in the microbial pangenome. Science 359:eaar4120. \href{https://doi.org/10.1126/science.aar4120}{doi:10.1126/science.aar4120}
+
+\hangindent=1em\hypertarget{ref144}{}Eddy SR. 2011. Accelerated profile HMM searches. PLoS Comput Biol 7:e1002195. \href{https://doi.org/10.1371/journal.pcbi.1002195}{doi:10.1371/journal.pcbi.1002195}
+
+\hangindent=1em\hypertarget{ref145}{}Gao L, et al. 2020. Diverse enzymatic activities mediate antiviral immunity in prokaryotes. Science 369:1077–1084. \href{https://doi.org/10.1126/science.aba0372}{doi:10.1126/science.aba0372}
+
+\hangindent=1em\hypertarget{ref146}{}Gao LA, et al. 2022. Prokaryotic innate immunity through pattern recognition of conserved viral proteins. Science 377:eabm4096. \href{https://doi.org/10.1126/science.abm4096}{doi:10.1126/science.abm4096}
+
+\hangindent=1em\hypertarget{ref147}{}Ghosh A, et al. 2004. Crystal structure of IIGP1: a paradigm for interferon-inducible p47 resistance GTPases. Mol Cell 15:727–739. \href{https://doi.org/10.1016/j.molcel.2004.07.017}{doi:10.1016/j.molcel.2004.07.017}
+
+\hangindent=1em\hypertarget{ref150}{}Guo L, et al. 2022. A bacterial dynamin-like protein confers a novel phage resistance strategy on the population level in Bacillus subtilis. mBio 13:e03753-21. \href{https://doi.org/10.1128/mbio.03753-21}{doi:10.1128/mbio.03753-21}
+
+\hangindent=1em\hypertarget{ref151}{}Hatcher EL, et al. 2017. Virus Variation Resource – improved response to emergent viral outbreaks. Nucleic Acids Res 45:D482–D490. \href{https://doi.org/10.1093/nar/gkw1065}{doi:10.1093/nar/gkw1065}
+
+\hangindent=1em\hypertarget{ref152}{}Herrero del Valle A, et al. 2026. An immune GTPase remodels viral membrane compartments to halt infection. bioRxiv. \href{https://doi.org/10.64898/2026.12.14.773793}{doi:10.64898/2026.12.14.773793}
+
+\hangindent=1em\hypertarget{ref153}{}Hoang DT, et al. 2018. UFBoot2: improving the ultrafast bootstrap approximation. Mol Biol Evol 35:518–522. \href{https://doi.org/10.1093/molbev/msx281}{doi:10.1093/molbev/msx281}
+
+\hangindent=1em\hypertarget{ref154}{}Hochhauser D, et al. 2023. The defense island repertoire of the Escherichia coli pan-genome. PLoS Genet 19:e1010694. \href{https://doi.org/10.1371/journal.pgen.1010694}{doi:10.1371/journal.pgen.1010694}
+
+\hangindent=1em\hypertarget{ref155}{}Hunn JP, et al. 2011. The immunity-related GTPases in mammals: a fast-evolving cell-autonomous resistance system against intracellular pathogens. Mamm Genome 22:43–54. \href{https://doi.org/10.1007/s00335-010-9293-3}{doi:10.1007/s00335-010-9293-3}
+
+\hangindent=1em\hypertarget{ref156}{}Hyatt D, et al. 2010. Prodigal: prokaryotic gene recognition and translation initiation site identification. BMC Bioinformatics 11:119. \href{https://doi.org/10.1186/1471-2105-11-119}{doi:10.1186/1471-2105-11-119}
+
+\hangindent=1em\hypertarget{ref157}{}Johnson AG, et al. 2022. Bacterial gasdermins reveal an ancient mechanism of cell death. Science 375:221–225. \href{https://doi.org/10.1126/science.abj8432}{doi:10.1126/science.abj8432}
+
+\hangindent=1em\hypertarget{ref158}{}Johnson MC, et al. 2023. Core defense hotspots within Pseudomonas aeruginosa are a consistent and rich source of anti-phage defense systems. Nucleic Acids Res 51:4995–5005. \href{https://doi.org/10.1093/nar/gkad317}{doi:10.1093/nar/gkad317}
+
+\hangindent=1em\hypertarget{ref159}{}Katoh K, Standley DM. 2013. MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Mol Biol Evol 30:772–780. \href{https://doi.org/10.1093/molbev/mst010}{doi:10.1093/molbev/mst010}
+
+\hangindent=1em\hypertarget{ref160}{}Kibby EM, et al. 2023. Bacterial NLR-related proteins protect against phage. Cell 186:2410–2424.e18. \href{https://doi.org/10.1016/j.cell.2023.04.015}{doi:10.1016/j.cell.2023.04.015}
+
+\hangindent=1em\hypertarget{ref161}{}Larralde M. 2022. Pyrodigal: Python bindings and interface to Prodigal, an efficient method for gene prediction in prokaryotes. J Open Source Softw 7:4296. \href{https://doi.org/10.21105/joss.04296}{doi:10.21105/joss.04296}
+
+\hangindent=1em\hypertarget{ref162}{}Lin Z, et al. 2023. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 379:1123–1130. \href{https://doi.org/10.1126/science.ade2574}{doi:10.1126/science.ade2574}
+
+\hangindent=1em\hypertarget{ref163}{}Makarova KS, et al. 2011. Defense islands in bacterial and archaeal genomes and prediction of novel defense systems. J Bacteriol 193:6039–6056. \href{https://doi.org/10.1128/JB.05535-11}{doi:10.1128/JB.05535-11}
+
+\hangindent=1em\hypertarget{ref164}{}Martens S, Howard J. 2006. The interferon-inducible GTPases. Annu Rev Cell Dev Biol 22:559–589. \href{https://doi.org/10.1146/annurev.cellbio.22.010305.104619}{doi:10.1146/annurev.cellbio.22.010305.104619}
+
+\hangindent=1em\hypertarget{ref165}{}Millman A, et al. 2022. An expanded arsenal of immune systems that protect bacteria from phages. Cell Host Microbe 30:1556–1569.e5. \href{https://doi.org/10.1016/j.chom.2022.09.017}{doi:10.1016/j.chom.2022.09.017}
+
+\hangindent=1em\hypertarget{ref168}{}Morehouse BR, et al. 2020. STING cyclic dinucleotide sensing originated in bacteria. Nature 586:429–433. \href{https://doi.org/10.1038/s41586-020-2719-5}{doi:10.1038/s41586-020-2719-5}
+
+\hangindent=1em\hypertarget{ref169}{}Ofir G, et al. 2021. Antiviral activity of bacterial TIR domains via immune signalling molecules. Nature 600:116–120. \href{https://doi.org/10.1038/s41586-021-04098-7}{doi:10.1038/s41586-021-04098-7}
+
+\hangindent=1em\hypertarget{ref170}{}O’Leary NA, et al. 2024. Exploring and retrieving sequence and metadata for species across the tree of life with NCBI Datasets. Sci Data 11:732. \href{https://doi.org/10.1038/s41597-024-03571-y}{doi:10.1038/s41597-024-03571-y}
+
+\hangindent=1em\hypertarget{ref171}{}Oliveira PH, et al. 2017. The chromosomal organization of horizontal gene transfer in bacteria. Nat Commun 8:841. \href{https://doi.org/10.1038/s41467-017-00808-w}{doi:10.1038/s41467-017-00808-w}
+
+\hangindent=1em\hypertarget{ref172}{}Parks DH, et al. 2022. GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy. Nucleic Acids Res 50:D785–D794. \href{https://doi.org/10.1093/nar/gkab776}{doi:10.1093/nar/gkab776}
+
+\hangindent=1em\hypertarget{ref173}{}Parks DH, et al. 2026. GTDB release 10: a complete and systematic taxonomy for 715 230 bacterial and 17 245 archaeal genomes. Nucleic Acids Res 54:D743–D754. \href{https://doi.org/10.1093/nar/gkaf1040}{doi:10.1093/nar/gkaf1040}
+
+\hangindent=1em\hypertarget{ref174}{}Payne LJ, et al. 2021. Identification and classification of antiviral defence systems in bacteria and archaea with PADLOC reveals new system types. Nucleic Acids Res 49:10868–10878. \href{https://doi.org/10.1093/nar/gkab883}{doi:10.1093/nar/gkab883}
+
+\hangindent=1em\hypertarget{ref175}{}Paysan-Lafosse T, et al. 2025. The Pfam protein families database: embracing AI/ML. Nucleic Acids Res 53:D523–D534. \href{https://doi.org/10.1093/nar/gkae997}{doi:10.1093/nar/gkae997}
+
+\hangindent=1em\hypertarget{ref176}{}Rousset F, et al. 2022. Phages and their satellites encode hotspots of antiviral systems. Cell Host Microbe 30:740–753.e5. \href{https://doi.org/10.1016/j.chom.2022.02.018}{doi:10.1016/j.chom.2022.02.018}
+
+\hangindent=1em\hypertarget{ref177}{}Shimodaira H. 2002. An approximately unbiased test of phylogenetic tree selection. Syst Biol 51:492–508. \href{https://doi.org/10.1080/10635150290069913}{doi:10.1080/10635150290069913}
+
+\hangindent=1em\hypertarget{ref178}{}Steinegger M, Söding J. 2017. MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. Nat Biotechnol 35:1026–1028. \href{https://doi.org/10.1038/nbt.3988}{doi:10.1038/nbt.3988}
+
+\hangindent=1em\hypertarget{ref179}{}Taylor GA, et al. 2004. p47 GTPases: regulators of immunity to intracellular pathogens. Nat Rev Immunol 4:100–109. \href{https://doi.org/10.1038/nri1270}{doi:10.1038/nri1270}
+
+\hangindent=1em\hypertarget{ref180}{}Tesson F, et al. 2022. Systematic and quantitative view of the antiviral arsenal of prokaryotes. Nat Commun 13:2561. \href{https://doi.org/10.1038/s41467-022-30269-9}{doi:10.1038/s41467-022-30269-9}
+
+\hangindent=1em\hypertarget{ref181}{}Wein T, Sorek R. 2022. Bacterial origins of human cell-autonomous innate immune mechanisms. Nat Rev Immunol 22:629–638. \href{https://doi.org/10.1038/s41577-022-00705-4}{doi:10.1038/s41577-022-00705-4}
+
+\hangindent=1em\hypertarget{ref182}{}Wong TKF, et al. 2026. IQ-TREE 3: phylogenomic inference software using complex evolutionary models. Mol Biol Evol 43:msag117. \href{https://doi.org/10.1093/molbev/msag117}{doi:10.1093/molbev/msag117}
+
+\hangindent=1em\hypertarget{ref183}{}Zhang Y, Skolnick J. 2005. TM-align: a protein structure alignment algorithm based on the TM-score. Nucleic Acids Res 33:2302–2309. \href{https://doi.org/10.1093/nar/gki524}{doi:10.1093/nar/gki524}
+\end{document}

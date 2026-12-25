@@ -22,7 +22,7 @@ with tempfile.TemporaryDirectory() as tmp:
                     raise SystemExit(f"Archive and repository differ for {name}")
         archive.extractall(tmp)
     subprocess.run([sys.executable, "audit.py"], cwd=tmp, check=True)
-    for name in ("matched.csv", "species.jsonl", "species.tsv"):
+    for name in ("neighborhood.tsv", "matched.csv", "species.jsonl", "species.tsv"):
         if (base / "source" / name).read_text().splitlines() != (Path(tmp) / name).read_text().splitlines():
             raise SystemExit(f"Figure inputs differ for {name}")
 print("Release checks passed.")

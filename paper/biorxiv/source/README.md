@@ -1,3 +1,5 @@
-Edit article.txt in a text editor. Run python3 render.py from this folder with ReportLab, Pillow and the standard macOS Georgia and Arial fonts. The output is Manuscript.pdf. Each paragraph takes one line. Three hyphens separate pages. The exclamation marks indicate figures and tables. Percent signs mark bibliography entries. The script prints the page number, type size and remaining bottom margin for layout checks.
+# Manuscript source
 
-Figure 4 uses species.jsonl and matched.csv from the accompanying supplement. The script also produces Figure4.pdf. Tested with CPython 3.12 and ReportLab 4.4.9. Source figures 1–3 are supplied as rendered PNG files.
+Compile IRGs.tex from this directory with Tectonic or XeLaTeX (two passes). Times New Roman is preferred, with TeX Gyre Termes as a fallback. The four figures are included. The neighborhood, species and matched comparison tables are checked against the supplement by the release audit.
+
+Optional citation check: use Python with bibtexparser 1.4.3 and put the checkout of [eng-tools/pypaper](https://github.com/eng-tools/pypaper/tree/d25fea2f0c677604ce5e708a1717c3be0869e7cf) on PYTHONPATH. Run `python check_citations.py`. This checks citation keys against the inline references. It does not verify the contents of the cited publications.

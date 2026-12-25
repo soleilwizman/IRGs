@@ -23,8 +23,18 @@ p=list(csv.DictReader(open('matched.csv')))
 assert sum(int(x['pairs']) for x in p)==2746 and sum(int(x['sites']) for x in p)==194
 assert round(statistics.mean(float(x['masked']) for x in p),3)==.504
 print('Table 1 totals and matched comparison checked.')
-avail=[int(r['avail']) for r in read('results/defense5/loci.tsv') if int(r['n_matched'])>=3]
-assert len(avail)==28 and statistics.median(avail)==4.5
+subprocess.run([sys.executable,'neighborhood.py'],check=True)
+cat=read('data/full_sets/irg.tsv')
+assert len(cat)==255 and len({r['genome'] for r in cat})==245
+assert len({x['genus'] for x in cat})==119 and len({x['phylum'] for x in cat})==16
+fam={x['genus']:x['family'] for x in cat}
+genomes={x['genome'][3:] for x in cat}
+full=read('neighborhood.tsv')
+assert sum(x['locus'].split('|')[0] not in genomes for x in full)==11
+assert all(fam[x['genus'][3:]]==x['family'][3:] for x in full)
+assert len(r)==9 and len(json.load(open('results/defense8/locus.json'))['units'])==7
+assert round(statistics.mean(float(x['u']) for x in r),3)==.874
+assert round(json.load(open('results/defense8/readout.json'))['p'],4)==.0001
 bounds=json.load(open('results/defense7/partner_precision.json'))['primary']['Q']['ci95']
 assert [f'{v:.2f}' for v in bounds]==['0.30','1.60']
-print('Held-out median and partner interval verified',statistics.median(avail),bounds)
+print('Catalogue, family mapping, pooled analyses, site ranks and secondary interval checked.')
